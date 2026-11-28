@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-11-28T08:10:03Z",
-    "lastAttemptAt": "2026-11-28T08:09:57Z",
-    "lastSuccessAt": "2026-11-28T08:10:02Z",
+    "generatedAt": "2026-11-28T20:23:42Z",
+    "lastAttemptAt": "2026-11-28T20:23:35Z",
+    "lastSuccessAt": "2026-11-28T20:23:41Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 799,
+    "totalItems": 801,
     "successfulSources": 24,
     "automaticSources": 26,
     "sourceStatus": [
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4365, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 20,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:36Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 6,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 2,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 8,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 3,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 9,
         "error": null
       },
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 40,
         "error": null
       },
@@ -148,8 +148,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:58Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 30,
         "error": null
       },
@@ -162,8 +162,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 25,
         "error": null
       },
@@ -176,8 +176,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 38,
         "error": null
       },
@@ -189,11 +189,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
         "lastSuccessAt": "2026-11-28T08:09:59Z",
         "itemCount": 40,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-marine-policy",
@@ -203,11 +203,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-27T08:51:30Z",
-        "itemCount": 44,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "itemCount": 45,
+        "error": null
       },
       {
         "id": "json-crossref-marine-pollution",
@@ -218,8 +218,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 145,
         "error": null
       },
@@ -232,8 +232,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 29,
         "error": null
       },
@@ -246,8 +246,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:09:59Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 16,
         "error": null
       },
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:01Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:38Z",
         "itemCount": 30,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:00Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:41Z",
         "itemCount": 9,
         "error": null
       },
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:00Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:36Z",
         "itemCount": 187,
         "error": null
       },
@@ -302,9 +302,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:00Z",
-        "itemCount": 35,
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:36Z",
+        "itemCount": 36,
         "error": null
       },
       {
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:00Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:36Z",
         "itemCount": 52,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:00Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:36Z",
         "itemCount": 2,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:01Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:37Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:02Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:37Z",
         "itemCount": 11,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T08:09:57Z",
-        "lastSuccessAt": "2026-11-28T08:10:00Z",
+        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastSuccessAt": "2026-11-28T20:23:37Z",
         "itemCount": 7,
         "error": null
       },
@@ -454,12 +454,40 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 207,
-      "pendingCount": 592,
+      "pendingCount": 594,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "780b87df50d0d78bd65283db",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "sourceId": "rss-sciencedaily-ocean",
+      "sourceName": "ScienceDaily Oceanography",
+      "publishedAt": "2026-11-28T04:03:17Z",
+      "publishedDate": "2026-11-28",
+      "publishedDatePrecision": "second",
+      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discover",
+      "topics": [
+        "climate"
+      ],
+      "collectedAt": "2026-11-28T20:23:36Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastline",
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-sciencedaily-ocean",
+          "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "ed06aae6b3f9132ed395c139",
       "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
@@ -7164,7 +7192,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f6864da4d7268cf54601b5f2",
@@ -7194,7 +7222,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "dd6848454662765e584d672b",
@@ -7224,7 +7252,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d4e8bf7289cad762bc01e819",
@@ -7253,7 +7281,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d457bf0b64e7e5d9b8e0d664",
@@ -7282,7 +7310,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "aab22fd8d0b403f98cfb23e4",
@@ -7311,7 +7339,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a20b9d191822d5817d233a43",
@@ -7340,7 +7368,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "6df99a03e034052ac5d25412",
@@ -7369,7 +7397,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "60778ff7525e98f5ed2840b3",
@@ -7396,7 +7424,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "548cc75504901e3e1a1a0368",
@@ -7427,7 +7455,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "50ffd16ae31d6c28ada70089",
@@ -7456,7 +7484,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3e2b7122360eb256252cbfe6",
@@ -7485,7 +7513,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "331f3af746c7592296bda741",
@@ -7514,7 +7542,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0af9d3fd8b8df90c08596b1e",
@@ -7543,7 +7571,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0a341bc0cf1ae5925e5341ea",
@@ -7572,7 +7600,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "08b81f6e1c84d07f9a4c61b6",
@@ -7602,7 +7630,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "788a4a472b1f0b5151c096cb",
@@ -11813,7 +11841,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e7302fb3d4648111c5928dc9",
@@ -11843,7 +11871,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d0534202459675b69f7cbe39",
@@ -11878,7 +11906,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cee6324ab81ab99780969d68",
@@ -11908,7 +11936,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cdf67a45e5430a440797a73d",
@@ -11937,7 +11965,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b27e4ae21cb9045e8a31c467",
@@ -11965,7 +11993,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a215c06385e5bf729279a7a8",
@@ -11994,7 +12022,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a20a86656030c1deae06e160",
@@ -12021,7 +12049,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9eba5fb51805da2e686af560",
@@ -12052,7 +12080,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9ac0a4de047bdeb616e43e23",
@@ -12079,7 +12107,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "85173dff7ffa94aeb32ba686",
@@ -12106,7 +12134,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "81c9c34a27c254318e7f208d",
@@ -12135,7 +12163,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7aa820e01793b15bd72d1567",
@@ -12164,7 +12192,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7003fc8cc90fc940c64f3469",
@@ -12194,7 +12222,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "5b263774ed8c015911d9b257",
@@ -12225,7 +12253,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "52550c6e1f69b41aa960ecdd",
@@ -12254,7 +12282,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "464a5d3e25332733a2b8cefd",
@@ -12283,7 +12311,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "44825471bb104103778a4511",
@@ -12312,7 +12340,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "4141f5cc27101ed9405513f3",
@@ -12339,7 +12367,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3c6e8ce436dd19f1e98a126e",
@@ -12369,7 +12397,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "31b2edcb9ee4cec7d20dedf6",
@@ -12398,7 +12426,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1876ad692e0928d4462a8e16",
@@ -12427,7 +12455,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "107e599d68bb0a8bbffce764",
@@ -12456,7 +12484,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "38010cf5ac521a3610564a86",
@@ -13520,7 +13548,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ff200ce251e7cacdc7f2e9d9",
@@ -13546,7 +13574,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "欧盟蓝色经济的性别平等现状、缺口与改进建议",
       "summaryZh": "这条记录关注欧盟蓝色经济中的性别平等状况，以及建设更包容、公平行业的建议。来源未提供摘要，具体方法与结果需查看原文，目前不能判断哪些差距最突出或建议如何验证。",
       "editorial": {
@@ -14207,7 +14235,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "eda91d0da3dc44c730213a9b",
@@ -14304,7 +14332,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "以可持续发展为导向的海事产业集群新范式",
       "summaryZh": "该条目围绕海事产业集群提出一种面向可持续发展的新范式，涉及产业集聚与可持续目标之间的联系。来源未提供摘要，具体框架、案例、评价方法与结果需查看原文。",
       "editorial": {
@@ -15175,7 +15203,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d8c40093ed626549f52214d2",
@@ -15489,7 +15517,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d34d2f43a841d858fe08bde1",
@@ -15660,7 +15688,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d0a0aa57c52c032a529d8802",
@@ -15817,7 +15845,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ce92c45a8842b5beca06aeda",
@@ -15995,7 +16023,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海运液袋的安全与环境风险：多层级治理缺口分析",
       "summaryZh": "文章围绕海运液袋的安全和环境风险，开展多层级治理缺口分析并讨论政策选项。来源未提供摘要，具体方法与结果需查看原文，不能将标题视为对某一治理方案有效性的证明。",
       "editorial": {
@@ -16180,7 +16208,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ca8558336aa715926ae3a12a",
@@ -16622,7 +16650,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bc2e22cae91ea2ac79ff1701",
@@ -16707,7 +16735,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b9a311fc5b36d9f6da4417c1",
@@ -16760,7 +16788,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b719c530e2f01ebe38f76c8f",
@@ -16974,7 +17002,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "蓝色经济研究如何处理冲突并改善社会结果",
       "summaryZh": "题名讨论蓝色经济研究中的冲突，以及如何面向更好的社会结果开展研究。来源未提供摘要，具体方法与结果需查看原文，目前无法确认涉及哪些冲突、利益相关方或评估方式。",
       "editorial": {
@@ -17403,7 +17431,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "adef36474db6e9bb394ec3ed",
@@ -17502,7 +17530,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "勘误：瑞典波罗的海海洋空间规划中的政策协调",
       "summaryZh": "这是一篇勘误，对应讨论蓝色增长、生态系统方法与瑞典波罗的海海洋空间规划政策协调的原论文。来源未提供摘要，具体方法与结果需查看原文；标题没有说明更正涉及哪些内容。",
       "editorial": {
@@ -17880,7 +17908,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "与小规模渔业社区共创更公平的研究方式",
       "summaryZh": "文章倡议与小规模渔业社区开展符合伦理、共同生产知识且以公正为导向的研究，并强调跨尺度行动。来源未提供摘要，具体倡议依据、参与方式、案例及行动建议需查看原文。",
       "editorial": {
@@ -18167,7 +18195,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9d4b161128482d6f81a3b89c",
@@ -18351,7 +18379,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "97bd206c87dd29d1287401dc",
@@ -18924,7 +18952,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "勘误：关于章鱼养殖潜力的平衡评估",
       "summaryZh": "这是一篇针对《以平衡视角看待章鱼养殖潜力》的勘误记录。来源未提供摘要，具体方法与结果需查看原文；目前无法判断更正涉及数据、文字还是结论，也不应把勘误当作新的养殖效果证据。",
       "editorial": {
@@ -19331,7 +19359,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "沿海居民为何支持海洋空间规划：价值与地方依恋",
       "summaryZh": "这项研究关注沿海居民对海洋空间规划的支持，并考察价值观、地方依恋和社区影响的作用。来源未提供摘要，具体调查地区、样本、变量定义、分析方法与结果需查看原文。",
       "editorial": {
@@ -19479,7 +19507,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8199f9db6e8a76ed396c60cb",
@@ -19631,7 +19659,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "瑞典海产品多样化：结合生物筛选与利益相关方约束",
       "summaryZh": "文章讨论瑞典海产品多样化的优先次序，尝试结合生物学筛选与利益相关方约束。来源未提供摘要，具体方法与结果需查看原文，不能据此确定应优先推广的物种或产品。",
       "editorial": {
@@ -19667,7 +19695,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7f394e9fbffbdabdc8b50674",
@@ -19758,7 +19786,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "印度尼西亚小规模渔业衰退的政治生态学视角",
       "summaryZh": "文章以“去渔业化”为主题，从政治生态学角度讨论印度尼西亚小规模渔业的衰退。来源未提供摘要，具体社区、历史过程、研究方法、影响机制及政策讨论需查看原文。",
       "editorial": {
@@ -20220,7 +20248,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "69c40586972943fba97eab5d",
@@ -20445,7 +20473,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "评估印尼海草气候风险与生物多样性脆弱性",
       "summaryZh": "研究评估印度尼西亚海草的气候风险与生物多样性脆弱性，旨在支持海洋空间规划。来源未提供摘要，具体方法与结果需查看原文，尚不能指出高风险区域或具体规划优先项。",
       "editorial": {
@@ -20517,7 +20545,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "62dfe08a964a98c054c76a3b",
@@ -21473,7 +21501,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海上自主水面船舶的救助义务与IMO MASS规则实施",
       "summaryZh": "文章讨论海上自主水面船舶的海上救助义务及其在IMO MASS规则下的实施。来源未提供摘要，具体方法与结果需查看原文；仅凭题名无法概括作者提出的法律解释或实施安排。",
       "editorial": {
@@ -21961,7 +21989,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海占主导国家的海洋生态系统面积核算",
       "summaryZh": "题名讨论在深海生态系统占主导的国家开展海洋生态系统范围核算。来源未提供摘要，具体方法与结果需查看原文，不能确定涉及哪个国家、如何划分生态系统或具体核算结果。",
       "editorial": {
@@ -22027,7 +22055,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "社会网络分析如何用于社区主导的龙虾渔业管理",
       "summaryZh": "文章以热带龙虾渔业为案例，讨论利用社会网络分析支持社区主导的区域型渔业管理。来源未提供摘要，具体参与主体、网络构建方式、管理制度、案例地点及评价结果需查看原文。",
       "editorial": {
@@ -22431,6 +22459,35 @@
       }
     },
     {
+      "id": "36d76d782f42b22503d0497c",
+      "title": "Corrigendum to “Distributive equity and wellbeing implications of catch shares: Bayesian influence diagram of the US IFQ scallop fishery” [Mar. Policy 195 (2027) 107305]",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107361",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2026-11",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "fisheries",
+        "policy"
+      ],
+      "collectedAt": "2026-11-28T20:23:35Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "fishery"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107361",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "365493646a6517bcc1db0240",
       "title": "Sex-related biochemical response to chronic microplastic exposure in the reef-building polychaete Sabellaria spinulosa (Leuckart, 1849)",
       "url": "https://doi.org/10.1016/j.marpolbul.2026.120596",
@@ -22487,7 +22544,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "361accaf72e851faa8abbc8a",
@@ -22517,7 +22574,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "名人参与渔业与海洋保护的风险和机会",
       "summaryZh": "这条记录讨论名人影响力进入渔业与海洋保护领域可能带来的风险和机会。来源未提供摘要，具体方法与结果需查看原文，目前无法判断研究涉及哪些案例、传播效果或治理建议。",
       "editorial": {
@@ -22554,7 +22611,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "35b1facd7678ae48ca934993",
@@ -22644,7 +22701,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3308a24f343fdbd936109493",
@@ -22699,7 +22756,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "那不勒斯绿色港口项目：可持续性与竞争力如何兼顾",
       "summaryZh": "文章以那不勒斯港绿色港口项目为案例，讨论欧盟港口可持续性与竞争力面临的挑战。来源未提供摘要，具体方法与结果需查看原文，不能仅据题名评价项目成效。",
       "editorial": {
@@ -23131,7 +23188,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "21d6db8d257763abbac87536",
@@ -23159,7 +23216,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "215ebc9c5258a8e426f3e1db",
@@ -23386,7 +23443,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海采矿决策中的知识公正与认知多样性",
       "summaryZh": "文章讨论深海采矿中的知识公正，并涉及《联合国海洋法公约》与国际海底管理局决策中的认知多样性。来源未提供摘要，具体法律论证、知识参与机制、案例和结论需查看原文。",
       "editorial": {
@@ -23615,7 +23672,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1515e93a23452f9cba590193",
@@ -23792,7 +23849,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "108cf5e92ab042ca454a1d9a",
@@ -23994,7 +24051,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0c032b3645794a0d8b6cd888",
@@ -24023,7 +24080,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "台湾冲浪资源可持续性的空间差异及政策含义",
       "summaryZh": "这条记录聚焦台湾冲浪资源可持续性的空间差异，以及对沿海政策和海洋教育的启示。来源未提供摘要，具体方法与结果需查看原文，目前不能确认评估标准、具体地区或差异成因。",
       "editorial": {
@@ -24200,7 +24257,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北海中上层拖网渔业如何减少海豹兼捕",
       "summaryZh": "文章评估由行业推动的海豹兼捕缓解措施，重点涉及北海中上层拖网渔业的排除装置及政策含义。来源未提供摘要，装置设计、试验条件、减捕效果与管理建议需查看原文。",
       "editorial": {
@@ -24292,7 +24349,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "智利渔业补贴如何转向更清洁的生产方式",
       "summaryZh": "文章讨论智利通过更清洁的生产方式重新引导渔业补贴，以服务海洋可持续利用。来源未提供摘要，具体方法与结果需查看原文，目前无法确认其政策方案、评估指标或实际影响。",
       "editorial": {
