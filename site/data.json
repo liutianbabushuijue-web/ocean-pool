@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-11-28T20:23:42Z",
-    "lastAttemptAt": "2026-11-28T20:23:35Z",
-    "lastSuccessAt": "2026-11-28T20:23:41Z",
+    "generatedAt": "2026-11-29T07:44:46Z",
+    "lastAttemptAt": "2026-11-29T07:44:41Z",
+    "lastSuccessAt": "2026-11-29T07:44:45Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
     "totalItems": 801,
-    "successfulSources": 24,
+    "successfulSources": 23,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4365, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:41Z",
         "itemCount": 20,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:36Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:41Z",
         "itemCount": 6,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:41Z",
         "itemCount": 2,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 8,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:41Z",
         "itemCount": 3,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 9,
         "error": null
       },
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 40,
         "error": null
       },
@@ -148,8 +148,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 30,
         "error": null
       },
@@ -162,8 +162,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 25,
         "error": null
       },
@@ -175,11 +175,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
         "lastSuccessAt": "2026-11-28T20:23:35Z",
         "itemCount": 38,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-ices-jms",
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
         "lastSuccessAt": "2026-11-28T08:09:59Z",
         "itemCount": 40,
         "error": "OSError: HTTP 429"
@@ -204,8 +204,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 45,
         "error": null
       },
@@ -218,8 +218,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 145,
         "error": null
       },
@@ -232,8 +232,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:42Z",
         "itemCount": 29,
         "error": null
       },
@@ -246,8 +246,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:35Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:43Z",
         "itemCount": 16,
         "error": null
       },
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:38Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:45Z",
         "itemCount": 30,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:41Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:44Z",
         "itemCount": 9,
         "error": null
       },
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:36Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:43Z",
         "itemCount": 187,
         "error": null
       },
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:36Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:43Z",
         "itemCount": 36,
         "error": null
       },
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:36Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:43Z",
         "itemCount": 52,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:36Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:43Z",
         "itemCount": 2,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:37Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:44Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:37Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:45Z",
         "itemCount": 11,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-11-28T20:23:35Z",
-        "lastSuccessAt": "2026-11-28T20:23:37Z",
+        "lastAttemptAt": "2026-11-29T07:44:41Z",
+        "lastSuccessAt": "2026-11-29T07:44:44Z",
         "itemCount": 7,
         "error": null
       },
@@ -13836,7 +13836,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "惯性振荡如何影响示踪物扩散",
       "summaryZh": "文章关注惯性振荡与示踪物扩散之间的联系，涉及海洋中物质输运的动力过程。来源未提供摘要，具体方法与结果需查看原文，不能仅据标题判断扩散增强或减弱。",
       "editorial": {
@@ -13904,7 +13904,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f405225398371b3f1ff44dcf",
@@ -14420,7 +14420,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ebb03c853b1eb8f8608a6481",
@@ -14486,7 +14486,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用SWAN与WRF模型研究沿岸风急流对峡湾波浪的影响",
       "summaryZh": "题名介绍结合SWAN与WRF模型，考察沿岸风急流如何影响峡湾内波浪。来源未提供摘要，具体方法与结果需查看原文，目前无法确认模型设置、验证资料或波浪变化幅度。",
       "editorial": {
@@ -14653,7 +14653,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "不同临界条件下内波在三维海山上的反射",
       "summaryZh": "这条记录聚焦内波遇到三维海山时的反射，以及不同临界条件之间的差异。来源未提供摘要，具体方法与结果需查看原文，尚不能判断采用何种模型或哪些条件决定反射特征。",
       "editorial": {
@@ -15259,7 +15259,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "3DSeaVizKit：海洋数据时空交互可视化工具包",
       "summaryZh": "文章介绍面向海洋数据的时空交互可视化工具包3DSeaVizKit。来源未提供摘要，具体方法与结果需查看原文，目前无法判断它支持的数据类型、性能表现或实际应用效果。",
       "editorial": {
@@ -15574,7 +15574,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d2f9a98768196b057e0d38b8",
@@ -16062,7 +16062,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "涡分辨地球系统模型改进墨西哥湾海平面季节模拟",
       "summaryZh": "题名报告涡分辨版本的社区地球系统模型用于改进墨西哥湾海平面季节周期模拟。来源未提供摘要，具体方法与结果需查看原文，改进幅度、比较基准和适用范围不能据题名确定。",
       "editorial": {
@@ -16100,7 +16100,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cc7c3ecd91b24d9ef68e748a",
@@ -16571,7 +16571,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c187ad27280ee4fab9593981",
@@ -17038,7 +17038,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b41ed573dce25855d895f9c5",
@@ -17307,7 +17307,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "aface3d42587e7c9a113d7d9",
@@ -17785,7 +17785,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "利用扩散式多智能模型开展ENSO概率预报",
       "summaryZh": "文章提出利用扩散式多智能模型开展ENSO概率预报，关注海气变化的概率预测。来源未提供摘要，具体方法与结果需查看原文，目前无法判断模型构成、预报提前期或准确率。",
       "editorial": {
@@ -18128,7 +18128,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9ead96b1ae9b914abce511f7",
@@ -18157,7 +18157,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "长江流域降水与东海叶绿素a浓度升高的机制",
       "summaryZh": "这条记录关注长江流域降水与东海叶绿素a浓度升高之间的关联机制。来源未提供摘要，具体方法与结果需查看原文，目前不能判断降水通过哪些过程起作用，也不能量化其贡献。",
       "editorial": {
@@ -18315,7 +18315,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "全球海洋模型中基于EnOI的MLD多尺度同化研究",
       "summaryZh": "文章在全球海洋模型中研究基于EnOI的多尺度同化对MLD的作用。来源未提供摘要，具体方法与结果需查看原文，不能仅从标题判断同化方案的改进幅度或适用海区。",
       "editorial": {
@@ -18503,7 +18503,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "垂向分辨率不足可能制造AMOC虚假多稳态",
       "summaryZh": "这项条目的标题关注海洋模型垂向分辨率不足，及其可能导致的与对流相关的AMOC虚假多稳态。来源未提供摘要，具体模型配置、分辨率试验、诊断依据与结果需查看原文。",
       "editorial": {
@@ -18617,7 +18617,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "93652f7fdf05a5a7748bd865",
@@ -18886,7 +18886,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "台风强迫结构对南海近惯性波生成与演变的影响",
       "summaryZh": "这篇条目研究台风强迫的结构如何影响南海近惯性波的生成和后续演变。来源未提供摘要，所涉及台风、观测或模拟方法、强迫变量及具体结果需查看原文。",
       "editorial": {
@@ -19133,7 +19133,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "利用有限漂流浮标观测学习马尾藻输送动力",
       "summaryZh": "研究主题是从有限的漂流浮标观测中学习有效的马尾藻输送动力，涉及资料有限时的输运描述。来源未提供摘要，具体海域、学习模型、训练与验证方法及预测表现需查看原文。",
       "editorial": {
@@ -19534,7 +19534,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "816a10129406a16953e6a89e",
@@ -19748,7 +19748,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "图神经网络数据同化：稀疏观测下的空间重建",
       "summaryZh": "这条记录介绍基于图神经网络的数据同化，用于观测稀疏条件下的空间重建。来源未提供摘要，具体方法与结果需查看原文，不能确认重建对象、训练资料或相对传统方法的性能。",
       "editorial": {
@@ -20073,7 +20073,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "72aa14c0c9f10aa2470af82b",
@@ -20309,7 +20309,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "6735a84ea794acf9c814dfdd",
@@ -20375,7 +20375,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "66f1023aba1261e7bf7e5e29",
@@ -20705,7 +20705,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "619ca07ed7b1e74515619cef",
@@ -21027,7 +21027,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "5b39d6bc2a481900850a9481",
@@ -21311,7 +21311,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "538a745bbbdad6ab59804a84",
@@ -21338,7 +21338,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "51f98070818ab3d11b45abb7",
@@ -21367,7 +21367,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用能量加权机器学习验证与校准中层海流",
       "summaryZh": "这条记录介绍能量加权机器学习在中层海流验证和校准中的应用。来源未提供摘要，具体方法与结果需查看原文，目前不能确定输入观测、校准对象或与其他方法相比的精度变化。",
       "editorial": {
@@ -21602,7 +21602,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "结合人工神经网络与概率圆的长江口风暴潮预报",
       "summaryZh": "该条目提出面向长江口的风暴潮预报系统，标题说明其结合人工神经网络与概率圆方法。来源未提供摘要，具体输入资料、系统构建、预报时效、误差及验证结果需查看原文。",
       "editorial": {
@@ -22226,7 +22226,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海上风电场对北海及丹麦海峡湍流和水文的短期影响",
       "summaryZh": "该研究关注海上风电场对北海与丹麦海峡区域海洋湍流和水文条件的短期影响。来源未提供摘要，风场范围、资料或模型、时间尺度、变化幅度及影响机制需查看原文。",
       "editorial": {
@@ -22316,7 +22316,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "采用五阶WENO混合格式的水平二维Boussinesq波浪模型",
       "summaryZh": "文章提出基于五阶WENO有限体积与有限差分混合格式的水平二维Boussinesq型模型。来源未提供摘要，具体方法与结果需查看原文，目前无法判断模型验证场景或相较已有方案的表现。",
       "editorial": {
@@ -23067,7 +23067,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "强分层河口盐度模拟：垂向网格、滤波与湍流方案的影响",
       "summaryZh": "研究模拟具有主要航道的强分层河口盐度变化，考察垂向网格、Shapiro滤波及湍流实现方式。来源未提供摘要，具体方法与结果需查看原文，尚不能确定哪种配置更接近观测。",
       "editorial": {
@@ -23413,7 +23413,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1cee38744f86a6f6ccb911c8",
@@ -23605,7 +23605,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用土壤—空气—水热交换改进浅海热力过程表征",
       "summaryZh": "题名讨论通过土壤、空气与水之间的热交换改进浅沿岸水域的热力过程表征。来源未提供摘要，具体方法与结果需查看原文，模型方案、适用条件和改进幅度尚无法确认。",
       "editorial": {
@@ -23819,7 +23819,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "12424efa754d7e9bdd6b9d24",
@@ -24319,7 +24319,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0570dec523dd4b338257dba8",
