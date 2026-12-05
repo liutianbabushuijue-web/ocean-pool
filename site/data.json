@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-04T21:02:04Z",
-    "lastAttemptAt": "2026-12-04T21:01:57Z",
-    "lastSuccessAt": "2026-12-04T21:02:02Z",
+    "generatedAt": "2026-12-05T08:07:41Z",
+    "lastAttemptAt": "2026-12-05T08:07:34Z",
+    "lastSuccessAt": "2026-12-05T08:07:40Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 892,
+    "totalItems": 893,
     "successfulSources": 19,
     "automaticSources": 26,
     "sourceStatus": [
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4374, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:35Z",
         "itemCount": 21,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:58Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:36Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:35Z",
         "itemCount": 7,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:58Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:36Z",
         "itemCount": 3,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:35Z",
         "itemCount": 9,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:35Z",
         "itemCount": 5,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:35Z",
         "itemCount": 12,
         "error": null
       },
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:00Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:37Z",
         "itemCount": 41,
         "error": null
       },
@@ -148,8 +148,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:37Z",
         "itemCount": 32,
         "error": null
       },
@@ -162,8 +162,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:00Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 26,
         "error": null
       },
@@ -176,7 +176,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": "2026-12-01T02:45:40Z",
         "itemCount": 38,
         "error": "OSError: HTTP 429"
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": "2026-12-02T03:11:04Z",
         "itemCount": 45,
         "error": "OSError: HTTP 429"
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": "2026-12-04T08:05:09Z",
         "itemCount": 48,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": "2026-12-03T07:55:49Z",
         "itemCount": 159,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": "2026-12-01T02:45:41Z",
         "itemCount": 29,
         "error": "OSError: HTTP 429"
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
         "lastSuccessAt": "2026-12-01T02:45:42Z",
         "itemCount": 17,
         "error": "OSError: HTTP 429"
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:02Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 33,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 11,
         "error": null
       },
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 218,
         "error": null
       },
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 36,
         "error": null
       },
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 67,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
         "itemCount": 3,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:02Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:40Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:02Z",
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:39Z",
         "itemCount": 11,
         "error": null
       },
@@ -372,9 +372,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-04T21:01:57Z",
-        "lastSuccessAt": "2026-12-04T21:02:01Z",
-        "itemCount": 10,
+        "lastAttemptAt": "2026-12-05T08:07:34Z",
+        "lastSuccessAt": "2026-12-05T08:07:38Z",
+        "itemCount": 11,
         "error": null
       },
       {
@@ -454,12 +454,40 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 207,
-      "pendingCount": 685,
+      "pendingCount": 686,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "39715097d3f74e777ebc6e7f",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "url": "https://www.nature.com/articles/s41467-026-80175-7",
+      "sourceId": "rss-nature-comms",
+      "sourceName": "Nature Communications",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "publishedDate": "2026-12-05",
+      "publishedDatePrecision": "day",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-05T08:07:38Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "seawater"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.1038/s41467-026-80175-7",
+      "sources": [
+        {
+          "id": "rss-nature-comms",
+          "name": "Nature Communications"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "a64bc26e45dd23b67cc74306",
       "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
@@ -488,7 +516,7 @@
     },
     {
       "id": "a4464ddf8d792f4cde5ca115",
-      "title": "UC San Diego is Tracking El Niño From Above",
+      "title": "UC San Diego Is Tracking El Niño From Above",
       "url": "https://scripps.ucsd.edu/news/uc-san-diego-tracking-el-nino-above",
       "sourceId": "rss-scripps",
       "sourceName": "Scripps Institution of Oceanography",
@@ -19880,7 +19908,7 @@
       "sourceId": "json-crossref-deep-sea-research",
       "sourceName": "Deep-Sea Research Part I (Crossref)",
       "publishedAt": null,
-      "publishedDate": "2026-12",
+      "publishedDate": "2027-02",
       "publishedDatePrecision": "month",
       "summary": "",
       "topics": [
