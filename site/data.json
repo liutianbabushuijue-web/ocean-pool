@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-07T08:40:14Z",
-    "lastAttemptAt": "2026-12-07T08:40:07Z",
-    "lastSuccessAt": "2026-12-07T08:40:13Z",
+    "generatedAt": "2026-12-08T02:23:29Z",
+    "lastAttemptAt": "2026-12-08T02:23:22Z",
+    "lastSuccessAt": "2026-12-08T02:23:28Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 919,
-    "successfulSources": 19,
+    "totalItems": 931,
+    "successfulSources": 21,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4374, column 6"
@@ -36,9 +36,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:08Z",
-        "itemCount": 21,
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:22Z",
+        "itemCount": 22,
         "error": null
       },
       {
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:09Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:23Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:07Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:22Z",
         "itemCount": 7,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:08Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:22Z",
         "itemCount": 3,
         "error": null
       },
@@ -92,9 +92,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:08Z",
-        "itemCount": 9,
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:24Z",
+        "itemCount": 10,
         "error": null
       },
       {
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:08Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:22Z",
         "itemCount": 5,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:08Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:22Z",
         "itemCount": 12,
         "error": null
       },
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:24Z",
         "itemCount": 41,
         "error": null
       },
@@ -148,8 +148,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:24Z",
         "itemCount": 32,
         "error": null
       },
@@ -162,7 +162,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
         "lastSuccessAt": "2026-12-06T20:45:10Z",
         "itemCount": 26,
         "error": "OSError: HTTP 429"
@@ -176,8 +176,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:25Z",
         "itemCount": 42,
         "error": null
       },
@@ -189,11 +189,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-06T20:45:10Z",
+        "status": "ok",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:26Z",
         "itemCount": 46,
-        "error": "OSError: HTTP 429"
+        "error": null
       },
       {
         "id": "json-crossref-marine-policy",
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
         "lastSuccessAt": "2026-12-06T20:45:10Z",
         "itemCount": 48,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
         "lastSuccessAt": "2026-12-05T20:43:56Z",
         "itemCount": 168,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
         "lastSuccessAt": "2026-12-06T20:45:10Z",
         "itemCount": 33,
         "error": "OSError: HTTP 429"
@@ -245,11 +245,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-06T20:45:10Z",
-        "itemCount": 22,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:26Z",
+        "itemCount": 23,
+        "error": null
       },
       {
         "id": "rss-mbari",
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:27Z",
         "itemCount": 33,
         "error": null
       },
@@ -274,9 +274,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:12Z",
-        "itemCount": 11,
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:25Z",
+        "itemCount": 12,
         "error": null
       },
       {
@@ -288,9 +288,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
-        "itemCount": 219,
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:26Z",
+        "itemCount": 225,
         "error": null
       },
       {
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:26Z",
         "itemCount": 36,
         "error": null
       },
@@ -316,9 +316,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:11Z",
-        "itemCount": 68,
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:26Z",
+        "itemCount": 69,
         "error": null
       },
       {
@@ -330,9 +330,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:12Z",
-        "itemCount": 3,
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:26Z",
+        "itemCount": 4,
         "error": null
       },
       {
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:13Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:28Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:12Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:27Z",
         "itemCount": 11,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-07T08:40:07Z",
-        "lastSuccessAt": "2026-12-07T08:40:12Z",
+        "lastAttemptAt": "2026-12-08T02:23:22Z",
+        "lastSuccessAt": "2026-12-08T02:23:28Z",
         "itemCount": 12,
         "error": null
       },
@@ -454,12 +454,69 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 207,
-      "pendingCount": 712,
+      "pendingCount": 724,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "c149b192769f6e552b1b8221",
+      "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
+      "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-07T21:42:41Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canada. The finding may offer researchers insights into wolf longevity and the role older anima",
+      "topics": [],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338389",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "6b58fcebffa32fa4870dfe9f",
+      "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+      "sourceId": "rss-carbonbrief",
+      "sourceName": "Carbon Brief",
+      "publishedAt": "2026-12-07T20:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbo",
+      "topics": [
+        "biology",
+        "climate"
+      ],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coral",
+        "reef",
+        "reefs",
+        "sea"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-carbonbrief",
+          "name": "Carbon Brief"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "eb78f32b9829a5fd4b3cf330",
       "title": "Indonesia’s river dolphins face steep decline, but conservation actions may show promise: Study",
@@ -517,6 +574,109 @@
       "stale": false
     },
     {
+      "id": "d3ca8840aeae01a09066fa84",
+      "title": "Assessing micro-power marine energy harvesting and synergistic spatial planning in weak hydrodynamic environments: a case study of Daya Bay, China",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1836951",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionThe accelerated digitalization of off-grid marine infrastructure necessitates reliable and autonomous power sources. However, conventional marine renewable energy assessments exhibit a strong bias toward open-ocean environments",
+      "topics": [],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine",
+        "ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c13a991ed64e35478702afbf",
+      "title": "Spatial heterogeneity and station-selection sensitivity of 0–1 m sediment organic carbon density within subtropical Halophila ovalis habitat in Tieshangang Bay, China",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1994759",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "Sediment heterogeneity can make carbon-density estimates sensitive to station selection. We examined sediment organic carbon density, vertical profiles, and grain-size associations at six stations within subtropical Halophila ovalis habitat",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "7f74dce68f65bbc60ea58345",
+      "title": "A model-free autonomous rudder control framework for inland waterway vessels",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1961521",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "Safe and efficient navigation in inland waterways requires precise lateral positioning, adaptive obstacle avoidance, and robust handling of hydrodynamic disturbances. Traditional marine autopilots—designed for open-sea straight-line course-",
+      "topics": [],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine",
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "7562235a1c755a9f5bf7146c",
+      "title": "Compatibility assessment of three-dimensional sea use under ecological constraints: a case study of representative sea areas in Zhejiang Province, China",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1993133",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionThree-dimensional sea use is expanding rapidly in coastal China, creating a growing need to assess the compatibility of emerging sea-use configurations under ecological constraints. Using representative sea areas in Zhejiang Pro",
+      "topics": [],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal",
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "488b48c7d2491adcd7ca6a95",
       "title": "Water, water, everywhere: open-loop scrubbers and Article 195 UNCLOS",
       "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2040444",
@@ -539,6 +699,80 @@
         {
           "id": "rss-frontiers-marine",
           "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "3345a36bd126ba798f500f15",
+      "title": "Fuel-based emission inventory, external cost assessment and operational environmental intensity of harbour craft: evidence from Tekirdağ Port, Türkiye",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1982922",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionHarbour craft play an essential role in port operations but can contribute significantly to atmospheric emissions.MethodsThis study developed a fuel-based emission inventory and external cost assessment for the complete harbour",
+      "topics": [],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "23c2b5ede18177f8bda5a418",
+      "title": "Behavioral responses to vessels do not elevate daily locomotor costs for common bottlenose dolphins in Sarasota Bay, Florida",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1852898",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "second",
+      "summary": "Short-term avoidance responses of cetaceans to vessels, including faster swim speeds, have been documented for decades. Because faster swim speeds involve greater energetic locomotor costs, repeated vessel encounters could have significant",
+      "topics": [
+        "biology"
+      ],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "05cb9a553c2dfb2d84992780",
+      "title": "Nitrogen and iron redox coupling altered iron formation composition in a cooling Precambrian ocean",
+      "url": "https://www.nature.com/articles/s41561-026-02146-3",
+      "sourceId": "rss-nature-geoscience",
+      "sourceName": "Nature Geoscience",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "publishedDate": "2026-12-07",
+      "publishedDatePrecision": "day",
+      "summary": "",
+      "topics": [],
+      "collectedAt": "2026-12-08T02:23:24Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.1038/s41561-026-02146-3",
+      "sources": [
+        {
+          "id": "rss-nature-geoscience",
+          "name": "Nature Geoscience"
         }
       ],
       "stale": false
@@ -593,6 +827,38 @@
         {
           "id": "rss-mongabay",
           "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "822127e9729a6d824af4c17f",
+      "title": "Join us for #CoralsWeek 2026",
+      "url": "https://www.noaa.gov/news/join-us-for-coralsweek-2026-ext",
+      "sourceId": "rss-noaa",
+      "sourceName": "NOAA News",
+      "publishedAt": "2026-12-04T18:50:53Z",
+      "publishedDate": "2026-12-04",
+      "publishedDatePrecision": "second",
+      "summary": "Join us for #CoralsWeek 2026 Embrace the beauty and importance of coral reef ecosystems A group of parrotfish swim over a healthy coral reef at Wake Atoll in the western Pacific Ocean. (Image credit: NOAA Pacific Islands Fisheries Science C",
+      "topics": [
+        "biology",
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-08T02:23:22Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coral",
+        "fisheries",
+        "ocean",
+        "pacific ocean",
+        "reef"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-noaa",
+          "name": "NOAA News"
         }
       ],
       "stale": false
@@ -2287,7 +2553,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "780b87df50d0d78bd65283db",
@@ -2459,7 +2725,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c91c302ba7acdd45b4a06ec7",
@@ -2489,7 +2755,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b2d9b9b6c833adb6fb683079",
@@ -2519,7 +2785,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b1d3f692e4d5f2b9fa979b61",
@@ -2577,7 +2843,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c34266da3e380b62046315d",
@@ -2714,7 +2980,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7c669efa59fcf3060e4c834d",
@@ -2879,7 +3145,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2cd925c3266d842af26a3076",
@@ -6438,6 +6704,34 @@
       "stale": false
     },
     {
+      "id": "0ab6df6dca71abd3d02f069e",
+      "title": "New Study Shows Ocean Taking Up Growing Share of Carbon Emissions",
+      "url": "https://scripps.ucsd.edu/news/new-study-shows-ocean-taking-growing-share-carbon-emissions",
+      "sourceId": "rss-scripps",
+      "sourceName": "Scripps Institution of Oceanography",
+      "publishedAt": "2026-11-12T22:19:26Z",
+      "publishedDate": "2026-11-12",
+      "publishedDatePrecision": "second",
+      "summary": "The ocean has been absorbing carbon dioxide from fossil fuel emissions at an increasing rate since 1990, while the net uptake of carbon by forests, soils and other land ecosystems has not grown, according to a new study led by scientists at",
+      "topics": [
+        "biology",
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-08T02:23:25Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-scripps",
+          "name": "Scripps Institution of Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "dda0d5dacd54f5fb256d3666",
       "title": "US renews push to open Pacific marine protected area to fishing",
       "url": "https://news.mongabay.com/short-article/2026/11/us-renews-push-to-open-pacific-marine-protected-area-to-fishing/",
@@ -9196,7 +9490,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f6864da4d7268cf54601b5f2",
@@ -9226,7 +9520,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd6848454662765e584d672b",
@@ -9256,7 +9550,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d4e8bf7289cad762bc01e819",
@@ -9285,7 +9579,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d457bf0b64e7e5d9b8e0d664",
@@ -9314,7 +9608,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "aab22fd8d0b403f98cfb23e4",
@@ -9343,7 +9637,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a20b9d191822d5817d233a43",
@@ -9372,7 +9666,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6df99a03e034052ac5d25412",
@@ -9401,7 +9695,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "60778ff7525e98f5ed2840b3",
@@ -9428,7 +9722,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "548cc75504901e3e1a1a0368",
@@ -9459,7 +9753,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50ffd16ae31d6c28ada70089",
@@ -9488,7 +9782,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3e2b7122360eb256252cbfe6",
@@ -9517,7 +9811,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "331f3af746c7592296bda741",
@@ -9546,7 +9840,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0af9d3fd8b8df90c08596b1e",
@@ -9575,7 +9869,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0a341bc0cf1ae5925e5341ea",
@@ -9604,7 +9898,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "08b81f6e1c84d07f9a4c61b6",
@@ -9634,7 +9928,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "788a4a472b1f0b5151c096cb",
@@ -13845,7 +14139,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e7302fb3d4648111c5928dc9",
@@ -13875,7 +14169,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d0534202459675b69f7cbe39",
@@ -13910,7 +14204,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cee6324ab81ab99780969d68",
@@ -13940,7 +14234,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cdf67a45e5430a440797a73d",
@@ -13969,7 +14263,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b27e4ae21cb9045e8a31c467",
@@ -13997,7 +14291,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a215c06385e5bf729279a7a8",
@@ -14026,7 +14320,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a20a86656030c1deae06e160",
@@ -14053,7 +14347,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9eba5fb51805da2e686af560",
@@ -14084,7 +14378,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9ac0a4de047bdeb616e43e23",
@@ -14111,7 +14405,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "85173dff7ffa94aeb32ba686",
@@ -14138,7 +14432,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "81c9c34a27c254318e7f208d",
@@ -14167,7 +14461,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7aa820e01793b15bd72d1567",
@@ -14196,7 +14490,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7003fc8cc90fc940c64f3469",
@@ -14226,7 +14520,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5b263774ed8c015911d9b257",
@@ -14257,7 +14551,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "52550c6e1f69b41aa960ecdd",
@@ -14286,7 +14580,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "464a5d3e25332733a2b8cefd",
@@ -14315,7 +14609,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "44825471bb104103778a4511",
@@ -14344,7 +14638,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4141f5cc27101ed9405513f3",
@@ -14371,7 +14665,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3c6e8ce436dd19f1e98a126e",
@@ -14401,7 +14695,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "31b2edcb9ee4cec7d20dedf6",
@@ -14430,7 +14724,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1876ad692e0928d4462a8e16",
@@ -14459,7 +14753,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "107e599d68bb0a8bbffce764",
@@ -14488,7 +14782,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "38010cf5ac521a3610564a86",
@@ -14592,7 +14886,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "变暖的地中海东部，冬季浮游植物如何变化",
       "summaryZh": "研究结合冬季现场调查与20年卫星记录，分析地中海东部浮游植物变化。更暖、层化更强的东部海水中叶绿素较低，蓝细菌贡献更高；长期资料显示，叶绿素损失在原本浓度较高的冬春时期尤为明显，体现了变暖与群落、营养环境的关联。",
       "editorial": {
@@ -15552,7 +15846,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ff200ce251e7cacdc7f2e9d9",
@@ -15871,7 +16165,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f4dd4858e588077485d4acdd",
@@ -16173,6 +16467,36 @@
         }
       ],
       "stale": true
+    },
+    {
+      "id": "f1f720c903964fae9e2ab6c9",
+      "title": "Closing the Carbon Budget of Australia's LOAC: Fluxes, Anthropogenic Alterations, and Research Priorities",
+      "url": "https://doi.org/10.1029/2026gb009208",
+      "sourceId": "json-crossref-global-biogeochem",
+      "sourceName": "Global Biogeochemical Cycles (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2026-12",
+      "publishedDatePrecision": "month",
+      "summary": "Abstract The land‐to‐ocean aquatic continuum (LOAC) is a major pathway that transports, stores, processes, and emits carbon along inland and coastal waters. Here, we provide a data‐driven, integrated estimate of carbon fluxes across the Aus",
+      "topics": [
+        "chemistry",
+        "climate"
+      ],
+      "collectedAt": "2026-12-08T02:23:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal",
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.1029/2026gb009208",
+      "sources": [
+        {
+          "id": "json-crossref-global-biogeochem",
+          "name": "Global Biogeochemical Cycles (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "f0f225a48fc23af6db47cd72",
@@ -16806,7 +17130,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北太平洋副热带环流区气溶胶微量元素的季节输入",
       "summaryZh": "研究利用夏威夷两年逐周气溶胶采样与铍-7示踪，估算北太平洋副热带环流区微量元素的沉降。春季亚洲沙尘主导全年输入，夏末秋初还有一次增强期，可能包含夏威夷本地来源；这些季节差异或影响表层海洋微生物的营养限制。",
       "editorial": {
@@ -16910,7 +17234,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e4c3ddb14c16c68e08fcd281",
@@ -17626,7 +17950,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "热带海洋主导全球海洋羰基硫排放的估算",
       "summaryZh": "研究用船测资料与环境数据建立模型，估算海洋羰基硫排放为每年270±28吉克硫，其中约一半源自二硫化碳。热带海域贡献突出，总量仍低于多数大气反推估计，提示预算差异可能与陆地吸收被高估有关，而非必然存在遗漏的海洋来源。",
       "editorial": {
@@ -17694,7 +18018,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d4936df858edd3483702a25b",
@@ -18191,7 +18515,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cdd27a2dec3b4cbc737b2b4d",
@@ -18449,7 +18773,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "南大洋海气二氧化碳通量对增排与移除的非对称响应",
       "summaryZh": "模型实验先让大气二氧化碳逐年增加，再对称减少，检验南大洋碳汇能否恢复。移除可在约百年内逆转吸收区域的空间变化，但海洋内部碳储存与热量响应存在滞后，使其在减排后至少50年仍为净碳源；结果属于所设理想化情景。",
       "editorial": {
@@ -18584,7 +18908,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "卡斯卡迪亚沿岸甲烷排放受局地源与短时事件影响",
       "summaryZh": "研究以高分辨率浓度和碳同位素测量区分美国卡斯卡迪亚沿岸的甲烷来源。哥伦比亚河羽状流覆盖不到研究区一成，却贡献约24%的观测期排放；上升流时期的日排放超过平稳时期三倍，显示局地与短时过程的重要性。",
       "editorial": {
@@ -19192,7 +19516,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海底地下水排放对近岸总汞与甲基汞通量的贡献",
       "summaryZh": "研究汇总中国沿岸44组新观测及全球20组既有观测，估算非热液海底地下水排放携带的汞。结果表明，其溶解总汞输入可与河流相当，甲基汞则可能是近岸海洋已知最大的外部来源；估算范围较宽，热液地下水贡献仍是知识缺口。",
       "editorial": {
@@ -19837,7 +20161,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "自主传感器揭示红海离岸珊瑚礁的代谢变化",
       "summaryZh": "研究在红海中部珊瑚礁部署总碱度、pH和溶解氧等自主传感器，连续观测数月。礁后与礁前水化学日变化不同，礁后碳酸盐系统变化约87%与净群落生产有关；2023年的代谢特征与历史红海观测接近，不能简单视为近期才发生的变化。",
       "editorial": {
@@ -20950,7 +21274,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "镭同位素示踪南太平洋微量元素的边界输入",
       "summaryZh": "研究沿GEOTRACES GP17-OCE断面测量镭同位素，追踪南太平洋和南大洋的边界交换。结果将广泛的次表层镭信号与坎贝尔高原形成的模态水相联系，并识别出太平洋—南极海岭热液输入，提示现有微量元素模型可能遗漏这些输运过程。",
       "editorial": {
@@ -21921,7 +22245,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8660f3f5964e86fd6d17f3c1",
@@ -22711,7 +23035,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "76b2ae9d9ed55d9628cd8e0f",
@@ -23618,7 +23942,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "604d3815d348f67d047cc64f",
@@ -24072,7 +24396,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "54958cd299fdbd966c6e1076",
@@ -24259,7 +24583,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "亚马孙河羽状流如何调节热带西大西洋碳酸盐化学",
       "summaryZh": "研究结合盐度、碳酸盐系统和生物地球化学指标的气候态空间差异，估算亚马孙河羽状流影响。湿季受影响海区多项碳化学指标降低约8%—10%；淡水稀释、生物吸碳及海流外输共同调节更大范围的海表二氧化碳状态。",
       "editorial": {
@@ -24603,7 +24927,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49c1fabdd38c47b3233be084",
@@ -24760,7 +25084,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "47e4a8e5083345b471c7c450",
@@ -25014,7 +25338,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "40fabf3656af12b5cda655fa",
@@ -26592,7 +26916,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "196544f340d918b4772027b8",
