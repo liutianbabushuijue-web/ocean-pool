@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-08T18:52:20Z",
-    "lastAttemptAt": "2026-12-08T18:52:04Z",
-    "lastSuccessAt": "2026-12-08T18:52:09Z",
+    "generatedAt": "2026-12-09T11:44:53Z",
+    "lastAttemptAt": "2026-12-09T11:44:44Z",
+    "lastSuccessAt": "2026-12-09T11:44:51Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 936,
+    "totalItems": 943,
     "successfulSources": 18,
     "automaticSources": 26,
     "sourceStatus": [
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4374, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:05Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:44Z",
         "itemCount": 22,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:05Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:45Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:44Z",
         "itemCount": 8,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:44Z",
         "itemCount": 3,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:05Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:45Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:05Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:44Z",
         "itemCount": 5,
         "error": null
       },
@@ -120,9 +120,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:05Z",
-        "itemCount": 12,
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:44Z",
+        "itemCount": 13,
         "error": null
       },
       {
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:47Z",
         "itemCount": 42,
         "error": null
       },
@@ -148,8 +148,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:07Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:50Z",
         "itemCount": 32,
         "error": null
       },
@@ -161,11 +161,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-08T18:52:08Z",
         "itemCount": 26,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-ocean-modelling",
@@ -176,7 +176,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-08T02:23:25Z",
         "itemCount": 42,
         "error": "OSError: HTTP 429"
@@ -189,11 +189,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T02:23:26Z",
-        "itemCount": 46,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:51Z",
+        "itemCount": 47,
+        "error": null
       },
       {
         "id": "json-crossref-marine-policy",
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-06T20:45:10Z",
         "itemCount": 48,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-05T20:43:56Z",
         "itemCount": 168,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-06T20:45:10Z",
         "itemCount": 33,
         "error": "OSError: HTTP 429"
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-08T02:23:26Z",
         "itemCount": 23,
         "error": "OSError: HTTP 429"
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:48Z",
         "itemCount": 34,
         "error": null
       },
@@ -273,11 +273,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T02:23:25Z",
+        "status": "ok",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:49Z",
         "itemCount": 12,
-        "error": "OSError: public source connection failed"
+        "error": null
       },
       {
         "id": "rss-frontiers-marine",
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:48Z",
         "itemCount": 225,
         "error": null
       },
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:48Z",
         "itemCount": 36,
         "error": null
       },
@@ -316,9 +316,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
-        "itemCount": 70,
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:49Z",
+        "itemCount": 74,
         "error": null
       },
       {
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:49Z",
         "itemCount": 5,
         "error": null
       },
@@ -343,11 +343,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
         "lastSuccessAt": "2026-12-08T18:52:09Z",
         "itemCount": 1,
-        "error": null
+        "error": "OSError: HTTP 503"
       },
       {
         "id": "rss-newscientist",
@@ -358,9 +358,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:09Z",
-        "itemCount": 11,
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:51Z",
+        "itemCount": 12,
         "error": null
       },
       {
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-08T18:52:04Z",
-        "lastSuccessAt": "2026-12-08T18:52:08Z",
+        "lastAttemptAt": "2026-12-09T11:44:44Z",
+        "lastSuccessAt": "2026-12-09T11:44:51Z",
         "itemCount": 12,
         "error": null
       },
@@ -454,12 +454,180 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 730,
+      "pendingCount": 737,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "8f6d649127d9cdddcc98386b",
+      "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
+      "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-09T11:35:56Z",
+      "publishedDate": "2026-12-09",
+      "publishedDatePrecision": "second",
+      "summary": "Two commercially harvested species of sea cucumber may live decades longer than previously known, according to a pair of recent studies conducted in the Great Barrier Reef. The findings of the two studies, on the leopardfish (Bohadschia arg",
+      "topics": [
+        "biology",
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-09T11:44:49Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "fisheries",
+        "reef",
+        "sea"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338441",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "27679c93dacb00f51d553852",
+      "title": "Repeated island sale listings raise questions over Indonesia’s coastal oversight",
+      "url": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-09T10:45:12Z",
+      "publishedDate": "2026-12-09",
+      "publishedDatePrecision": "second",
+      "summary": "The Indonesian government says it’s investigating the $3 million listing of an islet for sale online, after it was flagged by a watchdog group for violating a law prohibiting the sale of entire islands. Pulau Jantai, a 2-hectare (5-acre) is",
+      "topics": [],
+      "collectedAt": "2026-12-09T11:44:49Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338546",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "859a85190547aa1874ec5beb",
+      "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation",
+      "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-09T09:27:20Z",
+      "publishedDate": "2026-12-09",
+      "publishedDatePrecision": "second",
+      "summary": "Surprising many officials attending a government meeting on Nov. 19, the Ministry of Fisheries and Livestock of Bangladesh, which is not mandated to oversee wildlife affairs, proposed a new law to legalize commercial farming of varied wildl",
+      "topics": [
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-09T11:44:49Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "fisheries"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338434",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "8a9a52a106c4b0eb18672284",
+      "title": "There is growing evidence that the AMOC is already weakening",
+      "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/",
+      "sourceId": "rss-newscientist",
+      "sourceName": "New Scientist",
+      "publishedAt": "2026-12-09T07:00:00Z",
+      "publishedDate": "2026-12-09",
+      "publishedDatePrecision": "second",
+      "summary": "Global warming will decelerate ocean circulation at some point, and mounting evidence demonstrates the slow-down of the AMOC has already begun",
+      "topics": [
+        "climate",
+        "physical"
+      ],
+      "collectedAt": "2026-12-09T11:44:51Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-newscientist",
+          "name": "New Scientist"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "d46e883f1d3ce22190fa562b",
+      "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
+      "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-08T23:25:15Z",
+      "publishedDate": "2026-12-08",
+      "publishedDatePrecision": "second",
+      "summary": "In southern Pakistan’s Sindh province, few riverine species carry as much cultural and culinary weight as the palla (Tenualosa ilisha), a migratory shad known across India and Bangladesh as hilsa. Every year, adult palla enter the Indus Riv",
+      "topics": [],
+      "collectedAt": "2026-12-09T11:44:49Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338250",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "bcb4ffafa29dd699010f783f",
+      "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
+      "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+      "sourceId": "rss-eos",
+      "sourceName": "Eos (AGU)",
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "publishedDate": "2026-12-08",
+      "publishedDatePrecision": "second",
+      "summary": "This year’s report on changes to the warming Arctic reveals concerning new records related to ice loss, tundra greenness, and ocean acidification.",
+      "topics": [
+        "chemistry",
+        "climate",
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-09T11:44:44Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-eos",
+          "name": "Eos (AGU)"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "3c89e2d8a32aa72b728b4d5e",
       "title": "As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary)",
@@ -999,7 +1167,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "64bc852dff4e8208639a169d",
@@ -1564,7 +1732,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c00e6ff033bee385b942f00d",
@@ -2206,7 +2374,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f51122da066a194b5baba167",
@@ -2838,7 +3006,39 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "d6273b4a337b196d01c0c946",
+      "title": "Modelling climate and fishing scenarios of the South Brazil Shelf Large Marine Ecosystem from an end-to-end perspective",
+      "url": "https://doi.org/10.1093/icesjms/fsag223",
+      "sourceId": "json-crossref-ices-jms",
+      "sourceName": "ICES Journal of Marine Science (Crossref)",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "publishedDate": "2026-11-27",
+      "publishedDatePrecision": "day",
+      "summary": "Abstract The combined effects of climate change and other anthropogenic pressures on marine biogeochemistry and fisheries remain underexplored in South Atlantic ecosystems such as the South Brazil Shelf (SBS). Here, we parameterized the end",
+      "topics": [
+        "biology",
+        "climate",
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-09T11:44:51Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "atlantic",
+        "fisheries",
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1093/icesjms/fsag223",
+      "sources": [
+        {
+          "id": "json-crossref-ices-jms",
+          "name": "ICES Journal of Marine Science (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "c91c302ba7acdd45b4a06ec7",
@@ -2868,7 +3068,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b2d9b9b6c833adb6fb683079",
@@ -2898,7 +3098,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b1d3f692e4d5f2b9fa979b61",
@@ -2956,7 +3156,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c34266da3e380b62046315d",
@@ -3093,7 +3293,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7c669efa59fcf3060e4c834d",
@@ -3258,7 +3458,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2cd925c3266d842af26a3076",
@@ -4775,7 +4975,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "87058be37b2eed6bd7acd6ff",
@@ -5796,7 +5996,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "24dacb53f3b17fed979c9a47",
@@ -5992,7 +6192,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "983e5aba514e9fcfd89e293c",
@@ -6786,7 +6986,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "aa7d5c336dbe068b702701c6",
@@ -6814,7 +7014,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0ab6df6dca71abd3d02f069e",
@@ -6842,7 +7042,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dda0d5dacd54f5fb256d3666",
@@ -7918,7 +8118,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0f323f48c484ebbccf4034fe",
@@ -8392,7 +8592,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "09f8c481a8a7b699aeb18593",
@@ -9487,7 +9687,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "85da87a3f13fd1039a35970e",
@@ -9603,7 +9803,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f6864da4d7268cf54601b5f2",
@@ -9633,7 +9833,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd6848454662765e584d672b",
@@ -9663,7 +9863,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d4e8bf7289cad762bc01e819",
@@ -9692,7 +9892,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d457bf0b64e7e5d9b8e0d664",
@@ -9721,7 +9921,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "aab22fd8d0b403f98cfb23e4",
@@ -9750,7 +9950,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a20b9d191822d5817d233a43",
@@ -9779,7 +9979,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6df99a03e034052ac5d25412",
@@ -9808,7 +10008,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "60778ff7525e98f5ed2840b3",
@@ -9835,7 +10035,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "548cc75504901e3e1a1a0368",
@@ -9866,7 +10066,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50ffd16ae31d6c28ada70089",
@@ -9895,7 +10095,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3e2b7122360eb256252cbfe6",
@@ -9924,7 +10124,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "331f3af746c7592296bda741",
@@ -9953,7 +10153,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0af9d3fd8b8df90c08596b1e",
@@ -9982,7 +10182,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0a341bc0cf1ae5925e5341ea",
@@ -10011,7 +10211,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "08b81f6e1c84d07f9a4c61b6",
@@ -10041,7 +10241,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "788a4a472b1f0b5151c096cb",
@@ -10091,7 +10291,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50f4bbe2a7776c25b9c3c9a7",
@@ -11967,7 +12167,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "激光雷达识别加利福尼亚海岸崖壁退缩热点",
       "summaryZh": "研究比较2016年和2023年的机载激光雷达资料，发现加利福尼亚海岸崖壁变化分布很不均匀，退缩热点多在中北部。全州约65%的崖壁出现超过研究阈值的可测变化；团队还提供公开地图，用于持续监测和沿海规划。",
       "editorial": {
@@ -12561,7 +12761,7 @@
           "name": "Physics World"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "书评：天体不稳定性如何影响人类历史",
       "summaryZh": "这是一篇关于Dagomar Degroot著作《Ripples on the Cosmic Ocean》的书评，主题是太阳系变化与人类历史之间的联系。来源节选只说明书评对象和作者，没有给出具体论证；题名中的“海洋”是比喻，并非海洋科学研究。",
       "editorial": {
@@ -13541,7 +13741,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海洋展馆将连续第五年参与全球气候谈判",
       "summaryZh": "Scripps与伍兹霍尔海洋研究所等机构宣布，海洋展馆将在2026年土耳其COP31期间继续组织科学交流与政策讨论。活动拟通过多场论坛连接海洋科学、气候行动与生物多样性议题；这是机构发布的活动安排，并非谈判已经取得的成果。",
       "editorial": {
@@ -13826,7 +14026,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海洋雪越黏，可能向深海输送更多碳",
       "summaryZh": "研究结合三维显微成像、细菌实验和计算模拟，分析海洋雪颗粒黏度对降解与下沉的影响。较黏区域更难被细菌侵入和分解，模型估计高黏度颗粒向深海输送的碳可超过低黏度颗粒六倍，为理解碳输送效率提供了机制线索。",
       "editorial": {
@@ -13892,7 +14092,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "表面重力波与内孤立波的粒子输运不能简单相加",
       "summaryZh": "数值模拟发现，表面重力波与内孤立波共同作用时，粒子位移不能由两者单独效应直接相加。仅用内孤立波估计，在同向传播时低估30%—46%，反向时高估200%—350%；波浪还会改变接触时间和沿轨迹的漂移。",
       "editorial": {
@@ -13965,7 +14165,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "播放健康珊瑚礁声音，能否吸引珊瑚与鱼类幼体",
       "summaryZh": "在夏威夷的野外试验中，研究者把健康礁区录音播放于人工结构附近，并结合不同定着表面。声音处理增加了珊瑚幼体定着，鱼类幼体数量约为对照的4—14倍；结果支持声音作为修复辅助方法，但尚不等于整个礁生态系统已经恢复。",
       "editorial": {
@@ -14035,7 +14235,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "斯克里普斯学生专访：Tommy Stone研究海平面变化",
       "summaryZh": "专访介绍应用海洋科学博士生Tommy Stone的研究：结合卫星测高、重力测量、海洋观测和计算模型，理解大地水准面与海洋动力对海面高度的贡献。文章也回顾其从物理和计算建模转向海洋研究的经历。",
       "editorial": {
@@ -14140,7 +14340,7 @@
           "name": "Scripps Institution of Oceanography"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "寻找耐热海带、建立种质库：加州水下森林修复研究",
       "summaryZh": "Scripps团队正结合潜水监测、耐热试验、遗传研究与种质保存，探索加州海带森林修复。早期试验发现部分物种耐热性较强，团队也计划扩大巨藻品系生物样本库；许多工作仍在进行，尚不能据此认定修复技术已经普遍有效。",
       "editorial": {
@@ -14215,7 +14415,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e7302fb3d4648111c5928dc9",
@@ -14245,7 +14445,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d0534202459675b69f7cbe39",
@@ -14280,7 +14480,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cee6324ab81ab99780969d68",
@@ -14310,7 +14510,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cdf67a45e5430a440797a73d",
@@ -14339,7 +14539,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b27e4ae21cb9045e8a31c467",
@@ -14367,7 +14567,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a215c06385e5bf729279a7a8",
@@ -14396,7 +14596,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a20a86656030c1deae06e160",
@@ -14423,7 +14623,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9eba5fb51805da2e686af560",
@@ -14454,7 +14654,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9ac0a4de047bdeb616e43e23",
@@ -14481,7 +14681,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "85173dff7ffa94aeb32ba686",
@@ -14508,7 +14708,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "81c9c34a27c254318e7f208d",
@@ -14537,7 +14737,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7aa820e01793b15bd72d1567",
@@ -14566,7 +14766,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7003fc8cc90fc940c64f3469",
@@ -14596,7 +14796,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5b263774ed8c015911d9b257",
@@ -14627,7 +14827,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "52550c6e1f69b41aa960ecdd",
@@ -14656,7 +14856,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "464a5d3e25332733a2b8cefd",
@@ -14685,7 +14885,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "44825471bb104103778a4511",
@@ -14714,7 +14914,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4141f5cc27101ed9405513f3",
@@ -14741,7 +14941,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3c6e8ce436dd19f1e98a126e",
@@ -14771,7 +14971,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "31b2edcb9ee4cec7d20dedf6",
@@ -14800,7 +15000,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1876ad692e0928d4462a8e16",
@@ -14829,7 +15029,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "107e599d68bb0a8bbffce764",
@@ -14858,7 +15058,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "38010cf5ac521a3610564a86",
@@ -15039,7 +15239,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海流与地形相互作用如何驱动深层边界流混合",
       "summaryZh": "研究以奥克尼海峡输送南极底层水的边界流为案例，用高分辨率模拟分析2017年观测所涉过程。海槛水力控制、剪切不稳定、坡面下沉及小尺度地形尾流均可产生湍流；这些过程随正压流和半日潮变化，影响混合及水团性质。",
       "editorial": {
@@ -15922,7 +16122,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ff200ce251e7cacdc7f2e9d9",
@@ -16023,7 +16223,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "fd59f0ebe3c3fc89429d7110",
@@ -16212,7 +16412,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f6fd030623b22ccbb05ca3a0",
@@ -16481,7 +16681,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海底峡谷中潮汐驱动驻波的简化理论模型",
       "summaryZh": "研究将海底峡谷简化为狭长矩形箱体，分析正压潮如何激发驻立内开尔文波。理论与理想化数值模拟均表明，波幅受潮汐强度、共振条件和峡谷宽长比影响；能量主要在潮汐输入与向外辐射的内潮之间平衡，结论仍基于简化地形。",
       "editorial": {
@@ -17243,7 +17443,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e6d2fec8ec6e9f31b3a6922b",
@@ -18648,7 +18848,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cd11f6db24a8b50352917166",
@@ -19533,7 +19733,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b86dcce3f42d4093162eeb93",
@@ -21756,7 +21956,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "东太平洋赤道中层海流为何整体向西流动",
       "summaryZh": "研究用理想化数值模拟分析赤道中层流、深层急流与季节内柳井波的联系。动量收支表明，柳井波对向西背景流的增强大于对向东背景流的影响，其作用在时间平均后未完全抵消，从而为向西的赤道中层流提供动量。",
       "editorial": {
@@ -21849,7 +22049,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海冰边缘区波浪衰减估计为何会出现高频回落",
       "summaryZh": "研究分析斯瓦尔巴周边四组波浪浮标资料，发现海冰中的波浪衰减总体随频率增强，但高频段可能变平或回落。仪器噪声与局地风能输入均会干扰估计；控制噪声并扣除风输入后，回落信号明显减弱。",
       "editorial": {
@@ -21924,7 +22124,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "8dc376b3a972d5d3def9fcd1",
@@ -22778,7 +22978,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7ea58c63ec948207b589ebb3",
@@ -22965,7 +23165,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "77b34dd1c205603b28daf25c",
@@ -23298,7 +23498,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "72aa14c0c9f10aa2470af82b",
@@ -23381,7 +23581,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "6fc34196de3ee733032a715b",
@@ -23884,7 +24084,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "62a19f4f16561c1199a4903c",
@@ -23914,7 +24114,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用海表数据推断深层海洋统计特征的生成式AI框架",
       "summaryZh": "研究采用基于分数的扩散模型，在理想化双环流模拟中从海表观测重建深层流速与浮力场。模型能够恢复主要环流和涡旋统计结构并给出不确定性，但海表分辨率越低、推断深度越大，预测能力越弱；尚不能等同于真实海域的普遍验证。",
       "editorial": {
@@ -25366,7 +25566,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "4413d8dfa58b4f4c87e3519c",
@@ -27616,7 +27816,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0c9143a73a3d873855a89ae8",
