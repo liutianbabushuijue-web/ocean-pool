@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-10T03:23:54Z",
-    "lastAttemptAt": "2026-12-10T03:23:49Z",
-    "lastSuccessAt": "2026-12-10T03:23:53Z",
+    "generatedAt": "2026-12-10T23:13:43Z",
+    "lastAttemptAt": "2026-12-10T23:13:37Z",
+    "lastSuccessAt": "2026-12-10T23:13:42Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 953,
-    "successfulSources": 20,
+    "totalItems": 970,
+    "successfulSources": 19,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,10 +22,10 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": null,
         "itemCount": 0,
-        "error": "ParseError: mismatched tag: line 4374, column 6"
+        "error": "ParseError: mismatched tag: line 4385, column 6"
       },
       {
         "id": "rss-noaa",
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
         "itemCount": 22,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:50Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
         "itemCount": 9,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
         "itemCount": 3,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,9 +106,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:49Z",
-        "itemCount": 5,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
+        "itemCount": 6,
         "error": null
       },
       {
@@ -120,9 +120,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:49Z",
-        "itemCount": 13,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:38Z",
+        "itemCount": 14,
         "error": null
       },
       {
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:50Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:40Z",
         "itemCount": 43,
         "error": null
       },
@@ -147,11 +147,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-09T11:44:50Z",
-        "itemCount": 32,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:40Z",
+        "itemCount": 33,
+        "error": null
       },
       {
         "id": "json-crossref-jpo",
@@ -162,7 +162,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": "2026-12-08T18:52:08Z",
         "itemCount": 26,
         "error": "OSError: HTTP 429"
@@ -175,11 +175,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": "2026-12-10T03:23:50Z",
         "itemCount": 43,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-ices-jms",
@@ -189,11 +189,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": "2026-12-10T03:23:51Z",
         "itemCount": 47,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-marine-policy",
@@ -203,11 +203,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-06T20:45:10Z",
-        "itemCount": 48,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:40Z",
+        "itemCount": 53,
+        "error": null
       },
       {
         "id": "json-crossref-marine-pollution",
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": "2026-12-05T20:43:56Z",
         "itemCount": 168,
         "error": "OSError: HTTP 429"
@@ -231,11 +231,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": "2026-12-10T03:23:51Z",
         "itemCount": 36,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-global-biogeochem",
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
         "lastSuccessAt": "2026-12-08T02:23:26Z",
         "itemCount": 23,
         "error": "OSError: HTTP 429"
@@ -260,9 +260,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:52Z",
-        "itemCount": 34,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
+        "itemCount": 35,
         "error": null
       },
       {
@@ -274,9 +274,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:52Z",
-        "itemCount": 12,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
+        "itemCount": 13,
         "error": null
       },
       {
@@ -288,9 +288,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:51Z",
-        "itemCount": 226,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
+        "itemCount": 229,
         "error": null
       },
       {
@@ -302,9 +302,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:51Z",
-        "itemCount": 36,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
+        "itemCount": 37,
         "error": null
       },
       {
@@ -316,9 +316,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:51Z",
-        "itemCount": 77,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
+        "itemCount": 79,
         "error": null
       },
       {
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:52Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
         "itemCount": 5,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:53Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:42Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,9 +358,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:53Z",
-        "itemCount": 12,
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:42Z",
+        "itemCount": 13,
         "error": null
       },
       {
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-10T03:23:49Z",
-        "lastSuccessAt": "2026-12-10T03:23:52Z",
+        "lastAttemptAt": "2026-12-10T23:13:37Z",
+        "lastSuccessAt": "2026-12-10T23:13:41Z",
         "itemCount": 12,
         "error": null
       },
@@ -454,12 +454,270 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 747,
+      "pendingCount": 764,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "6283378e8b1dafe643c49d7a",
+      "title": "Humpback whales use their huge fins as radiators to avoid overheating",
+      "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/",
+      "sourceId": "rss-newscientist",
+      "sourceName": "New Scientist",
+      "publishedAt": "2026-12-10T23:00:00Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "Humpbacks weather big swings in temperature as they migrate from Alaska to Hawaii, but their massive flukes and flippers could help shed huge amounts of heat",
+      "topics": [
+        "biology"
+      ],
+      "collectedAt": "2026-12-10T23:13:42Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "whale",
+        "whales"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-newscientist",
+          "name": "New Scientist"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "b7777fb27e56699bf151325a",
+      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+      "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-10T18:59:06Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "MALE, Maldives (AP) — The president of the Maldives declared a state of disaster Thursday as Cyclone Kaani approached the Indian Ocean archipelago and authorities urged people to stock up on food, water and medicines. Residents and holidaym",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "indian ocean",
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338890",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c91a80e361d2f14233d54147",
+      "title": "UC San Diego Expands Efforts to Improve Atmospheric River Forecasting Amidst Record-Breaking El Niño",
+      "url": "https://scripps.ucsd.edu/news/uc-san-diego-expands-efforts-improve-atmospheric-river-forecasting-amidst-record-breaking-el",
+      "sourceId": "rss-scripps",
+      "sourceName": "Scripps Institution of Oceanography",
+      "publishedAt": "2026-12-10T17:47:57Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "The U.S. West Coast is currently experiencing what may be the strongest El Niño on record. Ocean temperatures in the Pacific are rising, supercharged swells are pummeling shorelines, and atmospheric rivers have started dumping unprecedented",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-scripps",
+          "name": "Scripps Institution of Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "4794c1fe8063ecf9c03323a1",
+      "title": "‘Landmark’ agreement on managing bluefin tuna adopted at Pacific fisheries summit",
+      "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-10T17:19:47Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "The international organization responsible for managing tuna fisheries in the Western and Central Pacific has approved a long-term management plan for Pacific bluefin tuna. The decision aims to safeguard the future of a species that, just a",
+      "topics": [
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "fisheries"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-338776",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c8bb54a9004175176c93e78d",
+      "title": "MBARI video observations help shed new light on the lives of elusive deep-sea anglerfishes",
+      "url": "https://www.mbari.org/news/mbari-video-observations-help-shed-new-light-on-the-lives-of-elusive-deep-sea-anglerfishes/",
+      "sourceId": "rss-mbari",
+      "sourceName": "MBARI",
+      "publishedAt": "2026-12-10T16:59:34Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "New research led by MBARI collaborators at JAMSTEC examined video observations of midwater anglerfishes to better understand their distribution, habitat preferences, and behaviors. The post MBARI video observations help shed new light on th",
+      "topics": [
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-mbari",
+          "name": "MBARI"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "a94af6fc5e8f30d8a181135d",
+      "title": "Salton Sea Dust Raises Preterm Birth Risks",
+      "url": "https://eos.org/articles/salton-sea-dust-raises-preterm-birth-risks",
+      "sourceId": "rss-eos",
+      "sourceName": "Eos (AGU)",
+      "publishedAt": "2026-12-10T14:24:40Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "Health risks were elevated even more for pregnant people from socially vulnerable communities.",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:38Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-eos",
+          "name": "Eos (AGU)"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "d38d4ced0756657ea5f6ec07",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "sourceId": "rss-sciencedaily-ocean",
+      "sourceName": "ScienceDaily Oceanography",
+      "publishedAt": "2026-12-10T03:10:07Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavo",
+      "topics": [
+        "engineering"
+      ],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-sciencedaily-ocean",
+          "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "9456091ac2e002e2e88a5003",
+      "title": "Correction: Evaluation of all three pinniped families to triannual vaccination with an inactivated rabies vaccine",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2075234",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "35654ea8cda1b7bc638d17b9",
+      "title": "Loss of structural habitat leads to complex patterns in catches of fish and mobile macroinvertebrates",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1791584",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "Inshore structural habitats formed by primary producers support substantial productivity. Along with other stresses, these relationships are threatened by human activities that diminish water clarity and result in detrimental reductions in",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "2f560f23c8ed327f1876e031",
+      "title": "Rubber greenness weakly tracks soil moisture and annual freshwater deficits above the Nandu River estuary",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2058997",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionCanopy greenness is widely used to monitor forest drought, but its ability to indicate freshwater deficits upstream of estuaries remains uncertain.MethodsWe compared rubber plantations with persistent non-rubber forest of mixed",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "estuary"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "efd91c3be3aa38aa608999e2",
       "title": "Dugongs could play a surprising role in boosting marine carbon storage",
@@ -3148,7 +3406,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d6273b4a337b196d01c0c946",
@@ -3180,7 +3438,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c91c302ba7acdd45b4a06ec7",
@@ -3210,7 +3468,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b2d9b9b6c833adb6fb683079",
@@ -3240,7 +3498,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b1d3f692e4d5f2b9fa979b61",
@@ -3269,7 +3527,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a21d873517bb6a4846624c27",
@@ -3298,7 +3556,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9c34266da3e380b62046315d",
@@ -3435,7 +3693,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7c669efa59fcf3060e4c834d",
@@ -3600,7 +3858,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "2cd925c3266d842af26a3076",
@@ -3895,7 +4153,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "192b582d309e40425255f9c3",
@@ -9945,7 +10203,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f6864da4d7268cf54601b5f2",
@@ -9975,7 +10233,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "dd6848454662765e584d672b",
@@ -10005,7 +10263,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d4e8bf7289cad762bc01e819",
@@ -10034,7 +10292,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d457bf0b64e7e5d9b8e0d664",
@@ -10063,7 +10321,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "aab22fd8d0b403f98cfb23e4",
@@ -10092,7 +10350,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a20b9d191822d5817d233a43",
@@ -10121,7 +10379,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "6df99a03e034052ac5d25412",
@@ -10150,7 +10408,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "60778ff7525e98f5ed2840b3",
@@ -10177,7 +10435,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "548cc75504901e3e1a1a0368",
@@ -10208,7 +10466,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "50ffd16ae31d6c28ada70089",
@@ -10237,7 +10495,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3e2b7122360eb256252cbfe6",
@@ -10266,7 +10524,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "331f3af746c7592296bda741",
@@ -10295,7 +10553,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0af9d3fd8b8df90c08596b1e",
@@ -10324,7 +10582,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0a341bc0cf1ae5925e5341ea",
@@ -10353,7 +10611,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "08b81f6e1c84d07f9a4c61b6",
@@ -10383,7 +10641,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "788a4a472b1f0b5151c096cb",
@@ -11530,7 +11788,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b89356dad7707a76adc759e3",
@@ -14557,7 +14815,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e7302fb3d4648111c5928dc9",
@@ -14587,7 +14845,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d0534202459675b69f7cbe39",
@@ -14622,7 +14880,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cee6324ab81ab99780969d68",
@@ -14652,7 +14910,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cdf67a45e5430a440797a73d",
@@ -14681,7 +14939,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b27e4ae21cb9045e8a31c467",
@@ -14709,7 +14967,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a215c06385e5bf729279a7a8",
@@ -14738,7 +14996,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a20a86656030c1deae06e160",
@@ -14765,7 +15023,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9eba5fb51805da2e686af560",
@@ -14796,7 +15054,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9ac0a4de047bdeb616e43e23",
@@ -14823,7 +15081,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "85173dff7ffa94aeb32ba686",
@@ -14850,7 +15108,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "81c9c34a27c254318e7f208d",
@@ -14879,7 +15137,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7aa820e01793b15bd72d1567",
@@ -14908,7 +15166,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7003fc8cc90fc940c64f3469",
@@ -14938,7 +15196,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "5b263774ed8c015911d9b257",
@@ -14969,7 +15227,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "52550c6e1f69b41aa960ecdd",
@@ -14998,7 +15256,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "464a5d3e25332733a2b8cefd",
@@ -15027,7 +15285,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "44825471bb104103778a4511",
@@ -15056,7 +15314,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "4141f5cc27101ed9405513f3",
@@ -15083,7 +15341,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3c6e8ce436dd19f1e98a126e",
@@ -15113,7 +15371,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "31b2edcb9ee4cec7d20dedf6",
@@ -15142,7 +15400,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1876ad692e0928d4462a8e16",
@@ -15171,7 +15429,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "107e599d68bb0a8bbffce764",
@@ -15200,7 +15458,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "38010cf5ac521a3610564a86",
@@ -15344,7 +15602,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浮游动物昼夜迁移是南大洋不可忽视的主动输碳途径",
       "summaryZh": "研究结合昼夜网采和代谢估算，发现浮游动物主动输碳具有显著区域差异。环南极外推的夏季输碳约3890万吨碳，95%不确定区间为2700万—6000万吨，约占200米深总输出13%，提示碳泵评估还需计入迁移动物的贡献。",
       "editorial": {
@@ -15421,7 +15679,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "养殖围垦与升温可能放大温带潮滩温室气体产生潜力",
       "summaryZh": "研究用沉积物培养与宏基因组分析比较裸滩和不同强度养殖塘。围垦降低甲烷产生潜力，却增加氧化亚氮和二氧化碳，并改变温度敏感性；中等强度围垦的刺激更明显。模型预测升温可能进一步放大效应，但这些是产生潜力而非现场实测总排放。",
       "editorial": {
@@ -15459,7 +15717,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "营养盐阈值决定海草生态系统二氧化碳汇源转换",
       "summaryZh": "研究沿南海海草床营养盐梯度进行原位测量，发现二氧化碳通量存在非线性和季节性阈值。无机氮在春夏促进吸收、秋冬可促进排放，无机磷则持续削弱吸收，说明海草碳汇作用可能随营养盐污染而改变。",
       "editorial": {
@@ -15566,7 +15824,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北太平洋寡营养环流中一次藻华衰退的向下输送效应",
       "summaryZh": "研究在2021年夏季跟踪反气旋涡内的藻华衰退，观测到硅藻壳以每日约50—100米下沉。碳、氮和硅通量达到邻近站常规夏季值的2—3倍，说明短期藻华及其衰亡也能显著影响中层海洋物质输出。",
       "editorial": {
@@ -15606,7 +15864,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "水团变化如何影响沿海固氮速率与固氮群落",
       "summaryZh": "研究结合北卡罗来纳沿岸的月度观测与航次资料，发现不同水团和锋面混合区具有不同固氮速率及群落组成，夏末秋初通常较高。多种检测方法的比较表明，单一方法可能遗漏部分固氮生物，需要联合使用以更完整描述群落。",
       "editorial": {
@@ -16264,7 +16522,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ff200ce251e7cacdc7f2e9d9",
@@ -16290,7 +16548,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "欧盟蓝色经济的性别平等现状、缺口与改进建议",
       "summaryZh": "这条记录关注欧盟蓝色经济中的性别平等状况，以及建设更包容、公平行业的建议。来源未提供摘要，具体方法与结果需查看原文，目前不能判断哪些差距最突出或建议如何验证。",
       "editorial": {
@@ -16610,7 +16868,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "惯性振荡如何影响示踪物扩散",
       "summaryZh": "文章关注惯性振荡与示踪物扩散之间的联系，涉及海洋中物质输运的动力过程。来源未提供摘要，具体方法与结果需查看原文，不能仅据标题判断扩散增强或减弱。",
       "editorial": {
@@ -16704,7 +16962,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f405225398371b3f1ff44dcf",
@@ -16734,7 +16992,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f312111309a4bab573b71b79",
@@ -16942,7 +17200,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "西南极半岛北端秋季浮游植物的铁与维生素B12吸收",
       "summaryZh": "研究主题是西南极半岛北端秋季浮游植物对铁和维生素B12的吸收特征。来源未提供摘要，具体方法与结果需查看原文，目前无法确定不同群落的吸收差异或限制因素。",
       "editorial": {
@@ -16952,6 +17210,32 @@
         "generatedAt": "2026-10-24T15:35:07Z",
         "method": "ai-translation-summary"
       }
+    },
+    {
+      "id": "ef4262a79171cb035a3358dc",
+      "title": "New telescope data complicate search for life on Saturn’s moon",
+      "url": "https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon",
+      "sourceId": "rss-science-news",
+      "sourceName": "Science News",
+      "publishedAt": null,
+      "publishedDate": null,
+      "publishedDatePrecision": null,
+      "summary": "Plumes at Enceladus may be evaporating surface ice, not ocean spray",
+      "topics": [],
+      "collectedAt": "2026-12-10T23:13:38Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.1126/science.zxc56dw",
+      "sources": [
+        {
+          "id": "rss-science-news",
+          "name": "Science News"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "ef10cfa8346fb42a48bf7db1",
@@ -17091,7 +17375,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "eda91d0da3dc44c730213a9b",
@@ -17151,7 +17435,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浮游生物营养质量如何影响海洋食物链长度",
       "summaryZh": "研究用稳定同位素、生物量和结构方程模型比较东印度洋不同营养梯度下的食物网。赤道贫营养区食物链较短，上升流和海山区较长；分析强调浮游生物碳氮比等营养质量指标与食物链长度的联系。",
       "editorial": {
@@ -17188,7 +17472,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "以可持续发展为导向的海事产业集群新范式",
       "summaryZh": "该条目围绕海事产业集群提出一种面向可持续发展的新范式，涉及产业集聚与可持续目标之间的联系。来源未提供摘要，具体框架、案例、评价方法与结果需查看原文。",
       "editorial": {
@@ -17276,7 +17560,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ebb03c853b1eb8f8608a6481",
@@ -17342,7 +17626,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用SWAN与WRF模型研究沿岸风急流对峡湾波浪的影响",
       "summaryZh": "题名介绍结合SWAN与WRF模型，考察沿岸风急流如何影响峡湾内波浪。来源未提供摘要，具体方法与结果需查看原文，目前无法确认模型设置、验证资料或波浪变化幅度。",
       "editorial": {
@@ -17509,7 +17793,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "不同临界条件下内波在三维海山上的反射",
       "summaryZh": "这条记录聚焦内波遇到三维海山时的反射，以及不同临界条件之间的差异。来源未提供摘要，具体方法与结果需查看原文，尚不能判断采用何种模型或哪些条件决定反射特征。",
       "editorial": {
@@ -17681,7 +17965,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e3dd44e72deef0485fcb9911",
@@ -17751,7 +18035,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "底栖群落代谢留下的化学影响如何改变珊瑚生理",
       "summaryZh": "在法属波利尼西亚开展的25天围隔实验中，研究者比较珊瑚、大型藻类和珊瑚藻群落形成的水化学环境。群落代谢改变了碳化学，较高pH通过共生藻等间接途径影响珊瑚代谢；实验期内，溶解有机碳对下游珊瑚未显示可检测影响。",
       "editorial": {
@@ -17789,7 +18073,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e112b0dd4d0c16e711c2d275",
@@ -17998,7 +18282,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "db6310b656ff8bef154d4efd",
@@ -18114,7 +18398,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海带残体在近岸海域能保存多久：原位降解研究",
       "summaryZh": "研究在新西兰豪拉基湾六个浑浊度不同的站点追踪海带组织降解，发现残体平均约58天损失一半，保存不超过四个月。光照未显著影响组织存续时间，但降解伴随碳氮比和附生细菌变化，提示仅凭生物量损失难以评估其碳循环作用。",
       "editorial": {
@@ -18150,7 +18434,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d8c40093ed626549f52214d2",
@@ -18206,7 +18490,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "3DSeaVizKit：海洋数据时空交互可视化工具包",
       "summaryZh": "文章介绍面向海洋数据的时空交互可视化工具包3DSeaVizKit。来源未提供摘要，具体方法与结果需查看原文，目前无法判断它支持的数据类型、性能表现或实际应用效果。",
       "editorial": {
@@ -18523,7 +18807,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d34d2f43a841d858fe08bde1",
@@ -18580,7 +18864,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d2f9a98768196b057e0d38b8",
@@ -18610,7 +18894,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d294ad0d9034a17b2e27e832",
@@ -18720,7 +19004,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d0a0aa57c52c032a529d8802",
@@ -18748,7 +19032,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海鳐Bathyraja irrasa的活动模式研究",
       "summaryZh": "标题聚焦深海鳐Bathyraja irrasa的活动模式，并将其描述为移动缓慢、却很少完全静止。来源未提供摘要，具体方法与结果需查看原文，尚不能确认观测时长或行为机制。",
       "editorial": {
@@ -18877,7 +19161,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ce92c45a8842b5beca06aeda",
@@ -18904,6 +19188,32 @@
         }
       ],
       "stale": true
+    },
+    {
+      "id": "ce1b72428cbf79d35941a0ba",
+      "title": "Environmental impact assessment under the BBNJ Agreement: Thresholds, IFBs, exceptions and the precautionary approach",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107366",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-03",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "policy"
+      ],
+      "collectedAt": "2026-12-10T23:13:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107366",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "cdda9306a38a999722bb7aab",
@@ -19055,7 +19365,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海运液袋的安全与环境风险：多层级治理缺口分析",
       "summaryZh": "文章围绕海运液袋的安全和环境风险，开展多层级治理缺口分析并讨论政策选项。来源未提供摘要，具体方法与结果需查看原文，不能将标题视为对某一治理方案有效性的证明。",
       "editorial": {
@@ -19094,7 +19404,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "涡分辨地球系统模型改进墨西哥湾海平面季节模拟",
       "summaryZh": "题名报告涡分辨版本的社区地球系统模型用于改进墨西哥湾海平面季节周期模拟。来源未提供摘要，具体方法与结果需查看原文，改进幅度、比较基准和适用范围不能据题名确定。",
       "editorial": {
@@ -19132,7 +19442,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cc88d2fdf02c4d9f6c66cf1c",
@@ -19232,7 +19542,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "南乔治亚陆架内外大型浮游动物群落有何差异",
       "summaryZh": "研究分析南乔治亚海域连续十年的夏季网采资料，发现陆架外群落物种更丰富、组成更稳定，陆架内则波动较大且更常出现大量南极磷虾。群落组成差异总体不依赖磷虾是否出现，为理解该区食物网变化提供了观测依据。",
       "editorial": {
@@ -19296,7 +19606,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ca8558336aa715926ae3a12a",
@@ -19446,7 +19756,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c5ff1fa8a2890591a829ec36",
@@ -19593,7 +19903,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "长期低氧如何重塑海洋底栖无脊椎动物的脂质组成",
       "summaryZh": "研究沿天然低氧梯度分析海洋环节动物Neoleanira tetragona的1700余种脂质。低氧区域个体储能脂质增加、膜脂不饱和度降低，并出现潜在氧阈值信号。作者将这些变化解释为长期低氧下能量保存与细胞保护之间的生理权衡。",
       "editorial": {
@@ -19603,6 +19913,33 @@
         "generatedAt": "2026-10-24T15:35:07Z",
         "method": "ai-translation-summary"
       }
+    },
+    {
+      "id": "c423682965af7494ed936d40",
+      "title": "Is the EU responsible for IUU fishing in West Africa? Assessing accountability under the Draft Articles on the Responsibility of International Organizations (DARIO)",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107372",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-03",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "fisheries",
+        "policy"
+      ],
+      "collectedAt": "2026-12-10T23:13:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107372",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "c3e2deb0ff7fc3a2a4ea080d",
@@ -19685,7 +20022,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c187ad27280ee4fab9593981",
@@ -19764,7 +20101,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bc2e22cae91ea2ac79ff1701",
@@ -19849,7 +20186,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b9a311fc5b36d9f6da4417c1",
@@ -19902,7 +20239,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b719c530e2f01ebe38f76c8f",
@@ -20007,7 +20344,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b611b5e647a3bc9741fefe03",
@@ -20116,7 +20453,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "蓝色经济研究如何处理冲突并改善社会结果",
       "summaryZh": "题名讨论蓝色经济研究中的冲突，以及如何面向更好的社会结果开展研究。来源未提供摘要，具体方法与结果需查看原文，目前无法确认涉及哪些冲突、利益相关方或评估方式。",
       "editorial": {
@@ -20152,7 +20489,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b41ed573dce25855d895f9c5",
@@ -20324,7 +20661,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "南海海洋热浪的垂向结构与初级生产力响应",
       "summaryZh": "研究利用物理—生物地球化学模型，将南海海洋热浪分为四类垂向结构，深层型约占一半。不同结构通过层化和营养输送产生不同生产力响应；过去二十年，四类事件均增强，相关生产力异常呈下降趋势，主要关联混合层层化加强与生产力降低。",
       "editorial": {
@@ -20359,7 +20696,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b10632d27bf73b5881744d6f",
@@ -20421,7 +20758,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "aface3d42587e7c9a113d7d9",
@@ -20545,7 +20882,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "adef36474db6e9bb394ec3ed",
@@ -20644,7 +20981,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "acee40fbd174a5af2b46b998",
@@ -20674,7 +21011,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "勘误：瑞典波罗的海海洋空间规划中的政策协调",
       "summaryZh": "这是一篇勘误，对应讨论蓝色增长、生态系统方法与瑞典波罗的海海洋空间规划政策协调的原论文。来源未提供摘要，具体方法与结果需查看原文；标题没有说明更正涉及哪些内容。",
       "editorial": {
@@ -20712,7 +21049,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "acb0e3449f8942f02f04dcaa",
@@ -20741,7 +21078,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ab79e78d1f5e3116841312dd",
@@ -20772,7 +21109,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ab668700395208af190757c5",
@@ -20831,7 +21168,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浒苔绿潮从持续漂移到衰退：可塑性与能量失衡",
       "summaryZh": "研究结合黄海约300公里梯度上的生理与转录组资料，发现浒苔漂移中期存在补偿性光保护，后期迹象则指向光合修复不足和能量代谢下降。结果有助于解释绿潮由维持转向衰退的过程，并提示升温、酸化等压力可能加剧后期损伤。",
       "editorial": {
@@ -20869,7 +21206,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a9c84fc1ff6fb6932d15babb",
@@ -20987,7 +21324,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a837a20b2e1bd61524a313d1",
@@ -21015,7 +21352,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "利用扩散式多智能模型开展ENSO概率预报",
       "summaryZh": "文章提出利用扩散式多智能模型开展ENSO概率预报，关注海气变化的概率预测。来源未提供摘要，具体方法与结果需查看原文，目前无法判断模型构成、预报提前期或准确率。",
       "editorial": {
@@ -21164,7 +21501,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "与小规模渔业社区共创更公平的研究方式",
       "summaryZh": "文章倡议与小规模渔业社区开展符合伦理、共同生产知识且以公正为导向的研究，并强调跨尺度行动。来源未提供摘要，具体倡议依据、参与方式、案例及行动建议需查看原文。",
       "editorial": {
@@ -21230,7 +21567,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a1e49b144a682046b68c002b",
@@ -21384,7 +21721,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9ead96b1ae9b914abce511f7",
@@ -21413,7 +21750,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "长江流域降水与东海叶绿素a浓度升高的机制",
       "summaryZh": "这条记录关注长江流域降水与东海叶绿素a浓度升高之间的关联机制。来源未提供摘要，具体方法与结果需查看原文，目前不能判断降水通过哪些过程起作用，也不能量化其贡献。",
       "editorial": {
@@ -21451,7 +21788,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9d4b161128482d6f81a3b89c",
@@ -21600,7 +21937,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "全球海洋模型中基于EnOI的MLD多尺度同化研究",
       "summaryZh": "文章在全球海洋模型中研究基于EnOI的多尺度同化对MLD的作用。来源未提供摘要，具体方法与结果需查看原文，不能仅从标题判断同化方案的改进幅度或适用海区。",
       "editorial": {
@@ -21664,7 +22001,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "97bd206c87dd29d1287401dc",
@@ -21690,7 +22027,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "96d4a05d16a3ac189bfb54fb",
@@ -21760,7 +22097,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "964eb6826c408196f0f59869",
@@ -21788,7 +22125,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "垂向分辨率不足可能制造AMOC虚假多稳态",
       "summaryZh": "这项条目的标题关注海洋模型垂向分辨率不足，及其可能导致的与对流相关的AMOC虚假多稳态。来源未提供摘要，具体模型配置、分辨率试验、诊断依据与结果需查看原文。",
       "editorial": {
@@ -21902,7 +22239,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9389086e3b1af06ba2a2a095",
@@ -21931,7 +22268,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "93652f7fdf05a5a7748bd865",
@@ -21959,7 +22296,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "末次冰消期以来西太平洋边缘海底水氧化还原演变",
       "summaryZh": "研究关注末次冰消期以来西太平洋边缘海底层海水氧化还原变化的空间差异。来源未提供摘要，具体方法与结果需查看原文，尚不能确认重建指标、区域对比结果或驱动因素。",
       "editorial": {
@@ -22035,7 +22372,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "918267fdd2ffa065f5023820",
@@ -22089,7 +22426,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "CPIES观测下黑潮延伸体底部近惯性波能量过程",
       "summaryZh": "研究基于CPIES观测，考察黑潮延伸体海域底部近惯性波能量受到哪些过程控制。来源未提供摘要，具体观测位置、资料时段、能量收支分析与主导过程需查看原文。",
       "editorial": {
@@ -22258,7 +22595,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "台风强迫结构对南海近惯性波生成与演变的影响",
       "summaryZh": "这篇条目研究台风强迫的结构如何影响南海近惯性波的生成和后续演变。来源未提供摘要，所涉及台风、观测或模拟方法、强迫变量及具体结果需查看原文。",
       "editorial": {
@@ -22324,7 +22661,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "勘误：关于章鱼养殖潜力的平衡评估",
       "summaryZh": "这是一篇针对《以平衡视角看待章鱼养殖潜力》的勘误记录。来源未提供摘要，具体方法与结果需查看原文；目前无法判断更正涉及数据、文字还是结论，也不应把勘误当作新的养殖效果证据。",
       "editorial": {
@@ -22386,7 +22723,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "8bf8a34896d7ba8a0523591f",
@@ -22532,7 +22869,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "利用有限漂流浮标观测学习马尾藻输送动力",
       "summaryZh": "研究主题是从有限的漂流浮标观测中学习有效的马尾藻输送动力，涉及资料有限时的输运描述。来源未提供摘要，具体海域、学习模型、训练与验证方法及预测表现需查看原文。",
       "editorial": {
@@ -22605,7 +22942,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87721a84d70d24a0660ac4c6",
@@ -22720,7 +23057,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "南森海盆西部大西洋来源水温变化及其海冰表现",
       "summaryZh": "这条记录关注南森海盆西部大西洋来源海水的温度时空变化，以及海冰覆盖状态中的对应表现。来源未提供摘要，具体方法与结果需查看原文，目前不能推断水温趋势或海冰响应幅度。",
       "editorial": {
@@ -22758,7 +23095,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "沿海居民为何支持海洋空间规划：价值与地方依恋",
       "summaryZh": "这项研究关注沿海居民对海洋空间规划的支持，并考察价值观、地方依恋和社区影响的作用。来源未提供摘要，具体调查地区、样本、变量定义、分析方法与结果需查看原文。",
       "editorial": {
@@ -22796,7 +23133,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "83f8c9af5b90e5fa76f96984",
@@ -22934,7 +23271,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8199f9db6e8a76ed396c60cb",
@@ -22961,7 +23298,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "816a10129406a16953e6a89e",
@@ -22987,7 +23324,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "马里亚纳海沟从深海平原到超深渊的大型动物群落",
       "summaryZh": "题名研究马里亚纳海沟从深海平原至超深渊带的大型动物群落多样性及分布。来源未提供摘要，具体方法与结果需查看原文，采样深度、物种差异和环境解释尚不能据题名确定。",
       "editorial": {
@@ -23051,7 +23388,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "80aa6af4b422f5df994b8ad4",
@@ -23079,7 +23416,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海视频记录带来戈林奇海台鲨类新发现",
       "summaryZh": "该条目介绍在戈林奇海台开展深海视频观测获得的鲨类新记录。来源未提供摘要，具体记录到的种类、深度、观测装备、调查范围及记录意义需查看原文。",
       "editorial": {
@@ -23115,7 +23452,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "瑞典海产品多样化：结合生物筛选与利益相关方约束",
       "summaryZh": "文章讨论瑞典海产品多样化的优先次序，尝试结合生物学筛选与利益相关方约束。来源未提供摘要，具体方法与结果需查看原文，不能据此确定应优先推广的物种或产品。",
       "editorial": {
@@ -23151,7 +23488,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7f394e9fbffbdabdc8b50674",
@@ -23206,7 +23543,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7e13807ae04b202b1f378b32",
@@ -23259,7 +23596,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "图神经网络数据同化：稀疏观测下的空间重建",
       "summaryZh": "这条记录介绍基于图神经网络的数据同化，用于观测稀疏条件下的空间重建。来源未提供摘要，具体方法与结果需查看原文，不能确认重建对象、训练资料或相对传统方法的性能。",
       "editorial": {
@@ -23297,7 +23634,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "印度尼西亚小规模渔业衰退的政治生态学视角",
       "summaryZh": "文章以“去渔业化”为主题，从政治生态学角度讨论印度尼西亚小规模渔业的衰退。来源未提供摘要，具体社区、历史过程、研究方法、影响机制及政策讨论需查看原文。",
       "editorial": {
@@ -23336,7 +23673,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "77dd04c3abca245850472b8c",
@@ -23418,7 +23755,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "失落之城热液区多阶段岩石—熔体及流体相互作用中的元素迁移",
       "summaryZh": "研究主题是失落之城热液区多阶段岩石、熔体和流体相互作用中的元素迁移。来源未提供摘要，具体方法与结果需查看原文，尚不能概括具体元素变化、反应路径或作用强度。",
       "editorial": {
@@ -23567,7 +23904,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "用评估约束CMIP6模型的北极海洋热浪预估",
       "summaryZh": "题名关注利用模型评估信息约束CMIP6给出的北极海洋热浪预估。来源未提供摘要，具体方法与结果需查看原文，目前不能确定使用哪些评估指标、排放情景或预估变化幅度。",
       "editorial": {
@@ -23633,7 +23970,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "台风“摩羯”路径两侧浮游植物粒级为何不同",
       "summaryZh": "研究结合卫星资料与现场营养盐、叶绿素观测，分析2024年台风“摩羯”后南海西北部的生态差异。路径右侧降温更强，表层叶绿素及较大粒级贡献较高；左侧部分站点以小粒级为主，营养条件、锋面与平流均可能参与塑造这种分布。",
       "editorial": {
@@ -23669,7 +24006,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "734811b627c87fc0bdaf4d2f",
@@ -23754,7 +24091,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "70ca5f71a0208d99b0c846a0",
@@ -23834,7 +24171,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "雅浦—马里亚纳交汇处下层绕极深层水的溢流与改造",
       "summaryZh": "文章研究雅浦—马里亚纳交汇处下层绕极深层水的溢流及水体改造过程。来源未提供摘要，具体方法与结果需查看原文，尚不能确认输运规模、混合特征或对周边水团的影响。",
       "editorial": {
@@ -23900,7 +24237,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "69c40586972943fba97eab5d",
@@ -23961,7 +24298,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "688171ee1088a3985f8f86e1",
@@ -24019,7 +24356,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "大西洋中脊热液口荧光观测的概念验证",
       "summaryZh": "这条记录探讨大西洋中脊热液口的荧光现象及其用于生态评估的潜力。来源未提供摘要，具体方法与结果需查看原文，不能据题名认定荧光信号已能可靠评估某项生态指标。",
       "editorial": {
@@ -24057,7 +24394,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "66f1023aba1261e7bf7e5e29",
@@ -24116,7 +24453,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "东南大西洋鲸湾海岭冷水珊瑚的高分辨率分布建模",
       "summaryZh": "这篇研究对鲸湾海岭的Enallopsammia rostrata开展高分辨率物种分布建模，该物种被作为脆弱海洋生态系统的指示种。来源未提供摘要，模型资料、环境变量、验证方法及分布结果需查看原文。",
       "editorial": {
@@ -24155,7 +24492,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "评估印尼海草气候风险与生物多样性脆弱性",
       "summaryZh": "研究评估印度尼西亚海草的气候风险与生物多样性脆弱性，旨在支持海洋空间规划。来源未提供摘要，具体方法与结果需查看原文，尚不能指出高风险区域或具体规划优先项。",
       "editorial": {
@@ -24255,7 +24592,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "62dfe08a964a98c054c76a3b",
@@ -24377,7 +24714,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "将热输运纳入浊流分层平均框架：高屏峡谷应用",
       "summaryZh": "文章把热输运纳入浊流的分层平均分析框架，并以高屏峡谷开展现场尺度应用。来源未提供摘要，具体方法与结果需查看原文，尚不能判断其参数设置或对预测能力的影响。",
       "editorial": {
@@ -24415,7 +24752,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "619ca07ed7b1e74515619cef",
@@ -24505,7 +24842,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "僧帽水母从海面漂流到搁浅：湾流与风的作用",
       "summaryZh": "研究将iNaturalist观测与考虑生物特性的粒子追踪模型结合，分析西北大西洋僧帽水母的来源和搁浅。模型显示湾流能沿美国东海岸快速输运个体，季节性繁殖和向岸风共同塑造区域搁浅高峰，与观测分布相符。",
       "editorial": {
@@ -24737,7 +25074,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "5b39d6bc2a481900850a9481",
@@ -24827,7 +25164,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "西南印度洋脊64°E热液活动的岩浆与构造控制",
       "summaryZh": "研究聚焦西南印度洋脊64°E轴向火山脊离散、多阶段热液活动的岩浆与构造控制。来源未提供摘要，具体方法与结果需查看原文，不能据此确定各活动阶段的年代与成因。",
       "editorial": {
@@ -25021,7 +25358,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "538a745bbbdad6ab59804a84",
@@ -25048,7 +25385,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "51f98070818ab3d11b45abb7",
@@ -25077,7 +25414,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用能量加权机器学习验证与校准中层海流",
       "summaryZh": "这条记录介绍能量加权机器学习在中层海流验证和校准中的应用。来源未提供摘要，具体方法与结果需查看原文，目前不能确定输入观测、校准对象或与其他方法相比的精度变化。",
       "editorial": {
@@ -25211,7 +25548,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海上自主水面船舶的救助义务与IMO MASS规则实施",
       "summaryZh": "文章讨论海上自主水面船舶的海上救助义务及其在IMO MASS规则下的实施。来源未提供摘要，具体方法与结果需查看原文；仅凭题名无法概括作者提出的法律解释或实施安排。",
       "editorial": {
@@ -25246,7 +25583,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "液相MRI示踪比较贻贝与化能共生深海贻贝的消化系统",
       "summaryZh": "题名用液相MRI示踪比较含化能共生细菌的Bathymodiolus双壳类与Mytilus贻贝的胃肠系统。来源未提供摘要，具体方法与结果需查看原文，不能推断两者功能差异或共生细菌的具体贡献。",
       "editorial": {
@@ -25312,7 +25649,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "结合人工神经网络与概率圆的长江口风暴潮预报",
       "summaryZh": "该条目提出面向长江口的风暴潮预报系统，标题说明其结合人工神经网络与概率圆方法。来源未提供摘要，具体输入资料、系统构建、预报时效、误差及验证结果需查看原文。",
       "editorial": {
@@ -25351,7 +25688,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "温带河口B族维生素的时空变化与微型浮游群落",
       "summaryZh": "研究在美国Neuse河口同步测量多种B族维生素及微生物群落，发现河口内部可产生维生素，中段藻类生长区浓度较高，且数周内变化明显。部分维生素可解释浮游群落组成差异，提示其与河口微生物生态过程密切相关。",
       "editorial": {
@@ -25429,7 +25766,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49ec4d3d31b9a8f1d96acb11",
@@ -25489,6 +25826,33 @@
         }
       ],
       "stale": true
+    },
+    {
+      "id": "49bcd4352f0d0a03b55ceef2",
+      "title": "From resource exploration towards environmental and governance concerns: The thematic evolution of arctic oil and gas research",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107264",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-03",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "deepsea",
+        "policy"
+      ],
+      "collectedAt": "2026-12-10T23:13:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107264",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "4992dc044a31f2b1011faea3",
@@ -25553,7 +25917,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "潮间带盆地的无机碳收支：全年净汇与秋季间歇输出",
       "summaryZh": "研究结合离散采样和原位观测估算德国Spiekeroog背障壁盆地的溶解无机碳收支。2022年估计净吸收4.22±1.85 Gmol，秋季则可因再矿化、沉积物交换及风暴混合出现阶段性输出；地下水排放仍是收支评估中的重要空缺。",
       "editorial": {
@@ -25671,7 +26035,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4797400c432b845d776c3a8b",
@@ -25728,7 +26092,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海占主导国家的海洋生态系统面积核算",
       "summaryZh": "题名讨论在深海生态系统占主导的国家开展海洋生态系统范围核算。来源未提供摘要，具体方法与结果需查看原文，不能确定涉及哪个国家、如何划分生态系统或具体核算结果。",
       "editorial": {
@@ -25794,7 +26158,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "社会网络分析如何用于社区主导的龙虾渔业管理",
       "summaryZh": "文章以热带龙虾渔业为案例，讨论利用社会网络分析支持社区主导的区域型渔业管理。来源未提供摘要，具体参与主体、网络构建方式、管理制度、案例地点及评价结果需查看原文。",
       "editorial": {
@@ -25936,7 +26300,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "40dea4a5ef0619659cf81534",
@@ -25995,7 +26359,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海上风电场对北海及丹麦海峡湍流和水文的短期影响",
       "summaryZh": "该研究关注海上风电场对北海与丹麦海峡区域海洋湍流和水文条件的短期影响。来源未提供摘要，风场范围、资料或模型、时间尺度、变化幅度及影响机制需查看原文。",
       "editorial": {
@@ -26005,6 +26369,33 @@
         "generatedAt": "2026-10-24T15:35:07Z",
         "method": "ai-translation-summary"
       }
+    },
+    {
+      "id": "40684b0536f7022c47c8ca09",
+      "title": "Evaluating fishers’ knowledge, attitudes, and practices (KAP) on ghost fishing",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107368",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-03",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "fisheries",
+        "policy"
+      ],
+      "collectedAt": "2026-12-10T23:13:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107368",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "3e4014eff85741e197893a16",
@@ -26120,7 +26511,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3c98f2c06cecc74049083546",
@@ -26147,7 +26538,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "采用五阶WENO混合格式的水平二维Boussinesq波浪模型",
       "summaryZh": "文章提出基于五阶WENO有限体积与有限差分混合格式的水平二维Boussinesq型模型。来源未提供摘要，具体方法与结果需查看原文，目前无法判断模型验证场景或相较已有方案的表现。",
       "editorial": {
@@ -26211,7 +26602,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "新西兰海域皱鳃鲨：西南太平洋的分布热点",
       "summaryZh": "题名关注新西兰海域具有独特演化地位的皱鳃鲨，并将其描述为西南太平洋的一个热点。来源未提供摘要，具体方法与结果需查看原文，调查范围、丰度和热点判定依据尚不能确认。",
       "editorial": {
@@ -26246,7 +26637,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "“海马”冷泉沉积物含量梯度与甲烷水合物形成",
       "summaryZh": "研究主题为“海马”冷泉沉积物的含量梯度及其对甲烷水合物形成模式的调节，标题提及多机制分析。来源未提供摘要，具体梯度指何种成分、试验设置、作用机制与结果需查看原文。",
       "editorial": {
@@ -26307,7 +26698,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "直布罗陀海峡真实地形实验模型中的内水力与孤立波",
       "summaryZh": "研究利用直布罗陀海峡的现实地形实验模型，关注内水力过程与孤立波。来源未提供摘要，具体方法与结果需查看原文，尚不能确认实验条件、波形特征或与实际海峡的对应关系。",
       "editorial": {
@@ -26342,7 +26733,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "36d76d782f42b22503d0497c",
@@ -26371,7 +26762,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "365493646a6517bcc1db0240",
@@ -26430,7 +26821,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "361accaf72e851faa8abbc8a",
@@ -26460,7 +26851,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "名人参与渔业与海洋保护的风险和机会",
       "summaryZh": "这条记录讨论名人影响力进入渔业与海洋保护领域可能带来的风险和机会。来源未提供摘要，具体方法与结果需查看原文，目前无法判断研究涉及哪些案例、传播效果或治理建议。",
       "editorial": {
@@ -26497,7 +26888,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "35b1facd7678ae48ca934993",
@@ -26587,7 +26978,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3308a24f343fdbd936109493",
@@ -26642,7 +27033,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "那不勒斯绿色港口项目：可持续性与竞争力如何兼顾",
       "summaryZh": "文章以那不勒斯港绿色港口项目为案例，讨论欧盟港口可持续性与竞争力面临的挑战。来源未提供摘要，具体方法与结果需查看原文，不能仅据题名评价项目成效。",
       "editorial": {
@@ -26896,7 +27287,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "2cffbc7c1fb4c055e0623200",
@@ -27013,7 +27404,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "2979890a1333393c7deb5cbe",
@@ -27097,7 +27488,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "强分层河口盐度模拟：垂向网格、滤波与湍流方案的影响",
       "summaryZh": "研究模拟具有主要航道的强分层河口盐度变化，考察垂向网格、Shapiro滤波及湍流实现方式。来源未提供摘要，具体方法与结果需查看原文，尚不能确定哪种配置更接近观测。",
       "editorial": {
@@ -27194,6 +27585,32 @@
       "stale": true
     },
     {
+      "id": "265f405e65dfabd54655a070",
+      "title": "Hydrogenetic and diagenetic formation of ferromanganese nodules influenced by volcanic inputs in the southeastern Pacific.",
+      "url": "https://doi.org/10.1016/j.dsr.2026.104794",
+      "sourceId": "json-crossref-deep-sea-research",
+      "sourceName": "Deep-Sea Research Part I (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2026-12",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-10T23:13:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.dsr.2026.104794",
+      "sources": [
+        {
+          "id": "json-crossref-deep-sea-research",
+          "name": "Deep-Sea Research Part I (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "22f3fde08a5ef8604e2ee295",
       "title": "Towards a sustainable blue economy: The criteria for equitable access to fishing opportunities in EU",
       "url": "https://doi.org/10.1016/j.marpol.2026.107331",
@@ -27218,7 +27635,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "21d6db8d257763abbac87536",
@@ -27246,7 +27663,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "215ebc9c5258a8e426f3e1db",
@@ -27443,7 +27860,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1cee38744f86a6f6ccb911c8",
@@ -27473,7 +27890,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海采矿决策中的知识公正与认知多样性",
       "summaryZh": "文章讨论深海采矿中的知识公正，并涉及《联合国海洋法公约》与国际海底管理局决策中的认知多样性。来源未提供摘要，具体法律论证、知识参与机制、案例和结论需查看原文。",
       "editorial": {
@@ -27511,7 +27928,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1addd28e08ae93681d4f2f2b",
@@ -27694,7 +28111,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用土壤—空气—水热交换改进浅海热力过程表征",
       "summaryZh": "题名讨论通过土壤、空气与水之间的热交换改进浅沿岸水域的热力过程表征。来源未提供摘要，具体方法与结果需查看原文，模型方案、适用条件和改进幅度尚无法确认。",
       "editorial": {
@@ -27733,7 +28150,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "159b4dbf09ba40538fba10f9",
@@ -27761,7 +28178,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1515e93a23452f9cba590193",
@@ -27908,6 +28325,32 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
+      "stale": true
+    },
+    {
+      "id": "1251f53be449e960f7576a8e",
+      "title": "ESG news and stock price reactions in the shipping industry: Evidence from LSEG’s controversies scores",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107371",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-03",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "policy"
+      ],
+      "collectedAt": "2026-12-10T23:13:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107371",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
       "stale": false
     },
     {
@@ -27938,7 +28381,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "108cf5e92ab042ca454a1d9a",
@@ -27966,7 +28409,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0facfbfa8924686848d3077c",
@@ -28050,7 +28493,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0dd639c5678b17b89c393a67",
@@ -28132,7 +28575,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "日本与千岛—堪察加海沟中涟虫群落的深度差异",
       "summaryZh": "研究比较日本海沟与千岛—堪察加海沟深海至超深海涟虫类群物种组成的深度相关模式。来源未提供摘要，具体方法与结果需查看原文，不能据此推断物种更替幅度或具体驱动因素。",
       "editorial": {
@@ -28170,7 +28613,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0c032b3645794a0d8b6cd888",
@@ -28199,7 +28642,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "台湾冲浪资源可持续性的空间差异及政策含义",
       "summaryZh": "这条记录聚焦台湾冲浪资源可持续性的空间差异，以及对沿海政策和海洋教育的启示。来源未提供摘要，具体方法与结果需查看原文，目前不能确认评估标准、具体地区或差异成因。",
       "editorial": {
@@ -28376,7 +28819,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北海中上层拖网渔业如何减少海豹兼捕",
       "summaryZh": "文章评估由行业推动的海豹兼捕缓解措施，重点涉及北海中上层拖网渔业的排除装置及政策含义。来源未提供摘要，装置设计、试验条件、减捕效果与管理建议需查看原文。",
       "editorial": {
@@ -28438,7 +28881,7 @@
           "name": "Ocean Modelling (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0570dec523dd4b338257dba8",
@@ -28468,7 +28911,7 @@
           "name": "Marine Policy (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "智利渔业补贴如何转向更清洁的生产方式",
       "summaryZh": "文章讨论智利通过更清洁的生产方式重新引导渔业补贴，以服务海洋可持续利用。来源未提供摘要，具体方法与结果需查看原文，目前无法确认其政策方案、评估指标或实际影响。",
       "editorial": {
@@ -28536,7 +28979,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "036308631595fb4790a4dce5",
