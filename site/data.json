@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-12T09:48:33Z",
-    "lastAttemptAt": "2026-12-12T09:48:28Z",
-    "lastSuccessAt": "2026-12-12T09:48:32Z",
+    "generatedAt": "2026-12-13T04:44:40Z",
+    "lastAttemptAt": "2026-12-13T04:44:36Z",
+    "lastSuccessAt": "2026-12-13T04:44:39Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 1007,
-    "successfulSources": 20,
+    "totalItems": 1030,
+    "successfulSources": 22,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4385, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:36Z",
         "itemCount": 22,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:36Z",
         "itemCount": 10,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 4,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:36Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:36Z",
         "itemCount": 8,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:36Z",
         "itemCount": 15,
         "error": null
       },
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 43,
         "error": null
       },
@@ -148,7 +148,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
         "lastSuccessAt": "2026-12-11T15:28:08Z",
         "itemCount": 34,
         "error": "OSError: HTTP 429"
@@ -162,7 +162,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
         "lastSuccessAt": "2026-12-11T15:28:09Z",
         "itemCount": 27,
         "error": "OSError: HTTP 429"
@@ -176,8 +176,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 45,
         "error": null
       },
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
         "lastSuccessAt": "2026-12-10T03:23:51Z",
         "itemCount": 47,
         "error": "OSError: HTTP 429"
@@ -204,9 +204,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:29Z",
-        "itemCount": 57,
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
+        "itemCount": 58,
         "error": null
       },
       {
@@ -217,11 +217,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-05T20:43:56Z",
-        "itemCount": 168,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
+        "itemCount": 188,
+        "error": null
       },
       {
         "id": "json-crossref-limnology",
@@ -232,8 +232,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:30Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 38,
         "error": null
       },
@@ -245,11 +245,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-11T15:28:09Z",
+        "status": "ok",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 24,
-        "error": "OSError: HTTP 429"
+        "error": null
       },
       {
         "id": "rss-mbari",
@@ -260,9 +260,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:31Z",
-        "itemCount": 36,
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:39Z",
+        "itemCount": 38,
         "error": null
       },
       {
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:31Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:38Z",
         "itemCount": 13,
         "error": null
       },
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:30Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 248,
         "error": null
       },
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:30Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 37,
         "error": null
       },
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:30Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 80,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:31Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:38Z",
         "itemCount": 5,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:31Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:39Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:32Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:39Z",
         "itemCount": 13,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-12T09:48:28Z",
-        "lastSuccessAt": "2026-12-12T09:48:32Z",
+        "lastAttemptAt": "2026-12-13T04:44:36Z",
+        "lastSuccessAt": "2026-12-13T04:44:39Z",
         "itemCount": 12,
         "error": null
       },
@@ -454,7 +454,7 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 801,
+      "pendingCount": 824,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
@@ -513,6 +513,36 @@
         {
           "id": "rss-mongabay",
           "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "108d634c0842054b00152b84",
+      "title": "If at first you don’t succeed, try, try again",
+      "url": "https://www.mbari.org/news/if-at-first-you-dont-succeed-try-try-again/",
+      "sourceId": "rss-mbari",
+      "sourceName": "MBARI",
+      "publishedAt": "2026-12-11T01:00:41Z",
+      "publishedDate": "2026-12-11",
+      "publishedDatePrecision": "second",
+      "summary": "MBARI scientists deployed a specialized time-lapse camera to monitor a deep-sea coral community over the next year and learn what impact El Niño will have on life on the deep seafloor. The post If at first you don’t succeed, try, try again",
+      "topics": [
+        "biology",
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-13T04:44:39Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coral",
+        "sea",
+        "seafloor"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-mbari",
+          "name": "MBARI"
         }
       ],
       "stale": false
@@ -1257,6 +1287,32 @@
         {
           "id": "rss-sciencedaily-ocean",
           "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "1b3b95ff319268a311310c50",
+      "title": "Changing ocean, change of plans",
+      "url": "https://www.mbari.org/news/changing-ocean-change-of-plans/",
+      "sourceId": "rss-mbari",
+      "sourceName": "MBARI",
+      "publishedAt": "2026-12-10T01:00:54Z",
+      "publishedDate": "2026-12-10",
+      "publishedDatePrecision": "second",
+      "summary": "Pivoting plans due to rough seas yields important data for long-term monitoring projects in Monterey Canyon. The post Changing ocean, change of plans appeared first on MBARI .",
+      "topics": [],
+      "collectedAt": "2026-12-13T04:44:39Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean",
+        "seas"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-mbari",
+          "name": "MBARI"
         }
       ],
       "stale": false
@@ -3901,7 +3957,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "780b87df50d0d78bd65283db",
@@ -16203,7 +16259,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "变暖的地中海东部，冬季浮游植物如何变化",
       "summaryZh": "研究结合冬季现场调查与20年卫星记录，分析地中海东部浮游植物变化。更暖、层化更强的东部海水中叶绿素较低，蓝细菌贡献更高；长期资料显示，叶绿素损失在原本浓度较高的冬春时期尤为明显，体现了变暖与群落、营养环境的关联。",
       "editorial": {
@@ -17134,7 +17190,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ff5575cf4fd18c296e6ab1da",
@@ -17227,7 +17283,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "基于海洋环境敏感性评估的污染事故管理",
       "summaryZh": "这篇条目讨论如何把海洋环境敏感性评估用于污染事故管理，并将其与海洋可持续发展联系起来。来源未提供摘要，具体评估指标、管理方法、适用场景与结果需查看原文。",
       "editorial": {
@@ -17290,7 +17346,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fc645afe1972a389cab9bd7a",
@@ -17318,7 +17374,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fb98fbb3aff947940a8209e5",
@@ -17344,7 +17400,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fb319736bb00a1bdced41428",
@@ -17370,7 +17426,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fa39faa9e7929563dc57cb97",
@@ -17396,7 +17452,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f91c8313cd76843dd5365adb",
@@ -17425,7 +17481,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f7ddd2ca46ee86bbf3d6890f",
@@ -17509,7 +17565,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f4dd4858e588077485d4acdd",
@@ -17571,7 +17627,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f47fe4e1d7ea7822fbb0e227",
@@ -17599,7 +17655,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f452e2568432bb9ef74d4db4",
@@ -17686,7 +17742,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f2de1827484a512bca08c8b1",
@@ -17784,7 +17840,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f21517f71cbbb77cbfd56a37",
@@ -17810,7 +17866,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f1f720c903964fae9e2ab6c9",
@@ -17840,7 +17896,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f0f225a48fc23af6db47cd72",
@@ -17929,7 +17985,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ef0f1c9ccf1fd7c1b2557268",
@@ -17958,7 +18014,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "eec9a7199830afcf18aedc9f",
@@ -17984,7 +18040,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ee77a5bc7da873d71114048e",
@@ -18014,7 +18070,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ee049902a985d4f3c4734ba8",
@@ -18071,7 +18127,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ed500b9876548322ec4fc453",
@@ -18175,7 +18231,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ebdc2c47095ddabb5469f578",
@@ -18256,7 +18312,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "以底栖动物为指标估算香港海洋微塑料污染",
       "summaryZh": "文章提出以底栖动物作为生物指示物，结合地统计方法估算香港海洋微塑料污染。来源未提供摘要，具体方法与结果需查看原文，尚不能判断污染程度或估算精度。",
       "editorial": {
@@ -18329,7 +18385,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "太平洋二战沉船油中的烃类及相关细菌群落",
       "summaryZh": "研究主题是太平洋二战沉船油的烃类组成，以及与这些油类相关的细菌群落特征。来源未提供摘要，具体沉船位置、采样与分析方法、污染物组成及微生物研究结果需查看原文。",
       "editorial": {
@@ -18367,7 +18423,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "韩国近海三种鱼类不同组织中的钋210与铯137分布",
       "summaryZh": "研究比较韩国沿海三种海洋鱼类不同组织中钋210与铯137的分布。来源未提供摘要，具体方法与结果需查看原文，不能据此判断鱼种间的含量高低或食用风险。",
       "editorial": {
@@ -18406,7 +18462,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e9ccdace7393dbe05852c7c6",
@@ -18434,7 +18490,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e9ab47abe9c7d0f217d0b4d0",
@@ -18500,7 +18556,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北太平洋副热带环流区气溶胶微量元素的季节输入",
       "summaryZh": "研究利用夏威夷两年逐周气溶胶采样与铍-7示踪，估算北太平洋副热带环流区微量元素的沉降。春季亚洲沙尘主导全年输入，夏末秋初还有一次增强期，可能包含夏威夷本地来源；这些季节差异或影响表层海洋微生物的营养限制。",
       "editorial": {
@@ -18566,7 +18622,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海洋变暖下产卵策略与狭鳕、太平洋鳕种群变化",
       "summaryZh": "文章讨论西北太平洋海洋变暖背景下，产卵策略与狭鳕、太平洋鳕种群变化差异的关系。来源未提供摘要，具体方法与结果需查看原文，尚不能推断其变化幅度。",
       "editorial": {
@@ -18604,7 +18660,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e4c3ddb14c16c68e08fcd281",
@@ -18662,7 +18718,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "从海洋污染到蓝色金融：南亚沿海韧性的联系",
       "summaryZh": "题名尝试把南亚海洋污染的传输路径与蓝色金融联系起来，讨论沿海韧性问题。来源未提供摘要，具体方法与结果需查看原文，不能据题名推断资金工具已产生何种治理成效。",
       "editorial": {
@@ -18772,7 +18828,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e00512a81968e14bab7e1f58",
@@ -18802,7 +18858,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "极地代表性海域沉积物中的亲脂性海藻毒素",
       "summaryZh": "研究关注极地代表性海域表层沉积物中亲脂性海藻毒素的出现及其对产毒微藻研究的意义。来源未提供摘要，具体方法与结果需查看原文，尚无可据以概括的浓度或分布结论。",
       "editorial": {
@@ -18837,7 +18893,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dedb4ca3b53ab02486f02e6a",
@@ -18865,7 +18921,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ddfb3d04b5359720041b9dac",
@@ -18919,7 +18975,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd08ec745613822ba0c8df35",
@@ -19035,7 +19091,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "daf17afec67928c587499364",
@@ -19064,7 +19120,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d9959cf6d95964db904c2728",
@@ -19158,7 +19214,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d892702ae90c4017a9e07abd",
@@ -19197,6 +19253,32 @@
         "generatedAt": "2026-10-24T15:35:07Z",
         "method": "ai-translation-summary"
       }
+    },
+    {
+      "id": "d81eeafb3c85f98faf459df6",
+      "title": "Island spatial planning under data scarcity: a decision-support framework using seabirds",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120713",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120713",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "d7ced3b690749bd7b9b08066",
@@ -19263,7 +19345,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d784afb8487ddf9639839b34",
@@ -19292,7 +19374,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d7274b3848f595e14e2efb80",
@@ -19320,7 +19402,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d69e08371404a12284d583b8",
@@ -19349,7 +19431,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "热带海洋主导全球海洋羰基硫排放的估算",
       "summaryZh": "研究用船测资料与环境数据建立模型，估算海洋羰基硫排放为每年270±28吉克硫，其中约一半源自二硫化碳。热带海域贡献突出，总量仍低于多数大气反推估计，提示预算差异可能与陆地吸收被高估有关，而非必然存在遗漏的海洋来源。",
       "editorial": {
@@ -19388,7 +19470,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d5d2a5bff188954e49a9e783",
@@ -19417,7 +19499,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d4936df858edd3483702a25b",
@@ -19443,7 +19525,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d3ad1e29e84164a1a1542c33",
@@ -19473,7 +19555,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d3a723711383390ab45cb951",
@@ -19617,7 +19699,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d28fafa5c90e316fb7912e6c",
@@ -19799,7 +19881,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cfbcbe161cceffe7eb055bd5",
@@ -19829,7 +19911,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cf99aa45932cff2288856add",
@@ -19884,7 +19966,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ce1b72428cbf79d35941a0ba",
@@ -19940,7 +20022,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cdd27a2dec3b4cbc737b2b4d",
@@ -19968,7 +20050,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cd4e4b26c827a7c7a01273d0",
@@ -20167,7 +20249,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cc7c3ecd91b24d9ef68e748a",
@@ -20198,7 +20280,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "南大洋海气二氧化碳通量对增排与移除的非对称响应",
       "summaryZh": "模型实验先让大气二氧化碳逐年增加，再对称减少，检验南大洋碳汇能否恢复。移除可在约百年内逆转吸收区域的空间变化，但海洋内部碳储存与热量响应存在滞后，使其在减排后至少50年仍为净碳源；结果属于所设理想化情景。",
       "editorial": {
@@ -20276,7 +20358,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ca9f5fb0d13cf4842a1ecfc8",
@@ -20333,7 +20415,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "卡斯卡迪亚沿岸甲烷排放受局地源与短时事件影响",
       "summaryZh": "研究以高分辨率浓度和碳同位素测量区分美国卡斯卡迪亚沿岸的甲烷来源。哥伦比亚河羽状流覆盖不到研究区一成，却贡献约24%的观测期排放；上升流时期的日排放超过平稳时期三倍，显示局地与短时过程的重要性。",
       "editorial": {
@@ -20370,7 +20452,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c952fe98a833e6d38b6331a3",
@@ -20398,7 +20480,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c82c1bd7c75d5160a3e81779",
@@ -20424,7 +20506,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c708df85e5aabd9d9728c29b",
@@ -20519,7 +20601,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c553e151ed10c79ee9f48b81",
@@ -20571,7 +20653,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c4ab8206baee9cc684d2f7a2",
@@ -20664,7 +20746,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c304c4657b4358e956553dad",
@@ -20690,7 +20772,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c21836b5196a3fec12c1c406",
@@ -20853,7 +20935,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bbc252567b7ff9daba0f50e3",
@@ -20994,7 +21076,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海底地下水排放对近岸总汞与甲基汞通量的贡献",
       "summaryZh": "研究汇总中国沿岸44组新观测及全球20组既有观测，估算非热液海底地下水排放携带的汞。结果表明，其溶解总汞输入可与河流相当，甲基汞则可能是近岸海洋已知最大的外部来源；估算范围较宽，热液地下水贡献仍是知识缺口。",
       "editorial": {
@@ -21029,7 +21111,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "OilSegSARFormer：用于SAR影像多类溢油分割的新模型",
       "summaryZh": "文章介绍OilSegSARFormer，题名包含Adapter-Mix Transformer骨干与门控细节优化语义解码器，用于SAR影像多类别溢油分割。来源未提供摘要，具体方法与结果需查看原文，尚不能比较检测精度或泛化能力。",
       "editorial": {
@@ -21093,7 +21175,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b5fc0b32f24ee630621aa277",
@@ -21119,7 +21201,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b55b98628f4eb1ae33c62f54",
@@ -21297,7 +21379,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b22cf011fe8b84a3d66a6821",
@@ -21325,7 +21407,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b207609de9eca223ac6bd927",
@@ -21353,7 +21435,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b18a91dfb1987cbf4fb451a8",
@@ -21422,6 +21504,34 @@
       "stale": true
     },
     {
+      "id": "b16dd8b05c69cd7e23b1e4f1",
+      "title": "Scour area and volume around monopile foundations: Quantifying seabed disturbance and its potential environmental implications.",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120685",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "seabed"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120685",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "b10632d27bf73b5881744d6f",
       "title": "Nutritional benefits and POPs risks of fish consumption in Izmir, Türkiye: a multivariate dietary exposure assessment",
       "url": "https://doi.org/10.1016/j.marpolbul.2026.120462",
@@ -21445,7 +21555,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "土耳其伊兹密尔食鱼营养收益与持久性有机污染物风险",
       "summaryZh": "研究评估土耳其伊兹密尔食鱼带来的营养收益与持久性有机污染物风险，题名采用多变量膳食暴露分析。来源未提供摘要，具体方法与结果需查看原文，不能据此形成具体食用建议。",
       "editorial": {
@@ -21510,7 +21620,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "af9a57b5487bbca5702008e7",
@@ -21539,7 +21649,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ae69d6ef022b7a90ec5def56",
@@ -21639,7 +21749,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "自主传感器揭示红海离岸珊瑚礁的代谢变化",
       "summaryZh": "研究在红海中部珊瑚礁部署总碱度、pH和溶解氧等自主传感器，连续观测数月。礁后与礁前水化学日变化不同，礁后碳酸盐系统变化约87%与净群落生产有关；2023年的代谢特征与历史红海观测接近，不能简单视为近期才发生的变化。",
       "editorial": {
@@ -21674,7 +21784,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ad6f09ea0fc1a751c6c8f2f8",
@@ -21861,7 +21971,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a9fa42edec6156a5c9c3d0ae",
@@ -21955,7 +22065,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "地震勘探震源作业如何影响大西洋鳕求偶行为",
       "summaryZh": "该条目考察地震勘探中的震源作业与大西洋鳕求偶行为之间的关系，研究对象为Gadus morhua。来源未提供摘要，作业强度、行为观测方式、影响方向与程度需查看原文。",
       "editorial": {
@@ -21993,7 +22103,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a929a655f482c33b09610dbc",
@@ -22021,7 +22131,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a8bbb5cae1814d06ec71996e",
@@ -22048,6 +22158,34 @@
         }
       ],
       "stale": true
+    },
+    {
+      "id": "a8b50ec2bef2d61846a5de22",
+      "title": "A multi-branch attention fusion network for cross-period methane forecasting in the Shenhu area, South China Sea",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120725",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120725",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "a837a20b2e1bd61524a313d1",
@@ -22085,6 +22223,61 @@
         "generatedAt": "2026-10-24T15:35:07Z",
         "method": "ai-translation-summary"
       }
+    },
+    {
+      "id": "a7b4e9253b66d9b7551e76ce",
+      "title": "Small microplastics dominate surface waters of the eastern Pacific Ocean",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120673",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean",
+        "pacific ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120673",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "a7304075829cadb92a45eb14",
+      "title": "A new integrative approach to identify contaminant drivers of sediment toxicity",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120708",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120708",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "a7067efb4f73bd9689b2b5f2",
@@ -22175,7 +22368,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a5ec31008d3972058eb2ef78",
@@ -22201,7 +22394,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a512beb0c502fa9cb8eef963",
@@ -22227,7 +22420,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a42fe8297aa0a400f933f04b",
@@ -22289,7 +22482,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a3c2c33e8c3f3c80810e07bf",
@@ -22346,7 +22539,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a1bf88e22e5c2e232c54baa6",
@@ -22441,7 +22634,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9edd5313ff4a5442934278d2",
@@ -22470,7 +22663,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9ec01a7ea69665386fda3136",
@@ -22596,7 +22789,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c85c928c8a68e9bb09d385c",
@@ -22622,7 +22815,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c380826630d51a20b820b0e",
@@ -22713,7 +22906,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "99c15d7c8ccd84053314fd31",
@@ -22780,7 +22973,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "991b491dbc8e546e5d3e33c3",
@@ -22804,6 +22997,34 @@
         {
           "id": "json-crossref-marine-policy",
           "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "981448ff60dd5d3c61c52a92",
+      "title": "Source-to-Sea biological controls on microplastic transport",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120709",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120709",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
       "stale": false
@@ -22863,7 +23084,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "镭同位素示踪南太平洋微量元素的边界输入",
       "summaryZh": "研究沿GEOTRACES GP17-OCE断面测量镭同位素，追踪南太平洋和南大洋的边界交换。结果将广泛的次表层镭信号与坎贝尔高原形成的模态水相联系，并识别出太平洋—南极海岭热液输入，提示现有微量元素模型可能遗漏这些输运过程。",
       "editorial": {
@@ -22965,7 +23186,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "951994a1548a58d16d354f60",
@@ -22991,7 +23212,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "94488c6880ea6833ae8c384c",
@@ -23017,7 +23238,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "93b22b4b0e869955ff90da2e",
@@ -23205,7 +23426,33 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "908bf6a3ef537f8bcb6807fb",
+      "title": "Diffuse plastic littering drives microplastic characteristics in road runoff: Field evidence and source implications from an urban catchment in India",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120680",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120680",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "905cf2dd3b481d72d81a5529",
@@ -23304,7 +23551,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8ee044f84508d5ff8195b691",
@@ -23332,7 +23579,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8eb0b3300eb32d16d8771325",
@@ -23531,7 +23778,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8c4e7b9ad0481282f8a1cecd",
@@ -23624,7 +23871,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8add00faac87e4e87669cc49",
@@ -23677,7 +23924,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87f878baa2d6faa5ed06c0b7",
@@ -23835,7 +24082,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "875d6d28e40e0395232655e5",
@@ -23861,7 +24108,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87060171a4eff2add6ad30e3",
@@ -23892,7 +24139,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8660f3f5964e86fd6d17f3c1",
@@ -24051,7 +24298,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "833f992ed8b42bfc0bfe6e95",
@@ -24079,7 +24326,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "82b67d4f7582a5f344a8198d",
@@ -24105,7 +24352,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8248e2c030257e513f666778",
@@ -24222,7 +24469,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "80ab893cf7d2c9c4d672d68b",
@@ -24471,6 +24718,59 @@
       }
     },
     {
+      "id": "7ba492b057425ae372ecab7f",
+      "title": "A hybrid VMD-wavelet-BiLSTM-attention model for short-term chlorophyll-a prediction in nuclear power plant cool water intake area",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120707",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120707",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "7a10779e5ee729f9225dffad",
+      "title": "Salinity tolerance, recovery, and sublethal responses of Concholepas concholepas larvae exposed to large-scale SWRO desalination brine",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120682",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry",
+        "physical"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120682",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "78f9a71f2b643c290a3cda57",
       "title": "Defisherization: The political ecology of small-scale fisheries decline in Indonesia",
       "url": "https://doi.org/10.1016/j.marpol.2026.107325",
@@ -24592,7 +24892,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "77a0e1d894bb0a53250eb745",
@@ -24653,7 +24953,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "76f893a2f2026def88598821",
@@ -24679,7 +24979,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "76e1868c209b357bf70b2352",
@@ -24710,7 +25010,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "76b2ae9d9ed55d9628cd8e0f",
@@ -24738,7 +25038,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "74718de928e72900bf7d1260",
@@ -24803,7 +25103,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7392950b0074b975cbfe6ac8",
@@ -24923,7 +25223,36 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "71e97864e663ff163cf1b6a9",
+      "title": "Towards holistic ocean stewardship: Public preferences for natural and cultural marine heritage management",
+      "url": "https://doi.org/10.1016/j.marpol.2026.107388",
+      "sourceId": "json-crossref-marine-policy",
+      "sourceName": "Marine Policy (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-03",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "policy"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine",
+        "ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpol.2026.107388",
+      "sources": [
+        {
+          "id": "json-crossref-marine-policy",
+          "name": "Marine Policy (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "7116b7c6eca328a11bfbf417",
@@ -25037,7 +25366,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6f35273aa493fd68b1e70221",
@@ -25103,7 +25432,33 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "6b89ba951867585fa4c2945c",
+      "title": "Corrigendum to “Microplastic pollution in the water and sediment of the Karnaphuli River, Bangladesh: An ecological risk assessment” [Mar. Pollut. Bull. 216 (2025) 117948]",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120723",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2026-12",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120723",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "6b87dfda35e7cbc02ddd64bc",
@@ -25159,7 +25514,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "699d3d526560a2cf86d3d379",
@@ -25419,7 +25774,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "日本飞乌贼体型的长期变化与季节、空间及温度关系",
       "summaryZh": "题名关注日本飞乌贼体型的长期变化，并考察季节、空间和温度关系。来源未提供摘要，具体方法与结果需查看原文，不能据题名判断体型增减趋势、变化幅度或温度的因果作用。",
       "editorial": {
@@ -25456,7 +25811,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "649c80e0e6edfeda51abd74f",
@@ -25513,7 +25868,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "62dfe08a964a98c054c76a3b",
@@ -25609,7 +25964,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "623497139a5b085a8579e3e4",
@@ -25703,7 +26058,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6146dd0db1db64ad5e51930f",
@@ -25733,7 +26088,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "604d3815d348f67d047cc64f",
@@ -25798,7 +26153,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5e7b186805bd7976d13025b6",
@@ -25825,7 +26180,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5d413778eaf3d3a697e7ef7b",
@@ -25881,7 +26236,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5cf9a50902d1b70da3482acc",
@@ -25909,7 +26264,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5c9ebd0d0c0bfb92aa1c4258",
@@ -25938,7 +26293,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5c7ccd0a659e04b7175a8fac",
@@ -25966,7 +26321,33 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "5c0fe0b27d0545cbffec1903",
+      "title": "Effects of nitrate-induced eutrophication on macroalgal organic carbon transformation and microbial degradation processes",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120703",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120703",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "5b56059da8bc7aa5510b81ee",
@@ -26021,7 +26402,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5a035958c85009d4f3aa665e",
@@ -26097,6 +26478,35 @@
       }
     },
     {
+      "id": "59595509e1536f7d5aa06d85",
+      "title": "Concordance between macrofaunal and meiofaunal patterns and ecological-quality classifications along aquaculture-driven organic-enrichment gradients",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120691",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry",
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "aquaculture"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120691",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "57fb1f00d49b9c5ef7200149",
       "title": "From source-water monitoring to SWRO operating envelopes: Seasonal variability, long-term drift, and carbonate-control baselines in the Arabian Gulf",
       "url": "https://doi.org/10.1016/j.marpolbul.2026.120501",
@@ -26120,7 +26530,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "阿拉伯湾原水变化与海水反渗透运行范围",
       "summaryZh": "题名把阿拉伯湾原水监测与海水反渗透（SWRO）运行范围联系起来，涉及季节变化、长期漂移和碳酸盐控制基线。来源未提供摘要，具体方法与结果需查看原文，具体运行限值尚不明确。",
       "editorial": {
@@ -26157,7 +26567,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5631f9aae2300a4937943a75",
@@ -26187,7 +26597,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "54958cd299fdbd966c6e1076",
@@ -26215,7 +26625,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "54589557ca877c927eb67035",
@@ -26309,6 +26719,32 @@
       "stale": false
     },
     {
+      "id": "535c1f7c0ba58ef2559dfc47",
+      "title": "Intertidal–subtidal sediment contrasts reveal divergent carbon-stock patterns and organic-matter properties in temperate eelgrass (Zostera marina) meadows",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120706",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120706",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "51f98070818ab3d11b45abb7",
       "title": "Validation and calibration of mid-depth ocean currents using energy-weighted machine learning",
       "url": "https://doi.org/10.1016/j.ocemod.2026.102836",
@@ -26374,7 +26810,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "亚马孙河羽状流如何调节热带西大西洋碳酸盐化学",
       "summaryZh": "研究结合盐度、碳酸盐系统和生物地球化学指标的气候态空间差异，估算亚马孙河羽状流影响。湿季受影响海区多项碳化学指标降低约8%—10%；淡水稀释、生物吸碳及海流外输共同调节更大范围的海表二氧化碳状态。",
       "editorial": {
@@ -26409,7 +26845,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50acf895b6d76c04dbed1ce1",
@@ -26541,7 +26977,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4b8b0c4816bc609d08aaa896",
@@ -26647,7 +27083,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "废弃渔具再生利用的随机演化博弈研究",
       "summaryZh": "这条记录以随机演化博弈模型研究被弃置、丢失或丢弃渔具的回收与再生利用。来源未提供摘要，具体方法与结果需查看原文，目前不能判断模型参与方、激励条件或政策效果。",
       "editorial": {
@@ -26718,7 +27154,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49c1fabdd38c47b3233be084",
@@ -26746,7 +27182,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49bcd4352f0d0a03b55ceef2",
@@ -26902,7 +27338,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "48137270671dfb8cd37747d5",
@@ -27010,7 +27446,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "46e6082d9a6fe6ae2c0a287a",
@@ -27214,7 +27650,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "40fabf3656af12b5cda655fa",
@@ -27240,7 +27676,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "巴基斯坦沿海青蟹与沉积物中的痕量金属",
       "summaryZh": "这条记录评估巴基斯坦沿海Scylla olivacea青蟹及沉积物中的痕量金属浓度。来源未提供摘要，具体方法与结果需查看原文，不能据题名判断污染水平、暴露来源或食用风险。",
       "editorial": {
@@ -27308,7 +27744,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "40c2870666292cfe6024e2ed",
@@ -27377,6 +27813,32 @@
       "stale": false
     },
     {
+      "id": "3f494a196616cb654a0fa050",
+      "title": "Dose dependent response of microplastics on copepod faecal pellets",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120718",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120718",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "3e4014eff85741e197893a16",
       "title": "Fast responses of oxidative stress and antioxidant defense systems to acute temperature changes in the Yesso scallop Mizuhopecten yessoensis",
       "url": "https://doi.org/10.1016/j.marpolbul.2026.120601",
@@ -27400,7 +27862,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3dcd4ad1019f4eea34358929",
@@ -27428,7 +27890,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3d3ba7db47383f7d9b5a7cbf",
@@ -27457,7 +27919,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3cf2d5ab49fbfcff68c11931",
@@ -27593,6 +28055,32 @@
       }
     },
     {
+      "id": "3b1bb8a27de606388e04aa56",
+      "title": "Tracing plastic in beach sands: Multi-scale characterisation of macro- and microplastics and coarse-particle incorporation in the Gulf of Tunis (southern Mediterranean)",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120679",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120679",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "3ad9f9a327282ce5528a0bdf",
       "title": "Content gradient of “Haima” cold seep sediments controls methane hydrate formation patterns: multi-mechanism regulatory analysis",
       "url": "https://doi.org/10.1016/j.dsr.2026.104745",
@@ -27651,7 +28139,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3910cbd5ed09e88a83eeeb0f",
@@ -27770,7 +28258,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3624e03aa4636311553f9d37",
@@ -27894,7 +28382,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "把无AIS小船纳入中华白海豚分布压力评估",
       "summaryZh": "这项研究强调评估人类活动对印度太平洋驼海豚分布的影响时，应考虑不装AIS的小型船舶。来源未提供摘要，船舶统计方法、研究海域、压力指标及分布分析结果需查看原文。",
       "editorial": {
@@ -27929,7 +28417,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "334a4bdcfd441ec074df7237",
@@ -27986,7 +28474,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "323f7b4cccd58848cde50a65",
@@ -28077,7 +28565,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "马尔马拉海养殖与野生地中海贻贝的有毒元素风险",
       "summaryZh": "题名比较马尔马拉海养殖和野生地中海贻贝的有毒元素膳食暴露及累积风险。来源未提供摘要，具体方法与结果需查看原文，不能据此判断风险大小、限值超标或具体食用建议。",
       "editorial": {
@@ -28087,6 +28575,36 @@
         "generatedAt": "2026-10-24T15:35:07Z",
         "method": "ai-translation-summary"
       }
+    },
+    {
+      "id": "3066d08bf19c3245016d1a7b",
+      "title": "Double threat: Benzo[a]pyrene and warming trigger more-than-additive coral bleaching through metabolic and signaling breakdown",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120681",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "biology",
+        "chemistry",
+        "climate"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coral"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120681",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "3039acb8aeff853bdbb25587",
@@ -28141,7 +28659,35 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "2f88f8812eb9f549b1334ebb",
+      "title": "Development of a bioassay based on the feeding rate of the marine prawn Palaemon serratus (Pennant, 1777): Definition of a methodological framework and application",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120670",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120670",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "2f7b4d48b6cdd761a7a4340e",
@@ -28206,7 +28752,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2f0f122383c679e13a552514",
@@ -28234,7 +28780,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2d0b59e643b8af8950280586",
@@ -28295,7 +28841,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2b546f87631309e1b898abbf",
@@ -28324,7 +28870,33 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
+    },
+    {
+      "id": "2af6259e3bb2d2843470c2d7",
+      "title": "A 3-year rolling-mean trend indicator for beach litter monitoring: evidence from 61 European EMODnet beaches",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120717",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120717",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "2a8cf7ac61cd8f0d723f00b7",
@@ -28354,7 +28926,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "29e4c8b0fd55f99440118cfa",
@@ -28410,7 +28982,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2803934409450271b0246579",
@@ -28438,7 +29010,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "27cf063a50315e52d746d855",
@@ -28505,7 +29077,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "27559222e100d56faafaf155",
@@ -28533,7 +29105,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2700df3c6a33b4b29561b923",
@@ -28561,7 +29133,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "265f405e65dfabd54655a070",
@@ -28699,7 +29271,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1f889c85ec9ef01ea9e909f9",
@@ -28751,7 +29323,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "镉对幼年中国鲎的生理与多组学影响",
       "summaryZh": "这条记录研究镉对幼年中国鲎的毒理干扰，涵盖生理损伤与多组学变化。来源未提供摘要，具体方法与结果需查看原文，目前不能确定实验剂量、持续时间或观察到的具体损伤。",
       "editorial": {
@@ -28786,7 +29358,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1dc1cf8e06c2f8726736f721",
@@ -28812,7 +29384,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1d6359a1e6811a7d5c936505",
@@ -28967,7 +29539,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "196544f340d918b4772027b8",
@@ -28997,7 +29569,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "18eb1135216ea3f54d564049",
@@ -29023,7 +29595,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1855150609a0223c0dea8d49",
@@ -29052,7 +29624,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "182b8740e3e4be8f1afbb61b",
@@ -29083,7 +29655,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "印尼安汶湾陆地清理活动与珊瑚礁健康风险",
       "summaryZh": "文章关注印度尼西亚马鲁古省安汶湾上游陆地清理活动对珊瑚礁健康的威胁。来源未提供摘要，具体方法与结果需查看原文，尚不能确认影响路径、污染物来源或风险大小。",
       "editorial": {
@@ -29216,7 +29788,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "148cf241726a0fc8f2bbb766",
@@ -29242,7 +29814,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "13e159fe39ce9762f104bef8",
@@ -29271,7 +29843,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "13b22ca395b5cf858ca3c0ea",
@@ -29299,7 +29871,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海洋酸化下腹足类的恢复限制与代谢权衡",
       "summaryZh": "该条目以多种生物标志物为证据，研究一种腹足类在海洋酸化胁迫后的恢复与生理韧性限制。来源未提供摘要，具体物种、胁迫水平、恢复时长、指标变化及代谢权衡需查看原文。",
       "editorial": {
@@ -29445,7 +30017,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0f0bcca9ead427fe1d0edcb3",
@@ -29529,7 +30101,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0d40fe28764770bfd315f320",
@@ -29560,6 +30132,37 @@
         }
       ],
       "stale": true
+    },
+    {
+      "id": "0ccf3037b2298c52f55a1d43",
+      "title": "Persistent marine litter accumulation in a cove on the western coast of the Fildes peninsula: Evidence from a seven-season monitoring program on King George Island/Isla 25 de Mayo, maritime Antarctic",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120684",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry",
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "antarctic",
+        "marine",
+        "maritime"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120684",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
     },
     {
       "id": "0c9143a73a3d873855a89ae8",
@@ -29703,6 +30306,32 @@
       }
     },
     {
+      "id": "0a83e65a960724a67b2f66f4",
+      "title": "Spatial distribution and source identification of potentially toxic elements (PTEs) in sediments of a typical semi-enclosed bay (Sansha Bay), southern China",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120690",
+      "sourceId": "json-crossref-marine-pollution",
+      "sourceName": "Marine Pollution Bulletin (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2027-02",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-13T04:44:37Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.marpolbul.2026.120690",
+      "sources": [
+        {
+          "id": "json-crossref-marine-pollution",
+          "name": "Marine Pollution Bulletin (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "094c35a2e0c1a00e51654e95",
       "title": "Microplastic ingestion is ubiquitous in threatened stingrays from the Amazon estuary",
       "url": "https://doi.org/10.1016/j.marpolbul.2026.120532",
@@ -29728,7 +30357,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0895c5153418384fa1c59bd7",
@@ -29755,7 +30384,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "耐盐红球菌Rhodococcus ruber TN-1的苯并芘生物修复研究",
       "summaryZh": "文章关注耐盐菌Rhodococcus ruber TN-1在盐环境中对苯并芘的生物修复，题名涉及全基因组、降解效率及微生物特性。来源未提供摘要，具体方法与结果需查看原文，尚不能评价实际修复效果。",
       "editorial": {
@@ -29864,7 +30493,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "06af2330d7a41af2bcbfdaa9",
@@ -29959,7 +30588,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "03c90a7476a0b06649a6ff39",
@@ -30019,7 +30648,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "02adb5332cd2fba2b10f04a9",
@@ -30045,7 +30674,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0239a9432a05e2fbb9b6dc7e",
@@ -30071,7 +30700,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "01f4f34f66f5255c076489bb",
@@ -30098,7 +30727,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0100702883b5edf24b3a2e36",
@@ -30126,7 +30755,7 @@
           "name": "Marine Pollution Bulletin (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     }
   ],
   "sources": [
