@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-16T21:16:11Z",
-    "lastAttemptAt": "2026-12-16T21:16:05Z",
-    "lastSuccessAt": "2026-12-16T21:16:10Z",
+    "generatedAt": "2026-12-17T06:14:54Z",
+    "lastAttemptAt": "2026-12-17T06:14:48Z",
+    "lastSuccessAt": "2026-12-17T06:14:53Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 1085,
+    "totalItems": 1088,
     "successfulSources": 19,
     "automaticSources": 26,
     "sourceStatus": [
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4394, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:48Z",
         "itemCount": 24,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:07Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:51Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:49Z",
         "itemCount": 10,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:48Z",
         "itemCount": 5,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:06Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:48Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:49Z",
         "itemCount": 8,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:49Z",
         "itemCount": 18,
         "error": null
       },
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:08Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:50Z",
         "itemCount": 45,
         "error": null
       },
@@ -148,8 +148,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:07Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:50Z",
         "itemCount": 34,
         "error": null
       },
@@ -161,11 +161,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T08:44:26Z",
-        "itemCount": 30,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:51Z",
+        "itemCount": 31,
+        "error": null
       },
       {
         "id": "json-crossref-ocean-modelling",
@@ -176,7 +176,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": "2026-12-15T14:13:49Z",
         "itemCount": 46,
         "error": "OSError: HTTP 429"
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": "2026-12-15T14:13:53Z",
         "itemCount": 51,
         "error": "OSError: HTTP 429"
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 58,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 188,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": "2026-12-13T04:44:37Z",
         "itemCount": 38,
         "error": "OSError: HTTP 429"
@@ -245,11 +245,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
         "lastSuccessAt": "2026-12-16T21:16:09Z",
         "itemCount": 26,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "rss-mbari",
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:10Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:53Z",
         "itemCount": 39,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:09Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:52Z",
         "itemCount": 14,
         "error": null
       },
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:09Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:51Z",
         "itemCount": 270,
         "error": null
       },
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:09Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:51Z",
         "itemCount": 38,
         "error": null
       },
@@ -316,9 +316,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:09Z",
-        "itemCount": 89,
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:51Z",
+        "itemCount": 90,
         "error": null
       },
       {
@@ -330,9 +330,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:09Z",
-        "itemCount": 5,
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:51Z",
+        "itemCount": 6,
         "error": null
       },
       {
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:10Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:53Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:10Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:52Z",
         "itemCount": 16,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-16T21:16:05Z",
-        "lastSuccessAt": "2026-12-16T21:16:09Z",
+        "lastAttemptAt": "2026-12-17T06:14:48Z",
+        "lastSuccessAt": "2026-12-17T06:14:52Z",
         "itemCount": 12,
         "error": null
       },
@@ -454,12 +454,71 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 879,
+      "pendingCount": 882,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "a1e08988c69dc403aa08bc76",
+      "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
+      "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
+      "sourceId": "rss-mongabay",
+      "sourceName": "Mongabay",
+      "publishedAt": "2026-12-16T23:40:41Z",
+      "publishedDate": "2026-12-16",
+      "publishedDatePrecision": "second",
+      "summary": "A planned U.S. government lease sale to auction off rights to seabed resources in the waters surrounding the Commonwealth of the Northern Mariana Islands (CNMI) will not go ahead today, an official told Mongabay. In August, the newly establ",
+      "topics": [
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-17T06:14:51Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea",
+        "seabed"
+      ],
+      "filterMode": "marine-keyword",
+      "doi": "10.66709/news-339586",
+      "sources": [
+        {
+          "id": "rss-mongabay",
+          "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "75388f0c8fbc312de7592d0f",
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "sourceId": "rss-carbonbrief",
+      "sourceName": "Carbon Brief",
+      "publishedAt": "2026-12-16T23:01:00Z",
+      "publishedDate": "2026-12-16",
+      "publishedDatePrecision": "second",
+      "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on",
+      "topics": [
+        "biology",
+        "climate"
+      ],
+      "collectedAt": "2026-12-17T06:14:51Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coral",
+        "reef",
+        "reefs"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-carbonbrief",
+          "name": "Carbon Brief"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "fd830e3203a9732abb035512",
       "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
@@ -513,6 +572,34 @@
         {
           "id": "rss-mongabay",
           "name": "Mongabay"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "efbe06d6cfa1e10d01cecf2c",
+      "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
+      "url": "https://doi.org/10.1175/jpo-d-26-0018.1",
+      "sourceId": "json-crossref-jpo",
+      "sourceName": "Journal of Physical Oceanography (Crossref)",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "publishedDate": "2026-12-16",
+      "publishedDatePrecision": "day",
+      "summary": "Abstract Internal waves (IWs) play a key role in the maintenance of the global ocean circulation by facilitating the downscale transfer of energy to mixing scales in the ocean interior. We investigate how IWs cause a forward energy cascade",
+      "topics": [
+        "physical"
+      ],
+      "collectedAt": "2026-12-17T06:14:51Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1175/jpo-d-26-0018.1",
+      "sources": [
+        {
+          "id": "json-crossref-jpo",
+          "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
       "stale": false
@@ -918,7 +1005,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e959ca04ad1962745fbe624b",
@@ -1547,7 +1634,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e0ea65656b4fea26bd2d3a62",
@@ -1602,7 +1689,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b6e09d690a2ded815eceb677",
@@ -2957,7 +3044,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d46e883f1d3ce22190fa562b",
@@ -4760,7 +4847,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f51122da066a194b5baba167",
@@ -5220,7 +5307,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "780b87df50d0d78bd65283db",
@@ -7480,7 +7567,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87058be37b2eed6bd7acd6ff",
@@ -8501,7 +8588,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "24dacb53f3b17fed979c9a47",
@@ -8697,7 +8784,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "983e5aba514e9fcfd89e293c",
@@ -9491,7 +9578,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "aa7d5c336dbe068b702701c6",
@@ -10623,7 +10710,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0f323f48c484ebbccf4034fe",
@@ -16571,7 +16658,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "表面重力波与内孤立波的粒子输运不能简单相加",
       "summaryZh": "数值模拟发现，表面重力波与内孤立波共同作用时，粒子位移不能由两者单独效应直接相加。仅用内孤立波估计，在同向传播时低估30%—46%，反向时高估200%—350%；波浪还会改变接触时间和沿轨迹的漂移。",
       "editorial": {
@@ -17641,7 +17728,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "变暖的地中海东部，冬季浮游植物如何变化",
       "summaryZh": "研究结合冬季现场调查与20年卫星记录，分析地中海东部浮游植物变化。更暖、层化更强的东部海水中叶绿素较低，蓝细菌贡献更高；长期资料显示，叶绿素损失在原本浓度较高的冬春时期尤为明显，体现了变暖与群落、营养环境的关联。",
       "editorial": {
@@ -17718,7 +17805,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海流与地形相互作用如何驱动深层边界流混合",
       "summaryZh": "研究以奥克尼海峡输送南极底层水的边界流为案例，用高分辨率模拟分析2017年观测所涉过程。海槛水力控制、剪切不稳定、坡面下沉及小尺度地形尾流均可产生湍流；这些过程随正压流和半日潮变化，影响混合及水团性质。",
       "editorial": {
@@ -18702,7 +18789,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fd59f0ebe3c3fc89429d7110",
@@ -18891,7 +18978,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f73197b516530e6f9045abf4",
@@ -18947,7 +19034,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f4dd4858e588077485d4acdd",
@@ -19187,7 +19274,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海底峡谷中潮汐驱动驻波的简化理论模型",
       "summaryZh": "研究将海底峡谷简化为狭长矩形箱体，分析正压潮如何激发驻立内开尔文波。理论与理想化数值模拟均表明，波幅受潮汐强度、共振条件和峡谷宽长比影响；能量主要在潮汐输入与向外辐射的内潮之间平衡，结论仍基于简化地形。",
       "editorial": {
@@ -19278,7 +19365,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f0f225a48fc23af6db47cd72",
@@ -19938,7 +20025,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北太平洋副热带环流区气溶胶微量元素的季节输入",
       "summaryZh": "研究利用夏威夷两年逐周气溶胶采样与铍-7示踪，估算北太平洋副热带环流区微量元素的沉降。春季亚洲沙尘主导全年输入，夏末秋初还有一次增强期，可能包含夏威夷本地来源；这些季节差异或影响表层海洋微生物的营养限制。",
       "editorial": {
@@ -19975,7 +20062,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e6d2fec8ec6e9f31b3a6922b",
@@ -20042,7 +20129,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e4c3ddb14c16c68e08fcd281",
@@ -20843,7 +20930,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "热带海洋主导全球海洋羰基硫排放的估算",
       "summaryZh": "研究用船测资料与环境数据建立模型，估算海洋羰基硫排放为每年270±28吉克硫，其中约一半源自二硫化碳。热带海域贡献突出，总量仍低于多数大气反推估计，提示预算差异可能与陆地吸收被高估有关，而非必然存在遗漏的海洋来源。",
       "editorial": {
@@ -20911,7 +20998,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d4936df858edd3483702a25b",
@@ -21434,7 +21521,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cdd27a2dec3b4cbc737b2b4d",
@@ -21491,7 +21578,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cd11f6db24a8b50352917166",
@@ -21692,7 +21779,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "南大洋海气二氧化碳通量对增排与移除的非对称响应",
       "summaryZh": "模型实验先让大气二氧化碳逐年增加，再对称减少，检验南大洋碳汇能否恢复。移除可在约百年内逆转吸收区域的空间变化，但海洋内部碳储存与热量响应存在滞后，使其在减排后至少50年仍为净碳源；结果属于所设理想化情景。",
       "editorial": {
@@ -21827,7 +21914,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "卡斯卡迪亚沿岸甲烷排放受局地源与短时事件影响",
       "summaryZh": "研究以高分辨率浓度和碳同位素测量区分美国卡斯卡迪亚沿岸的甲烷来源。哥伦比亚河羽状流覆盖不到研究区一成，却贡献约24%的观测期排放；上升流时期的日排放超过平稳时期三倍，显示局地与短时过程的重要性。",
       "editorial": {
@@ -22429,7 +22516,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b86dcce3f42d4093162eeb93",
@@ -22488,7 +22575,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海底地下水排放对近岸总汞与甲基汞通量的贡献",
       "summaryZh": "研究汇总中国沿岸44组新观测及全球20组既有观测，估算非热液海底地下水排放携带的汞。结果表明，其溶解总汞输入可与河流相当，甲基汞则可能是近岸海洋已知最大的外部来源；估算范围较宽，热液地下水贡献仍是知识缺口。",
       "editorial": {
@@ -23161,7 +23248,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "自主传感器揭示红海离岸珊瑚礁的代谢变化",
       "summaryZh": "研究在红海中部珊瑚礁部署总碱度、pH和溶解氧等自主传感器，连续观测数月。礁后与礁前水化学日变化不同，礁后碳酸盐系统变化约87%与净群落生产有关；2023年的代谢特征与历史红海观测接近，不能简单视为近期才发生的变化。",
       "editorial": {
@@ -23810,7 +23897,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a5ec31008d3972058eb2ef78",
@@ -24073,7 +24160,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9eed3143e06dfb5bd2f3e6d0",
@@ -24554,7 +24641,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "镭同位素示踪南太平洋微量元素的边界输入",
       "summaryZh": "研究沿GEOTRACES GP17-OCE断面测量镭同位素，追踪南太平洋和南大洋的边界交换。结果将广泛的次表层镭信号与坎贝尔高原形成的模态水相联系，并识别出太平洋—南极海岭热液输入，提示现有微量元素模型可能遗漏这些输运过程。",
       "editorial": {
@@ -24986,7 +25073,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "东太平洋赤道中层海流为何整体向西流动",
       "summaryZh": "研究用理想化数值模拟分析赤道中层流、深层急流与季节内柳井波的联系。动量收支表明，柳井波对向西背景流的增强大于对向东背景流的影响，其作用在时间平均后未完全抵消，从而为向西的赤道中层流提供动量。",
       "editorial": {
@@ -25079,7 +25166,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海冰边缘区波浪衰减估计为何会出现高频回落",
       "summaryZh": "研究分析斯瓦尔巴周边四组波浪浮标资料，发现海冰中的波浪衰减总体随频率增强，但高频段可能变平或回落。仪器噪声与局地风能输入均会干扰估计；控制噪声并扣除风输入后，回落信号明显减弱。",
       "editorial": {
@@ -25154,7 +25241,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8ddfafd306b4f4b58a0c0a10",
@@ -25636,7 +25723,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "8660f3f5964e86fd6d17f3c1",
@@ -26121,7 +26208,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7ea58c63ec948207b589ebb3",
@@ -26361,7 +26448,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "77b34dd1c205603b28daf25c",
@@ -26507,7 +26594,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "76b2ae9d9ed55d9628cd8e0f",
@@ -26694,7 +26781,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "72aa14c0c9f10aa2470af82b",
@@ -26806,7 +26893,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "705e55381c900a0b1f438bba",
@@ -27365,7 +27452,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "62dfe08a964a98c054c76a3b",
@@ -27393,7 +27480,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "62a19f4f16561c1199a4903c",
@@ -27423,7 +27510,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "用海表数据推断深层海洋统计特征的生成式AI框架",
       "summaryZh": "研究采用基于分数的扩散模型，在理想化双环流模拟中从海表观测重建深层流速与浮力场。模型能够恢复主要环流和涡旋统计结构并给出不确定性，但海表分辨率越低、推断深度越大，预测能力越弱；尚不能等同于真实海域的普遍验证。",
       "editorial": {
@@ -27585,7 +27672,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "604d3815d348f67d047cc64f",
@@ -28094,7 +28181,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "54958cd299fdbd966c6e1076",
@@ -28307,7 +28394,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "亚马孙河羽状流如何调节热带西大西洋碳酸盐化学",
       "summaryZh": "研究结合盐度、碳酸盐系统和生物地球化学指标的气候态空间差异，估算亚马孙河羽状流影响。湿季受影响海区多项碳化学指标降低约8%—10%；淡水稀释、生物吸碳及海流外输共同调节更大范围的海表二氧化碳状态。",
       "editorial": {
@@ -28651,7 +28738,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "49c1fabdd38c47b3233be084",
@@ -28835,7 +28922,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "48137270671dfb8cd37747d5",
@@ -29041,7 +29128,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4413d8dfa58b4f4c87e3519c",
@@ -29147,7 +29234,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "40fabf3656af12b5cda655fa",
@@ -31036,7 +31123,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "196544f340d918b4772027b8",
@@ -31628,7 +31715,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0ccf3037b2298c52f55a1d43",
@@ -32283,7 +32370,7 @@
           "name": "Global Biogeochemical Cycles (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     }
   ],
   "sources": [
