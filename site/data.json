@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-21T05:57:21Z",
-    "lastAttemptAt": "2026-12-21T05:57:16Z",
-    "lastSuccessAt": "2026-12-21T05:57:20Z",
+    "generatedAt": "2026-12-21T15:52:44Z",
+    "lastAttemptAt": "2026-12-21T15:52:36Z",
+    "lastSuccessAt": "2026-12-21T15:52:43Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 1171,
-    "successfulSources": 18,
+    "totalItems": 1182,
+    "successfulSources": 19,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4394, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:36Z",
         "itemCount": 24,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:17Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:37Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:36Z",
         "itemCount": 10,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:36Z",
         "itemCount": 5,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:37Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:36Z",
         "itemCount": 9,
         "error": null
       },
@@ -120,9 +120,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:16Z",
-        "itemCount": 19,
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:36Z",
+        "itemCount": 20,
         "error": null
       },
       {
@@ -134,8 +134,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:18Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:39Z",
         "itemCount": 49,
         "error": null
       },
@@ -147,11 +147,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-20T21:48:14Z",
+        "status": "ok",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:41Z",
         "itemCount": 35,
-        "error": "OSError: HTTP 429"
+        "error": null
       },
       {
         "id": "json-crossref-jpo",
@@ -161,11 +161,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": "2026-12-21T05:57:18Z",
         "itemCount": 31,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-ocean-modelling",
@@ -176,8 +176,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:17Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:42Z",
         "itemCount": 46,
         "error": null
       },
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": "2026-12-20T21:48:15Z",
         "itemCount": 58,
         "error": "OSError: HTTP 429"
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": "2026-12-20T05:23:59Z",
         "itemCount": 66,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": "2026-12-20T21:48:15Z",
         "itemCount": 215,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": "2026-12-20T21:48:15Z",
         "itemCount": 44,
         "error": "OSError: HTTP 429"
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
         "lastSuccessAt": "2026-12-19T21:31:03Z",
         "itemCount": 26,
         "error": "OSError: HTTP 429"
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:20Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:41Z",
         "itemCount": 43,
         "error": null
       },
@@ -274,9 +274,9 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:19Z",
-        "itemCount": 15,
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:40Z",
+        "itemCount": 16,
         "error": null
       },
       {
@@ -287,11 +287,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-20T21:48:15Z",
-        "itemCount": 286,
-        "error": "OSError: HTTP 503"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:40Z",
+        "itemCount": 292,
+        "error": null
       },
       {
         "id": "rss-sciencedaily-ocean",
@@ -302,9 +302,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:18Z",
-        "itemCount": 40,
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:41Z",
+        "itemCount": 43,
         "error": null
       },
       {
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:18Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:41Z",
         "itemCount": 93,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:19Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:41Z",
         "itemCount": 6,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:20Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:43Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:20Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:42Z",
         "itemCount": 17,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-21T05:57:16Z",
-        "lastSuccessAt": "2026-12-21T05:57:19Z",
+        "lastAttemptAt": "2026-12-21T15:52:36Z",
+        "lastSuccessAt": "2026-12-21T15:52:42Z",
         "itemCount": 13,
         "error": null
       },
@@ -454,12 +454,300 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 965,
+      "pendingCount": 976,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "4f4af811f541c47a0e429170",
+      "title": "The Salty Depths of Ice Shelves May Creep a Bit Faster Than We Thought",
+      "url": "https://eos.org/research-spotlights/the-salty-depths-of-ice-shelves-may-creep-a-bit-faster-than-we-thought",
+      "sourceId": "rss-eos",
+      "sourceName": "Eos (AGU)",
+      "publishedAt": "2026-12-21T13:59:34Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "Deformation experiments on marine ice show it’s slightly softer than ice without impurities.",
+      "topics": [],
+      "collectedAt": "2026-12-21T15:52:36Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-eos",
+          "name": "Eos (AGU)"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "3aac20511a85b972ed368dd0",
+      "title": "California Mystery Fish Changes Its Tune During Marine Heat Wave",
+      "url": "https://scripps.ucsd.edu/news/california-mystery-fish-changes-its-tune-during-marine-heat-wave",
+      "sourceId": "rss-scripps",
+      "sourceName": "Scripps Institution of Oceanography",
+      "publishedAt": "2026-12-21T10:01:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "In the deep blue sea, scientists have detected sounds from a mystery fish species off California. Now, new research led by UC San Diego’s Scripps Institution of Oceanography is using these underwater recordings to reveal how the acoustic pr",
+      "topics": [],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine",
+        "sea"
+      ],
+      "filterMode": "marine-keyword",
+      "sources": [
+        {
+          "id": "rss-scripps",
+          "name": "Scripps Institution of Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c311d11913a40b97a08f6215",
+      "title": "An accountability framework for artificial intelligence-supported fisheries surveillance in marine protected areas",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2036339",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionArtificial intelligence (AI) can reveal fishing activity in marine protected areas (MPAs), but regulatory action also depends on how institutions interpret and respond to these findings.MethodsThrough a structured comparison of",
+      "topics": [
+        "fisheries",
+        "policy"
+      ],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "fisheries",
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "ba8930fb19872aa35e28b39e",
+      "title": "A tank-based bottle correction for glider-mounted CTD salinity in the East Sea (Sea of Japan)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1993387",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "Accurate salinity from glider-mounted conductivity–temperature–depth (CTD) sensors is limited by conductivity-cell drift between factory calibrations, which appears as a salinity offset. Returning a sensor to the manufacturer is costly and",
+      "topics": [
+        "engineering",
+        "physical"
+      ],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "ad76f166d7a886ca86b86951",
+      "title": "Protecting hammerhead sharks in Somalia: a conservation perspective on threats, policy gaps, and urgent management priorities",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1991920",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "Hammerhead sharks (family Sphyrnidae) are among the most threatened marine predators, facing pressure from targeted exploitation, incidental capture, and international trade. Despite Somalia’s extensive coastline and strategic position in t",
+      "topics": [
+        "policy"
+      ],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastline",
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "a53546642304fdfadfa2b5d5",
+      "title": "Has China’s new marine fishery resource conservation subsidy achieved its policy objectives?",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1933582",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "In 2021, China abolished its 15‑year‑old fishery fuel subsidy and implemented a new conservation‑oriented fishery resource subsidy program. Fisheries subsidies are key drivers of marine resource sustainability, and different subsidy designs",
+      "topics": [
+        "fisheries",
+        "policy"
+      ],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "fisheries",
+        "fishery",
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "7802093acde0dba5465ef28f",
+      "title": "The study of the heave plate in a vertical axis wind turbine for improving the hydrodynamic characteristics",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1956332",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "This paper presents the study of a heave-plate-enhanced floating vertical-axis wind turbine suitable for shallow water areas, based on the X30 floating foundation. The issue of excessive motion response of the original X30 turbine under mul",
+      "topics": [],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "2a11d6f5722e61a41702b59f",
+      "title": "Automatic extraction of submarine sand wave ridge lines based on MDFM and DEFM combined with terrain morphological analysis: a case study of sand wave terrain in the Taiwan Shoal",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2068150",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "second",
+      "summary": "Traditional methods for extracting submarine sand wave ridge lines have long been constrained by high dependence on manual interaction, insufficient fusion of multi-scale features, and susceptibility to anomalies in curvature field computat",
+      "topics": [],
+      "collectedAt": "2026-12-21T15:52:40Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "9f4fad379b4729f01a072f02",
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+      "sourceId": "rss-sciencedaily-ocean",
+      "sourceName": "ScienceDaily Oceanography",
+      "publishedAt": "2026-12-20T14:22:17Z",
+      "publishedDate": "2026-12-20",
+      "publishedDatePrecision": "second",
+      "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could",
+      "topics": [
+        "climate"
+      ],
+      "collectedAt": "2026-12-21T15:52:41Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-sciencedaily-ocean",
+          "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "2a75674ac603e2c99f95dd6d",
+      "title": "Rising seas are quietly swallowing thousands of acres of American farmland",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
+      "sourceId": "rss-sciencedaily-ocean",
+      "sourceName": "ScienceDaily Oceanography",
+      "publishedAt": "2026-12-19T15:04:49Z",
+      "publishedDate": "2026-12-19",
+      "publishedDatePrecision": "second",
+      "summary": "Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in fo",
+      "topics": [],
+      "collectedAt": "2026-12-21T15:52:41Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal",
+        "seas"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-sciencedaily-ocean",
+          "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "532e38aa5aee785aabc91252",
+      "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+      "sourceId": "rss-sciencedaily-ocean",
+      "sourceName": "ScienceDaily Oceanography",
+      "publishedAt": "2026-12-19T13:30:03Z",
+      "publishedDate": "2026-12-19",
+      "publishedDatePrecision": "second",
+      "summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentiall",
+      "topics": [
+        "climate"
+      ],
+      "collectedAt": "2026-12-21T15:52:41Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-sciencedaily-ocean",
+          "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "b9169f4d4a482f133ea33911",
       "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
@@ -655,7 +943,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e7e2989dc4667378ee78dc1b",
@@ -682,7 +970,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ba62b2f435e60709aee1fcaf",
@@ -705,7 +993,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b00d65b99644d0d0be36012a",
@@ -730,7 +1018,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "96c5e86ae2a39f7797f4be49",
@@ -781,7 +1069,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "11332cbda73f8f3e7acc26c0",
@@ -809,7 +1097,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0c932f87338ca8aa2a7b0a21",
@@ -839,7 +1127,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bfad162ccf0aa2404c6d515b",
@@ -944,7 +1232,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b105a96ee4194868c46f19f1",
@@ -969,7 +1257,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "97362e424c276ce74caf07dd",
@@ -998,7 +1286,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8aa0fdc58505c8ce6104e891",
@@ -1023,7 +1311,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "84b775d5416e880515adda55",
@@ -1051,7 +1339,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6b2bb861e1ff3a4e00040400",
@@ -1076,7 +1364,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3a28e82f57fc149f63174224",
@@ -1103,7 +1391,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "34edbf921c32b4b3ebac37ff",
@@ -1130,7 +1418,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "150810960d712ab1e5cf20a1",
@@ -1157,7 +1445,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a1e08988c69dc403aa08bc76",
@@ -1301,7 +1589,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "adcb91c31724c8d0abea3876",
@@ -1328,7 +1616,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c3dde78bb37d9b66e06969c",
@@ -1354,7 +1642,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "94f27c050ab70e63730ed4ef",
@@ -1383,7 +1671,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8eaad94efb2867253ef21eab",
@@ -1408,7 +1696,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4be127b4baec6422d5dd8874",
@@ -1433,7 +1721,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "294a811ee39bb4e763263f96",
@@ -1490,7 +1778,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1cd0492d411101b31cbfe837",
@@ -1704,7 +1992,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e959ca04ad1962745fbe624b",
@@ -1732,7 +2020,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e4a806b26c911b886ca7f503",
@@ -1759,7 +2047,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e45856215cfd6ad1edd6089c",
@@ -1788,7 +2076,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7ebc9357a8aa94d1f76a6e74",
@@ -1818,7 +2106,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6fd71000c7d0dc6183aa7de9",
@@ -1846,7 +2134,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6bc27ee6a8506aad9c2936f9",
@@ -1873,7 +2161,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49279930e4b0073cef9d0ec8",
@@ -1898,7 +2186,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "39514df95ca9fa07574b7b72",
@@ -1924,7 +2212,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d12314f477e7f27bc994991c",
@@ -2279,7 +2567,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fb75309986c66ef8a5ac7747",
@@ -2304,7 +2592,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f4953cf126ecef27abee2dc9",
@@ -2335,7 +2623,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e4765fa2084d6da71957d5ce",
@@ -2361,7 +2649,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e0ea65656b4fea26bd2d3a62",
@@ -2384,7 +2672,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bb3631f99479241e401d6bcb",
@@ -2416,7 +2704,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b6e09d690a2ded815eceb677",
@@ -2444,7 +2732,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "af9afaa8d4c15ffb3b946ce2",
@@ -2471,7 +2759,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5a4f0f45dd1c8b76806e0f37",
@@ -2505,7 +2793,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "18acd5981ae2e9eb5509ea6a",
@@ -2535,7 +2823,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c9ac231d2f7e4c1c7293772",
@@ -2706,7 +2994,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd3b285012d7ccf81106a6c4",
@@ -2764,7 +3052,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a79bf8d779d642cd715adde6",
@@ -2787,7 +3075,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9a4a8f3c2e2870c7fc2817e0",
@@ -2810,7 +3098,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8f523c415e3c66a1db02477e",
@@ -2840,7 +3128,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8a1b9eb4cae2ba0471ccf2ec",
@@ -2867,7 +3155,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "88598630b9202f689fb0df69",
@@ -2895,7 +3183,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "70aa050a799f34ad93660ae1",
@@ -2920,7 +3208,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6549f4fcc53f13c9a57bcdfc",
@@ -2943,7 +3231,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "44cd7d59377fe7122e8d3395",
@@ -2968,7 +3256,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "408ea28d06a285ccc4144d6c",
@@ -2997,7 +3285,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "405a6e263f05ca56e6b1f2a3",
@@ -3020,7 +3308,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3dba65cce410c2837680d145",
@@ -3047,7 +3335,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "32f43fe13f92cfeed03f60fb",
@@ -3072,7 +3360,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2f6c319e624f7d73105b4fcf",
@@ -3105,7 +3393,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2066c7e0fc00f76279feb7e3",
@@ -3132,7 +3420,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1cecff5f41e989c34d0ecd72",
@@ -3157,7 +3445,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "14efd71da09080e045c36f40",
@@ -3210,7 +3498,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "036263306431e1bd5daa27d3",
@@ -3235,7 +3523,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6283378e8b1dafe643c49d7a",
@@ -3471,7 +3759,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "35654ea8cda1b7bc638d17b9",
@@ -3494,7 +3782,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2f560f23c8ed327f1876e031",
@@ -3519,7 +3807,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "efd91c3be3aa38aa608999e2",
@@ -3770,7 +4058,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "78440fd814a052d5c2b3a661",
@@ -3827,7 +4115,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d46e883f1d3ce22190fa562b",
@@ -4134,7 +4422,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c13a991ed64e35478702afbf",
@@ -4159,7 +4447,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7f74dce68f65bbc60ea58345",
@@ -4185,7 +4473,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7562235a1c755a9f5bf7146c",
@@ -4211,7 +4499,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "488b48c7d2491adcd7ca6a95",
@@ -4238,7 +4526,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3345a36bd126ba798f500f15",
@@ -4261,7 +4549,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "23c2b5ede18177f8bda5a418",
@@ -4286,7 +4574,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "05cb9a553c2dfb2d84992780",
@@ -4502,7 +4790,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ca0c12a5d552b956b22daebf",
@@ -4554,7 +4842,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8c7ff9d7a29859ef48f90b8c",
@@ -4606,7 +4894,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6b548335a5bdd2fec67d0002",
@@ -4740,7 +5028,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "aa015308fda4c79cf95b6d79",
@@ -4763,7 +5051,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9cdb1e38cae15119a5a9d809",
@@ -4791,7 +5079,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8b77acc882ee18632c401dbd",
@@ -4820,7 +5108,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6541d88c2cf8f097f94c977a",
@@ -4843,7 +5131,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "46a433eb4790f6428289b0a1",
@@ -4869,7 +5157,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "939822f558e6e27421d47922",
@@ -5072,7 +5360,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c7547ca0cdffd00c772eab89",
@@ -5102,7 +5390,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a86d25773c72fd5431f9ed81",
@@ -5129,7 +5417,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a1584b6d20e81b1c38078a4a",
@@ -5152,7 +5440,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9a66224e1a781ebebae769f1",
@@ -5177,7 +5465,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "92f84f4c7f688eeb8ad14e8f",
@@ -5202,7 +5490,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8908866a92f33f6a2de27538",
@@ -5253,7 +5541,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5e237eb1c390abf7fb77f28f",
@@ -5281,7 +5569,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "37a467901a9ec522fc351e8e",
@@ -5309,7 +5597,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2067b2c60a2660732602a4f6",
@@ -5332,7 +5620,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "165eb55150ad2ae7e6b8edde",
@@ -5355,7 +5643,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "08013bfd8112bb7c8ddef0b8",
@@ -5380,7 +5668,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "786731832c9cb031d89c8f48",
@@ -5630,7 +5918,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f51122da066a194b5baba167",
@@ -5655,7 +5943,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f0e9b45316452ff61bcb1521",
@@ -5680,7 +5968,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd0dce0b82f7e11c264a4261",
@@ -5709,7 +5997,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "834c8cdb32653e1f9a7da2c5",
@@ -5734,7 +6022,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5ad7f0a2b2f7a38125db7275",
@@ -5763,7 +6051,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "43b1e884f0c26c47e561c036",
@@ -5819,7 +6107,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "250176be7b9fc30721b8089c",
@@ -5848,7 +6136,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4dd4805b317b0334643d5dc2",
@@ -5951,7 +6239,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9ed22d7b4b6473f5e7d5599a",
@@ -6031,7 +6319,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "06668d25a2b5f3da4c6515bc",
@@ -6060,7 +6348,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ac28b3dd98ea5681b13ca9dd",
@@ -6649,7 +6937,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "98e818cad17095641cc87279",
@@ -6676,7 +6964,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "96ab0f2e8427af137abb7b3d",
@@ -6708,7 +6996,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "885de547ec6473c645a250e2",
@@ -6731,7 +7019,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7fec3f302019ef343d394f14",
@@ -6788,7 +7076,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "76cba9dbfef00399e2a60b69",
@@ -6842,7 +7130,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "618eced284b7c1cec5690574",
@@ -6870,7 +7158,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "55f4cf8e4e561b3fcbff2331",
@@ -6927,7 +7215,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "416dcef71ce132bb759252ed",
@@ -6956,7 +7244,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "388b4725127d2b03d725cd0a",
@@ -7148,7 +7436,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c242e44f9b01c606760086b2",
@@ -7171,7 +7459,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b514305232fdf29fd4f209a8",
@@ -7198,7 +7486,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7c16e2f210a1fbe8047fda20",
@@ -7221,7 +7509,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6d0271e0c30c71cb3306dacd",
@@ -7249,7 +7537,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "614e085e56cf22a1802c0ff1",
@@ -7276,7 +7564,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "273e0dc4a0ff198facbc2e17",
@@ -7305,7 +7593,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "21724f04fadd6fa64db081db",
@@ -7364,7 +7652,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b1afc6db2a96558b474bb26d",
@@ -7446,7 +7734,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f29416118d44c283b1703a94",
@@ -7469,7 +7757,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ecd85fb7f75d19495ec1c705",
@@ -7494,7 +7782,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e0e7a78ad3c9f2f4bdb4a0f9",
@@ -7520,7 +7808,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d2cf21c0ae15a6838e3e454a",
@@ -7549,7 +7837,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cdfe6b550a9975563c1cd2d2",
@@ -7575,7 +7863,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b762cb432a95255694ed8866",
@@ -7601,7 +7889,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a44751540201a6c0ded13a65",
@@ -7624,7 +7912,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "91566ad5d970fd86ef34988c",
@@ -7651,7 +7939,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "90d7f0be5c01c308d882d32b",
@@ -7680,7 +7968,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8714b2a4b072eea1dea16204",
@@ -7705,7 +7993,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "77779b061f9c7fc24138641f",
@@ -7730,7 +8018,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "75a4500dc9f3b08583df809f",
@@ -7753,7 +8041,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7504499e18cb3da05d95b742",
@@ -7811,7 +8099,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6de67bb15c7259c28eccb319",
@@ -7839,7 +8127,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "61204c4e1d99da0c13c18e93",
@@ -7866,7 +8154,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "489a3166f6369626291baa74",
@@ -7894,7 +8182,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "28f502c699b4272cb924a3b6",
@@ -7919,7 +8207,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "24a7bb061a25471d0b782a9c",
@@ -7944,7 +8232,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1552c1545708e39d65f12cbd",
@@ -7972,7 +8260,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b3f7f89d3446eddc23210b6d",
@@ -8253,7 +8541,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49ded53cfa883ab21bd82c82",
@@ -8279,7 +8567,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2cf79905df50c16c5465a911",
@@ -8304,7 +8592,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "db1fb15c84ce8edb97906e02",
@@ -8441,7 +8729,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f2c818193715d2314104427c",
@@ -8471,7 +8759,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cf964c12e61cef4783dff593",
@@ -8529,7 +8817,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "918cab81205c8a22c4b2bccb",
@@ -8558,7 +8846,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "87058be37b2eed6bd7acd6ff",
@@ -8585,7 +8873,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "51e1a9b592b633c1fb845c77",
@@ -8613,7 +8901,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "877ba7e4539510e90f5c1842",
@@ -8861,7 +9149,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e2ed2dec031b03f8b821fba2",
@@ -8889,7 +9177,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bb294de736a416941ce9fa49",
@@ -8944,7 +9232,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "05de96fe9645cd70b92755e5",
@@ -8972,7 +9260,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0371ec3b60c339bc623e2b98",
@@ -9253,7 +9541,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9175fc4f01c9de59caebf43f",
@@ -9279,7 +9567,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50339548237cecc22952fad9",
@@ -9305,7 +9593,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4e655ab560b25622ff876715",
@@ -9334,7 +9622,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "13d8bf1bc674294e3b1950e1",
@@ -9364,7 +9652,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "28d6b823f8af3e1269333434",
@@ -9466,7 +9754,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d6591ccbb38ced5332bc98d3",
@@ -9495,7 +9783,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a9486361f398459df90efb4a",
@@ -9524,7 +9812,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8e01a7efd13841e071700a0b",
@@ -9549,7 +9837,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7cf51fa4d48f214706235e08",
@@ -9579,7 +9867,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "24dacb53f3b17fed979c9a47",
@@ -9608,7 +9896,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0a3c322accfa3413111f7766",
@@ -9633,7 +9921,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "045d7ca120f933f7ca1c7208",
@@ -9658,7 +9946,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "12ee531f1ecdae07003102a7",
@@ -9747,7 +10035,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ba2dbf60519e1540cf76df3d",
@@ -9775,7 +10063,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "983e5aba514e9fcfd89e293c",
@@ -9942,7 +10230,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e3baee3f969a9cd108fa7474",
@@ -9970,7 +10258,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cf40ae11d9138310a7b963d5",
@@ -9995,7 +10283,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bcf5024d841f3f0f9d1f9cf7",
@@ -10020,7 +10308,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7f029646166687f1855e10dd",
@@ -10076,7 +10364,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6bb890bf56ec1ace7ed325f0",
@@ -10104,7 +10392,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "416ec37010efcaab4c921a26",
@@ -10132,7 +10420,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1d6280d6292cd2243e8fe058",
@@ -10160,7 +10448,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "093b96916a982b42fd40e40f",
@@ -10185,7 +10473,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "244908d922c5576ba578a0bf",
@@ -10345,7 +10633,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b4ecc8f55c4cbae0e962f598",
@@ -10374,7 +10662,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a5db0db6be7b85e0b3425f57",
@@ -10402,7 +10690,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6124825c1e362019f22ad52c",
@@ -10431,7 +10719,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "601220c51cd0db5d5f486865",
@@ -10458,7 +10746,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "53a23ee0c2e716064dd91a0d",
@@ -10486,7 +10774,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3c7ed3c0e4fbe9cf6800b122",
@@ -10516,7 +10804,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3b3053b59f96b60d59ab7805",
@@ -10543,7 +10831,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3a153d52da3ab3722387d5b3",
@@ -10569,7 +10857,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "aa7d5c336dbe068b702701c6",
@@ -10791,7 +11079,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "960708d4465f6c29dd65ccd6",
@@ -10819,7 +11107,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8b5dbc9c45db77cfda68e60b",
@@ -10872,7 +11160,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4c8a2af20607d9810f04f94f",
@@ -10899,7 +11187,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2881cef2dae769766557a52c",
@@ -10927,7 +11215,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "022da16dad2f8b2785daf0ed",
@@ -10952,7 +11240,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "502371d1c0ae1a52434d5770",
@@ -11096,7 +11384,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b6066d2367a599215085d564",
@@ -11119,7 +11407,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "adb15ed8810acc71f4011531",
@@ -11177,7 +11465,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "90e8b3af6ec0b048b3f1c742",
@@ -11204,7 +11492,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3c97ca4f953a705c99780af8",
@@ -11234,7 +11522,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1985e3a69b5471241eb740eb",
@@ -11261,7 +11549,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "149eacb0fd3405f785f7c879",
@@ -11290,7 +11578,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f371ddec6dac82eee76fc7f7",
@@ -11426,7 +11714,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7acc10ad2c5757ec53577197",
@@ -11453,7 +11741,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4f2489343852a6b01b167c48",
@@ -11481,7 +11769,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0e56464772329270044e02bb",
@@ -11507,7 +11795,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0c3d3b47e6febbafa74db060",
@@ -11536,7 +11824,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "97f15927cc243b450be71af5",
@@ -11592,7 +11880,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "de43dd7552b0b18700e45ecf",
@@ -11622,7 +11910,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "da263ff583e7e8d816a3d098",
@@ -11647,7 +11935,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d879b50d37675e1b3797ead5",
@@ -11675,7 +11963,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "125dc4d4663a414844b85bed",
@@ -11701,7 +11989,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0f323f48c484ebbccf4034fe",
@@ -11729,7 +12017,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bc72fe81a644411a10185670",
@@ -11980,7 +12268,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "af1e36d5f475923de14dc5c3",
@@ -12009,7 +12297,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6cf3e6f2d12c169a0f6270c8",
@@ -12039,7 +12327,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "43ddf4568f2157b405c5e932",
@@ -12066,7 +12354,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "39c260b1c32d6ef57bbd1313",
@@ -12120,7 +12408,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0a26dd2c17c0e02609261af7",
@@ -12148,7 +12436,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b49dc633da60dea959bb4727",
@@ -12228,7 +12516,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "de94cb42bee6532471c13ff5",
@@ -12279,7 +12567,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "28a03efe319e956089251f57",
@@ -12304,7 +12592,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1794bb6f2726e32b1997ed5c",
@@ -12331,7 +12619,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9a921dcddfe0bae16b9da406",
@@ -12604,7 +12892,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b977f09ba67191f19fc3c7fe",
@@ -12629,7 +12917,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ae9b5317bcd9145b2a77ba0c",
@@ -12655,7 +12943,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a4487ec0961f5c8302658088",
@@ -12680,7 +12968,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8528c200c6d7866d61eba4c6",
@@ -12707,7 +12995,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6ddb4f7d1db3bc21ba1ea095",
@@ -12732,7 +13020,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5fbbdd5716b1fc2966e6e533",
@@ -12760,7 +13048,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49e8705aa37ec51deb51e0c8",
@@ -12785,7 +13073,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "12573470f88cc59a988db4d5",
@@ -12814,7 +13102,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0800ce9912b652924a27f5c6",
@@ -12840,7 +13128,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4a4ea1cfe0cda04749534af6",
@@ -12979,7 +13267,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4ce32e199acd32b7d0de6afa",
@@ -13002,7 +13290,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3d148c2d29864d4f58e09403",
@@ -13028,7 +13316,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "37502a1a099b8456149ce8a4",
@@ -13058,7 +13346,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "18f35b05fc82b9445790b982",
@@ -13085,7 +13373,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "010aa997acaf54ba074cc4bd",
@@ -13216,7 +13504,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c437929e140a4cc0b8ea63f5",
@@ -13244,7 +13532,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "85da87a3f13fd1039a35970e",
@@ -13272,7 +13560,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7d5dcaa0e5ef303e6f2d5476",
@@ -13299,7 +13587,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5503e9806e38a09a8e15f011",
@@ -13328,7 +13616,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f7e475f12dd8bdf1cf56f7bd",
@@ -13907,7 +14195,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "76e54d39eafb5c72afbd5ea6",
@@ -13930,7 +14218,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "505e96a84e5fbc6b9cbbe34e",
@@ -13986,7 +14274,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1b2b1fd233c001c83d82aa6c",
@@ -14009,7 +14297,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1a497cb60ddd42b778e51a97",
@@ -14032,7 +14320,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b53b1450a0e8515dd6f722f0",
@@ -14273,7 +14561,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f2f1c45a700f54d2a60bbf4d",
@@ -14298,7 +14586,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f16e3381507627419cede52b",
@@ -14326,7 +14614,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a78ac3a34e9b35e281686776",
@@ -14355,7 +14643,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "05ee9d030c30115234532d45",
@@ -14568,7 +14856,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c29ebef98f7388552ab1b04a",
@@ -14596,7 +14884,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9e613cc4a9fc311bc2c374cb",
@@ -14626,7 +14914,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9d12c0ff6d6af1f795afca50",
@@ -14683,7 +14971,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "536090b5199aa36bde730787",
@@ -14706,7 +14994,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2fbbe0383535f2b601612a55",
@@ -14732,7 +15020,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1852629376b861d4c8317b32",
@@ -14864,7 +15152,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d6119797db5a97bde50b625d",
@@ -14890,7 +15178,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c5bc95ae5200f5f76232582d",
@@ -14915,7 +15203,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bd8bdbcab9ca88ab8cbf45c6",
@@ -14974,7 +15262,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a9b84ddb0f21082a0734e220",
@@ -14999,7 +15287,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8f8af12382a74030da64f3ef",
@@ -15026,7 +15314,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4edc17c5dfb4717adc937c15",
@@ -15052,7 +15340,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "44da4f1d7401445c19b00744",
@@ -15079,7 +15367,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2d4598b49885464a9f0ea374",
@@ -15106,7 +15394,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1b6408cfdd3d0fca024c609a",
@@ -15134,7 +15422,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "12ad706b70747d15c388384d",
@@ -15160,7 +15448,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "01da3a08af78b3b6e3aa55cc",
@@ -15186,7 +15474,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "00de47d5177ee964db8e9177",
@@ -15215,7 +15503,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4e7ecc9b9915632fab0acbff",
@@ -15385,7 +15673,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ce8231c7f2df8fe185f9b73b",
@@ -15439,7 +15727,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "80d170894041de153df4976a",
@@ -15464,7 +15752,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3e34ccab193f794d0a812cd7",
@@ -15494,7 +15782,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "28192e5895f4b209b33a24a4",
@@ -15521,7 +15809,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "21295fc0a89b79bd4c7df396",
@@ -15581,7 +15869,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "192633ef98ef83e17e603967",
@@ -15634,7 +15922,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50a84c7ffbed78380d96460e",
@@ -15825,7 +16113,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "渔业补贴协定的资金机制如何支持可持续捕捞",
       "summaryZh": "文章以规范分析和跨学科方法审视世贸组织渔业资金机制，指出融资不确定、申请门槛、分配规则及监测协调方面的潜在问题，并提出明确优先标准、简化申请和稳定资金来源等改进方向，以支持发展中成员实施协定。",
       "editorial": {
@@ -15963,7 +16251,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "培养无生殖海莴苣可减少海洋结构表面附着",
       "summaryZh": "研究发现，在海水中培养无生殖的海莴苣，可减少藻类、藤壶等生物在金属和塑料部件上的附着，附着生物干重最高相差31.5倍。作者据此提出在海上结构附近设置培养区的防污思路；所给摘要未说明大规模长期应用效果。",
       "editorial": {
@@ -15995,7 +16283,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "改进YOLOv8提升SAR船舶检测，也带来定位精度权衡",
       "summaryZh": "研究在YOLOv8中结合注意力、卷积和形状感知损失模块，提升复杂杂波下的SAR船舶检测。实验显示常用阈值下的精确率、召回率等改善，但更严格定位指标与推理速度有所牺牲，适用性需结合定位精度和实时性要求判断。",
       "editorial": {
@@ -16029,7 +16317,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "专利挖掘比较五类绿色船用燃料的技术机会",
       "summaryZh": "研究以4471个专利族和955篇论文比较氢、氨、LNG、甲醇及生物燃料。结果显示氢的研究关注与专利活动一致性较强，氨和甲醇近期增长明显；船上储存、供给、安全及能源管理是多条燃料路线共享的创新重点。",
       "editorial": {
@@ -16067,7 +16355,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "写给孙女的信：一位珊瑚礁保护者的反思",
       "summaryZh": "作者在退休之际回顾西大西洋珊瑚礁保护中的不足，承认人类开发与利用带来的压力未被充分控制。文章同时讨论保护仍较完好礁区、借鉴恢复案例和减少压力的可能价值，是个人反思与保护倡议，而非新的实验研究。",
       "editorial": {
@@ -16146,7 +16434,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "渔业机构如何衔接BBNJ：分阶段互操作的政策选项",
       "summaryZh": "文章比较四种跨机构治理架构，讨论BBNJ与渔业、港口和海事制度如何协作。在条约与行政权限约束下，作者提出分阶段的联邦式互操作方案，并明确它是有条件的政策建议，仍需试点、法律评估和后续审查。",
       "editorial": {
@@ -16184,7 +16472,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "用小波核识别抹香鲸回声定位点击声",
       "summaryZh": "研究设计与抹香鲸点击声模型相匹配的小波核，从被动声学记录中提取目标信号并抑制瞬态噪声。在多米尼克和巴哈马附近的人工标注数据上，该方法相较两个参照方案，在正确检出与误报之间取得较好的权衡。",
       "editorial": {
@@ -16220,7 +16508,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "舟岱跨海大桥如何改变附近泥沙输运与海床冲淤",
       "summaryZh": "研究用经实测验证的MIKE 21模型分析舟岱大桥影响。模拟显示，水动力变化主要集中在桥区附近，整体潮位变化较小，局部流速及悬沙输运增强；影响随距离减弱，泥沙可在较远处逐渐沉积，改变周边海床冲淤格局。",
       "editorial": {
@@ -16252,7 +16540,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "斜坡湿床溃坝波撞击竖墙：压力特征与预测模型",
       "summaryZh": "水槽实验比较水深、床坡和河道长度对溃坝波撞击竖墙的影响。结果显示上游水深和坡度可放大峰值压力，较长下游河道则降低压力；不同波况下水深比的作用并不相同。研究进一步建立最大冲击力和爬高预测关系。",
       "editorial": {
@@ -16284,7 +16572,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "微生物与微藻生产Omega-3的培养路线和资源利用",
       "summaryZh": "这篇综述梳理微生物和微藻生产EPA、DHA的培养、提取纯化及产品稳定性问题，并讨论农业残余物、食品加工副产物、废油和废水作为低成本底物的潜力。文章也评估产率、工艺可持续性与商业化面临的技术限制。",
       "editorial": {
@@ -16392,7 +16680,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "苏格兰养殖场海洋热浪暴露正在不均衡加剧",
       "summaryZh": "研究分析1990—2025年苏格兰361个养殖场位置的海温资料，识别出两类海洋热浪暴露特征。两组频次增长相近，但一组的持续时间、累计强度及严重事件概率增幅更大，表明区域平均变化不能充分代表各养殖场的气候风险。",
       "editorial": {
@@ -16424,7 +16712,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "墨西哥虾苗补贴与养虾产量：工具变量研究",
       "summaryZh": "研究采用工具变量和两阶段最小二乘设计，估计墨西哥养虾业生物投入补贴的局部平均处理效应。结果显示半集约与集约养殖系统的估计增产效应不同，为支持计划调整提供讨论依据，不能直接推广为所有养殖场的固定收益。",
       "editorial": {
@@ -16459,7 +16747,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "如何区分南海海上执法与军事行为",
       "summaryZh": "文章比较海上强制行为的法律分类，认为只看机构身份难以区分执法与军事活动。作者提出按行动对象、法律依据、实施措施和系统性影响四方面判断实际功能，并讨论分区域执法合作与分层响应机制，以降低误判和意外升级风险。",
       "editorial": {
@@ -16493,7 +16781,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "2025—2026年冬季波罗的海低海面事件的海气背景",
       "summaryZh": "研究整合海面高度、大气场、输运与水文观测，分析波罗的海区域海面降低约60厘米或更多的事件。持续高压、东风与有利外流的压差先于最低海面出现；后续水量恢复和局部增氧与交换有关，但不能仅凭水量恢复判定重大咸水入侵。",
       "editorial": {
@@ -16525,7 +16813,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "巴沙鱼感染试验：Annona glabra叶提取物的保护作用",
       "summaryZh": "研究结合体外实验与20天喂养试验，评估Annona glabra叶甲醇提取物对细菌感染巴沙鱼的作用。添加2%提取物的实验组死亡率下降，部分血液及脾脏组织指标改善。作者将其视为候选饲料添加剂，仍需剂量和作用机制研究。",
       "editorial": {
@@ -16559,7 +16847,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "本地哲水蚤能否用于海水鱼育苗：系统综述与证据评估",
       "summaryZh": "综述从1157条去重记录中筛选文献，按培养、繁殖、营养、育苗验证和规模化等维度评估哲水蚤证据成熟度。等权评价中Acartia tonsa表现最成熟，但作者强调不同类群仍需直接鱼苗生长存活验证，并提出从鉴定到育苗场测试的研究框架。",
       "editorial": {
@@ -16591,7 +16879,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "加利福尼亚湾鲯鳅与条纹四鳍旗鱼的汞砷硒风险评估",
       "summaryZh": "研究分析2018—2019年墨西哥捕获的鲯鳅和条纹四鳍旗鱼肌肉、肝脏中的汞、砷、硒，并按特定暴露假设估算膳食风险。不同鱼种及人群的风险指标存在差异；摘要强调继续监测，结果不能直接替代针对具体食用量的个人健康判断。",
       "editorial": {
@@ -16628,7 +16916,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "黄河新旧河口沉积物的微生物组装与铁硫碳循环差异",
       "summaryZh": "研究比较黄河废弃河口与现行河口的沉积物岩芯，发现两地微生物群落组装机制及活性铁分布不同。现行河口持续沉积与群落垂向连续性相关，废弃河口深层则出现更高的甲烷及C1代谢功能潜力；这些潜力不等于已测定的实际反应速率。",
       "editorial": {
@@ -16665,7 +16953,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "多模态深度学习识别溢油：光学分割已验证，SAR仍待完善",
       "summaryZh": "研究提出先判断影像类型、再检测溢油并进行像素分割的三阶段框架。光学RGB分割在560幅评估影像上取得0.8756的Dice/F1分数，但仍有背景误判；SAR分割受标注处理和计算条件限制尚未完成，不能将光学结果直接外推到SAR。",
       "editorial": {
@@ -16699,7 +16987,7 @@
           "name": "Frontiers in Marine Science"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "穴居甲壳动物的沉积物DNA可在水槽中残留30至50天",
       "summaryZh": "研究通过Upogebia major水槽实验发现，其沉积物DNA至少可保持30天，最长50天浓度仍无明显变化。DNA持续产生、微生物降解较弱或洞穴间歇释放都可能参与其中，提示环境DNA检测不一定代表动物当时仍在场。",
       "editorial": {
@@ -17649,7 +17937,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "表面重力波与内孤立波的粒子输运不能简单相加",
       "summaryZh": "数值模拟发现，表面重力波与内孤立波共同作用时，粒子位移不能由两者单独效应直接相加。仅用内孤立波估计，在同向传播时低估30%—46%，反向时高估200%—350%；波浪还会改变接触时间和沿轨迹的漂移。",
       "editorial": {
@@ -18796,7 +19084,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海流与地形相互作用如何驱动深层边界流混合",
       "summaryZh": "研究以奥克尼海峡输送南极底层水的边界流为案例，用高分辨率模拟分析2017年观测所涉过程。海槛水力控制、剪切不稳定、坡面下沉及小尺度地形尾流均可产生湍流；这些过程随正压流和半日潮变化，影响混合及水团性质。",
       "editorial": {
@@ -19780,7 +20068,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "fd59f0ebe3c3fc89429d7110",
@@ -20023,7 +20311,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f73197b516530e6f9045abf4",
@@ -20347,7 +20635,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海底峡谷中潮汐驱动驻波的简化理论模型",
       "summaryZh": "研究将海底峡谷简化为狭长矩形箱体，分析正压潮如何激发驻立内开尔文波。理论与理想化数值模拟均表明，波幅受潮汐强度、共振条件和峡谷宽长比影响；能量主要在潮汐输入与向外辐射的内潮之间平衡，结论仍基于简化地形。",
       "editorial": {
@@ -20466,7 +20754,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "西南极半岛北端秋季浮游植物的铁与维生素B12吸收",
       "summaryZh": "研究主题是西南极半岛北端秋季浮游植物对铁和维生素B12的吸收特征。来源未提供摘要，具体方法与结果需查看原文，目前无法确定不同群落的吸收差异或限制因素。",
       "editorial": {
@@ -21215,7 +21503,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e7bbc34c0df4dabfa4f49d9b",
@@ -21477,7 +21765,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e112b0dd4d0c16e711c2d275",
@@ -22409,7 +22697,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d294ad0d9034a17b2e27e832",
@@ -22573,7 +22861,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海鳐Bathyraja irrasa的活动模式研究",
       "summaryZh": "标题聚焦深海鳐Bathyraja irrasa的活动模式，并将其描述为移动缓慢、却很少完全静止。来源未提供摘要，具体方法与结果需查看原文，尚不能确认观测时长或行为机制。",
       "editorial": {
@@ -22841,7 +23129,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "cd11f6db24a8b50352917166",
@@ -23863,7 +24151,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b86dcce3f42d4093162eeb93",
@@ -24376,7 +24664,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b16dd8b05c69cd7e23b1e4f1",
@@ -24973,7 +25261,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a9c84fc1ff6fb6932d15babb",
@@ -25091,7 +25379,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a8b50ec2bef2d61846a5de22",
@@ -25276,7 +25564,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a6bb4a304e89640cd7c17b46",
@@ -25623,7 +25911,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "9eed3143e06dfb5bd2f3e6d0",
@@ -26129,7 +26417,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "96d4a05d16a3ac189bfb54fb",
@@ -26199,7 +26487,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "964eb6826c408196f0f59869",
@@ -26427,7 +26715,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "末次冰消期以来西太平洋边缘海底水氧化还原演变",
       "summaryZh": "研究关注末次冰消期以来西太平洋边缘海底层海水氧化还原变化的空间差异。来源未提供摘要，具体方法与结果需查看原文，尚不能确认重建指标、区域对比结果或驱动因素。",
       "editorial": {
@@ -26614,7 +26902,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "CPIES观测下黑潮延伸体底部近惯性波能量过程",
       "summaryZh": "研究基于CPIES观测，考察黑潮延伸体海域底部近惯性波能量受到哪些过程控制。来源未提供摘要，具体观测位置、资料时段、能量收支分析与主导过程需查看原文。",
       "editorial": {
@@ -26652,7 +26940,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "东太平洋赤道中层海流为何整体向西流动",
       "summaryZh": "研究用理想化数值模拟分析赤道中层流、深层急流与季节内柳井波的联系。动量收支表明，柳井波对向西背景流的增强大于对向东背景流的影响，其作用在时间平均后未完全抵消，从而为向西的赤道中层流提供动量。",
       "editorial": {
@@ -26745,7 +27033,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海冰边缘区波浪衰减估计为何会出现高频回落",
       "summaryZh": "研究分析斯瓦尔巴周边四组波浪浮标资料，发现海冰中的波浪衰减总体随频率增强，但高频段可能变平或回落。仪器噪声与局地风能输入均会干扰估计；控制噪声并扣除风输入后，回落信号明显减弱。",
       "editorial": {
@@ -26820,7 +27108,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "8ddfafd306b4f4b58a0c0a10",
@@ -27269,7 +27557,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87721a84d70d24a0660ac4c6",
@@ -27384,7 +27672,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "南森海盆西部大西洋来源水温变化及其海冰表现",
       "summaryZh": "这条记录关注南森海盆西部大西洋来源海水的温度时空变化，以及海冰覆盖状态中的对应表现。来源未提供摘要，具体方法与结果需查看原文，目前不能推断水温趋势或海冰响应幅度。",
       "editorial": {
@@ -27651,7 +27939,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "马里亚纳海沟从深海平原到超深渊的大型动物群落",
       "summaryZh": "题名研究马里亚纳海沟从深海平原至超深渊带的大型动物群落多样性及分布。来源未提供摘要，具体方法与结果需查看原文，采样深度、物种差异和环境解释尚不能据题名确定。",
       "editorial": {
@@ -27743,7 +28031,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海视频记录带来戈林奇海台鲨类新发现",
       "summaryZh": "该条目介绍在戈林奇海台开展深海视频观测获得的鲨类新记录。来源未提供摘要，具体记录到的种类、深度、观测装备、调查范围及记录意义需查看原文。",
       "editorial": {
@@ -27841,7 +28129,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7edd1a61e290babe6b454811",
@@ -27850,7 +28138,7 @@
       "sourceId": "json-crossref-progress-oceanography",
       "sourceName": "Progress in Oceanography (Crossref)",
       "publishedAt": null,
-      "publishedDate": "2026-12",
+      "publishedDate": "2027-01",
       "publishedDatePrecision": "month",
       "summary": "",
       "topics": [
@@ -28110,7 +28398,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "77b34dd1c205603b28daf25c",
@@ -28164,7 +28452,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "失落之城热液区多阶段岩石—熔体及流体相互作用中的元素迁移",
       "summaryZh": "研究主题是失落之城热液区多阶段岩石、熔体和流体相互作用中的元素迁移。来源未提供摘要，具体方法与结果需查看原文，尚不能概括具体元素变化、反应路径或作用强度。",
       "editorial": {
@@ -28313,7 +28601,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "用评估约束CMIP6模型的北极海洋热浪预估",
       "summaryZh": "题名关注利用模型评估信息约束CMIP6给出的北极海洋热浪预估。来源未提供摘要，具体方法与结果需查看原文，目前不能确定使用哪些评估指标、排放情景或预估变化幅度。",
       "editorial": {
@@ -28443,7 +28731,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "72aa14c0c9f10aa2470af82b",
@@ -28555,7 +28843,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "705e55381c900a0b1f438bba",
@@ -28638,7 +28926,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "雅浦—马里亚纳交汇处下层绕极深层水的溢流与改造",
       "summaryZh": "文章研究雅浦—马里亚纳交汇处下层绕极深层水的溢流及水体改造过程。来源未提供摘要，具体方法与结果需查看原文，尚不能确认输运规模、混合特征或对周边水团的影响。",
       "editorial": {
@@ -28903,7 +29191,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "大西洋中脊热液口荧光观测的概念验证",
       "summaryZh": "这条记录探讨大西洋中脊热液口的荧光现象及其用于生态评估的潜力。来源未提供摘要，具体方法与结果需查看原文，不能据题名认定荧光信号已能可靠评估某项生态指标。",
       "editorial": {
@@ -29000,7 +29288,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "东南大西洋鲸湾海岭冷水珊瑚的高分辨率分布建模",
       "summaryZh": "这篇研究对鲸湾海岭的Enallopsammia rostrata开展高分辨率物种分布建模，该物种被作为脆弱海洋生态系统的指示种。来源未提供摘要，模型资料、环境变量、验证方法及分布结果需查看原文。",
       "editorial": {
@@ -29224,7 +29512,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "62a19f4f16561c1199a4903c",
@@ -29254,7 +29542,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用海表数据推断深层海洋统计特征的生成式AI框架",
       "summaryZh": "研究采用基于分数的扩散模型，在理想化双环流模拟中从海表观测重建深层流速与浮力场。模型能够恢复主要环流和涡旋统计结构并给出不确定性，但海表分辨率越低、推断深度越大，预测能力越弱；尚不能等同于真实海域的普遍验证。",
       "editorial": {
@@ -29318,7 +29606,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "将热输运纳入浊流分层平均框架：高屏峡谷应用",
       "summaryZh": "文章把热输运纳入浊流的分层平均分析框架，并以高屏峡谷开展现场尺度应用。来源未提供摘要，具体方法与结果需查看原文，尚不能判断其参数设置或对预测能力的影响。",
       "editorial": {
@@ -29483,7 +29771,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5fa69c6095c11628ce419d6d",
@@ -29876,7 +30164,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "西南印度洋脊64°E热液活动的岩浆与构造控制",
       "summaryZh": "研究聚焦西南印度洋脊64°E轴向火山脊离散、多阶段热液活动的岩浆与构造控制。来源未提供摘要，具体方法与结果需查看原文，不能据此确定各活动阶段的年代与成因。",
       "editorial": {
@@ -30378,7 +30666,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "液相MRI示踪比较贻贝与化能共生深海贻贝的消化系统",
       "summaryZh": "题名用液相MRI示踪比较含化能共生细菌的Bathymodiolus双壳类与Mytilus贻贝的胃肠系统。来源未提供摘要，具体方法与结果需查看原文，不能推断两者功能差异或共生细菌的具体贡献。",
       "editorial": {
@@ -30561,7 +30849,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49ec4d3d31b9a8f1d96acb11",
@@ -30858,7 +31146,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4797400c432b845d776c3a8b",
@@ -30982,7 +31270,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "4413d8dfa58b4f4c87e3519c",
@@ -31561,7 +31849,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "新西兰海域皱鳃鲨：西南太平洋的分布热点",
       "summaryZh": "题名关注新西兰海域具有独特演化地位的皱鳃鲨，并将其描述为西南太平洋的一个热点。来源未提供摘要，具体方法与结果需查看原文，调查范围、丰度和热点判定依据尚不能确认。",
       "editorial": {
@@ -31622,7 +31910,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "“海马”冷泉沉积物含量梯度与甲烷水合物形成",
       "summaryZh": "研究主题为“海马”冷泉沉积物的含量梯度及其对甲烷水合物形成模式的调节，标题提及多机制分析。来源未提供摘要，具体梯度指何种成分、试验设置、作用机制与结果需查看原文。",
       "editorial": {
@@ -31709,7 +31997,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "直布罗陀海峡真实地形实验模型中的内水力与孤立波",
       "summaryZh": "研究利用直布罗陀海峡的现实地形实验模型，关注内水力过程与孤立波。来源未提供摘要，具体方法与结果需查看原文，尚不能确认实验条件、波形特征或与实际海峡的对应关系。",
       "editorial": {
@@ -31744,7 +32032,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "36d76d782f42b22503d0497c",
@@ -32794,7 +33082,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "25ef5f53a4d7cb97488f411b",
@@ -33481,7 +33769,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "159b4dbf09ba40538fba10f9",
@@ -33798,7 +34086,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0facfbfa8924686848d3077c",
@@ -33938,7 +34226,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0ccf3037b2298c52f55a1d43",
@@ -33995,7 +34283,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "日本与千岛—堪察加海沟中涟虫群落的深度差异",
       "summaryZh": "研究比较日本海沟与千岛—堪察加海沟深海至超深海涟虫类群物种组成的深度相关模式。来源未提供摘要，具体方法与结果需查看原文，不能据此推断物种更替幅度或具体驱动因素。",
       "editorial": {
