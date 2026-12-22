@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-22T00:52:12Z",
-    "lastAttemptAt": "2026-12-22T00:52:02Z",
-    "lastSuccessAt": "2026-12-22T00:52:10Z",
+    "generatedAt": "2026-12-22T14:25:43Z",
+    "lastAttemptAt": "2026-12-22T14:25:28Z",
+    "lastSuccessAt": "2026-12-22T14:25:36Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 1185,
-    "successfulSources": 19,
+    "totalItems": 1198,
+    "successfulSources": 17,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4394, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 25,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:03Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 10,
         "error": null
       },
@@ -78,8 +78,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 5,
         "error": null
       },
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 9,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:29Z",
         "itemCount": 20,
         "error": null
       },
@@ -133,11 +133,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-22T00:52:07Z",
         "itemCount": 50,
-        "error": null
+        "error": "TimeoutError: The read operation timed out"
       },
       {
         "id": "json-crossref-deep-sea-research",
@@ -147,11 +147,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-22T00:52:08Z",
         "itemCount": 35,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-jpo",
@@ -161,11 +161,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-21T05:57:18Z",
-        "itemCount": 31,
-        "error": "OSError: HTTP 429"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:34Z",
+        "itemCount": 32,
+        "error": null
       },
       {
         "id": "json-crossref-ocean-modelling",
@@ -176,7 +176,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-21T15:52:42Z",
         "itemCount": 46,
         "error": "OSError: HTTP 429"
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-20T21:48:15Z",
         "itemCount": 58,
         "error": "OSError: HTTP 429"
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-20T05:23:59Z",
         "itemCount": 66,
         "error": "OSError: HTTP 429"
@@ -218,10 +218,10 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-20T21:48:15Z",
         "itemCount": 215,
-        "error": "OSError: HTTP 429"
+        "error": "TimeoutError: The read operation timed out"
       },
       {
         "id": "json-crossref-limnology",
@@ -231,11 +231,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-22T00:52:10Z",
         "itemCount": 44,
-        "error": null
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-global-biogeochem",
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
         "lastSuccessAt": "2026-12-19T21:31:03Z",
         "itemCount": 26,
         "error": "OSError: HTTP 429"
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:06Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:33Z",
         "itemCount": 43,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:06Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:34Z",
         "itemCount": 16,
         "error": null
       },
@@ -288,9 +288,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:07Z",
-        "itemCount": 292,
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:34Z",
+        "itemCount": 304,
         "error": null
       },
       {
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:08Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:34Z",
         "itemCount": 43,
         "error": null
       },
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:08Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:34Z",
         "itemCount": 94,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:08Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:34Z",
         "itemCount": 6,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:10Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:36Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:08Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:35Z",
         "itemCount": 17,
         "error": null
       },
@@ -372,8 +372,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-22T00:52:02Z",
-        "lastSuccessAt": "2026-12-22T00:52:09Z",
+        "lastAttemptAt": "2026-12-22T14:25:28Z",
+        "lastSuccessAt": "2026-12-22T14:25:35Z",
         "itemCount": 13,
         "error": null
       },
@@ -454,12 +454,328 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 979,
+      "pendingCount": 992,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "c3ef00624cf8487ec02b2133",
+      "title": "A directional and scale-aware multi-branch attention network for offshore floating raft aquaculture extraction",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2043837",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "BackgroundAccurate extraction of offshore floating raft aquaculture (FRA) areas from high-resolution imagery is essential for aquaculture regulation and coastal planning, yet the axial continuity of elongated rafts is easily interrupted in",
+      "topics": [
+        "fisheries"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "aquaculture",
+        "coastal"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "be95b46bc93c2c2260b23a99",
+      "title": "Unlocking the potential of marine microbial-induced carbonate precipitation for carbon sequestration: mechanisms, challenges, and prospects",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2042256",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "The escalating impact of global warming has underscored the urgent need for effective strategies to mitigate atmospheric carbon dioxide (CO2) levels. As a major component of the global carbon cycle and the largest active carbon reservoir on",
+      "topics": [
+        "chemistry",
+        "climate"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "be80bc223d80dc27385c7912",
+      "title": "How tropical cyclones change ship CO2 emissions at US ports",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2064521",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "Tropical cyclones interrupt vessel traffic and can create queues as ports reopen, but their net effect on ship emissions over disruption and recovery remains unclear. We combined automatic identification system (AIS) vessel tracks with a bo",
+      "topics": [],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "9706e10166505c2a540a3807",
+      "title": "Reviewing environmental evidence in seabed mining investment arbitration: lessons from Odyssey v. Mexico",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2055440",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "In Investor-State Dispute Settlement (ISDS) involving marine environmental protection, tribunals often conflate three questions when reviewing scientific evidence: whether the permitting procedure was defective, whether the competent author",
+      "topics": [],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine",
+        "seabed"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "83cf1e31914b74175e236d6d",
+      "title": "A three-dimensional Lagrangian model for marine debris transport using MOHID-Lagrangian: implementation and parameterization",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1997273",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "Tracking marine debris requires resolving its transport pathways, accumulation, and fate. This study presents MOHID-Lagrangian, a three-dimensional, multi-process framework for marine debris and other particulate tracers supporting hydrodyn",
+      "topics": [],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "6db2b1f7afa5cc83437e8c15",
+      "title": "A four-pillar framework for integrating strategic environmental assessment into marine spatial planning through coastal zoning",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2005714",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionThis study develops a framework for integrating Strategic Environmental Assessment (SEA) into Marine Spatial Planning (MSP) through coastal zoning, drawing on the co-production of Chile’s national methodological guideline.Method",
+      "topics": [],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal",
+        "marine",
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "6a52233ad40bf4b1b6135bbc",
+      "title": "First photographic record of the lobate ctenophore Leucothea in Atlantic Canadian waters",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2062083",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "The diversity and distribution of gelatinous zooplankton in Atlantic Canadian waters remain incompletely documented. Here, we report the first photographic record of the lobate ctenophore Leucothea cf. multicornis from Nova Scotia, Canada,",
+      "topics": [],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "atlantic"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "5e3c2a65a3aba66acf460da6",
+      "title": "Estimating the human error probability during tanker cargo discharging operations: a SLIM-based Bayesian network approach",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2030520",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "Human error during tanker cargo operations can lead to fire, explosion, pollution, injury, or fatality. Previous human reliability studies of tanker cargo handling estimated the human error probability (HEP) of individual tasks and proposed",
+      "topics": [
+        "chemistry"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "5ad98c26fd2245c6fb5dc639",
+      "title": "Rheological behaviour and constitutive modelling of remoulded estuarine deltaic silt–kaolin mixtures: effects of clay fraction and water content",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1976967",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionThe Yellow River subaqueous delta is characterised by rapid sediment accumulation and is susceptible to shallow submarine landslides and silt-rich sediment flows that may threaten subsea pipelines. Quantifying the shear-induced",
+      "topics": [],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "estuarine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "4335ac5a489efa59ba574ab3",
+      "title": "Disturbance, herbivory, and the trajectory of reef substrate composition in the middle Florida Keys",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1981723",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "Prior research has hypothesized that the rapid transition of Caribbean coral reefs from high coral cover to high macroalgae cover may be due to strong negative substrate associations and/or the loss of herbivory leading to alternate states",
+      "topics": [
+        "biology"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coral",
+        "reef",
+        "reefs"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "114b97723c3658b02d17b956",
+      "title": "Protecting underwater cultural heritage through coordinated ocean assessment and spatial planning",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2045301",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "How can existing ocean-governance institutions incorporate underwater cultural heritage into assessment and spatial decisions while respecting their respective mandates? This Policy and Practice Review connects legal analysis with four cont",
+      "topics": [
+        "policy"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "0c7cf21bdd3c6a747af97285",
+      "title": "Vertical structure of phytoplankton may shift with climate warming at two sites in the stratified ocean",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1935058",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "publishedDate": "2026-12-22",
+      "publishedDatePrecision": "second",
+      "summary": "Phytoplankton play a pivotal role in regulating global ecosystem functions and biogeochemical cycles, responding to climate variability through changes in their biomass, diversity, community composition and physiology. Yet, the influence of",
+      "topics": [
+        "biology",
+        "climate"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "ocean"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "ef64b81f8a3467f818767030",
       "title": "Caribbean fish conservation must look beyond reefs (commentary)",
@@ -564,6 +880,34 @@
         {
           "id": "rss-scripps",
           "name": "Scripps Institution of Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c523ae3763351f6f39e231fa",
+      "title": "Life cycle energy evolution of three-dimensional mesoscale eddies in the South China Sea",
+      "url": "https://doi.org/10.1175/jpo-d-26-0074.1",
+      "sourceId": "json-crossref-jpo",
+      "sourceName": "Journal of Physical Oceanography (Crossref)",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "publishedDate": "2026-12-21",
+      "publishedDatePrecision": "day",
+      "summary": "Abstract The life cycle variation of mechanical energy of three-dimensional (3D) mesoscale eddies in the South China Sea (SCS) is investigated by applying an eddy-following energy budget framework to GLORYS12V1 reanalysis data. Composite an",
+      "topics": [
+        "physical"
+      ],
+      "collectedAt": "2026-12-22T14:25:34Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1175/jpo-d-26-0074.1",
+      "sources": [
+        {
+          "id": "json-crossref-jpo",
+          "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
       "stale": false
@@ -1646,7 +1990,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "adcb91c31724c8d0abea3876",
@@ -2049,7 +2393,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e959ca04ad1962745fbe624b",
@@ -2706,7 +3050,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e0ea65656b4fea26bd2d3a62",
@@ -2761,7 +3105,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b6e09d690a2ded815eceb677",
@@ -4172,7 +4516,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d46e883f1d3ce22190fa562b",
@@ -5975,7 +6319,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f51122da066a194b5baba167",
@@ -6820,7 +7164,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a21d873517bb6a4846624c27",
@@ -7681,7 +8025,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "192b582d309e40425255f9c3",
@@ -8903,7 +9247,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87058be37b2eed6bd7acd6ff",
@@ -9924,7 +10268,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "24dacb53f3b17fed979c9a47",
@@ -10120,7 +10464,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "983e5aba514e9fcfd89e293c",
@@ -10914,7 +11258,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "aa7d5c336dbe068b702701c6",
@@ -12046,7 +12390,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0f323f48c484ebbccf4034fe",
@@ -15290,7 +15634,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b89356dad7707a76adc759e3",
@@ -17994,7 +18338,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "表面重力波与内孤立波的粒子输运不能简单相加",
       "summaryZh": "数值模拟发现，表面重力波与内孤立波共同作用时，粒子位移不能由两者单独效应直接相加。仅用内孤立波估计，在同向传播时低估30%—46%，反向时高估200%—350%；波浪还会改变接触时间和沿轨迹的漂移。",
       "editorial": {
@@ -19104,7 +19448,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浮游动物昼夜迁移是南大洋不可忽视的主动输碳途径",
       "summaryZh": "研究结合昼夜网采和代谢估算，发现浮游动物主动输碳具有显著区域差异。环南极外推的夏季输碳约3890万吨碳，95%不确定区间为2700万—6000万吨，约占200米深总输出13%，提示碳泵评估还需计入迁移动物的贡献。",
       "editorial": {
@@ -19141,7 +19485,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海流与地形相互作用如何驱动深层边界流混合",
       "summaryZh": "研究以奥克尼海峡输送南极底层水的边界流为案例，用高分辨率模拟分析2017年观测所涉过程。海槛水力控制、剪切不稳定、坡面下沉及小尺度地形尾流均可产生湍流；这些过程随正压流和半日潮变化，影响混合及水团性质。",
       "editorial": {
@@ -19181,7 +19525,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "养殖围垦与升温可能放大温带潮滩温室气体产生潜力",
       "summaryZh": "研究用沉积物培养与宏基因组分析比较裸滩和不同强度养殖塘。围垦降低甲烷产生潜力，却增加氧化亚氮和二氧化碳，并改变温度敏感性；中等强度围垦的刺激更明显。模型预测升温可能进一步放大效应，但这些是产生潜力而非现场实测总排放。",
       "editorial": {
@@ -19219,7 +19563,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "营养盐阈值决定海草生态系统二氧化碳汇源转换",
       "summaryZh": "研究沿南海海草床营养盐梯度进行原位测量，发现二氧化碳通量存在非线性和季节性阈值。无机氮在春夏促进吸收、秋冬可促进排放，无机磷则持续削弱吸收，说明海草碳汇作用可能随营养盐污染而改变。",
       "editorial": {
@@ -19326,7 +19670,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北太平洋寡营养环流中一次藻华衰退的向下输送效应",
       "summaryZh": "研究在2021年夏季跟踪反气旋涡内的藻华衰退，观测到硅藻壳以每日约50—100米下沉。碳、氮和硅通量达到邻近站常规夏季值的2—3倍，说明短期藻华及其衰亡也能显著影响中层海洋物质输出。",
       "editorial": {
@@ -19366,7 +19710,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "水团变化如何影响沿海固氮速率与固氮群落",
       "summaryZh": "研究结合北卡罗来纳沿岸的月度观测与航次资料，发现不同水团和锋面混合区具有不同固氮速率及群落组成，夏末秋初通常较高。多种检测方法的比较表明，单一方法可能遗漏部分固氮生物，需要联合使用以更完整描述群落。",
       "editorial": {
@@ -20125,7 +20469,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "fd59f0ebe3c3fc89429d7110",
@@ -20368,7 +20712,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f73197b516530e6f9045abf4",
@@ -20603,7 +20947,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f312111309a4bab573b71b79",
@@ -20657,7 +21001,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "地中海鳀鱼与沙丁鱼幼体输运模型的生物参数校准",
       "summaryZh": "题名讨论地中海鳀鱼、沙丁鱼幼体输运模型中，特定或通用生物参数化方案对校准的影响。来源未提供摘要，具体方法与结果需查看原文，不能据此认定某种参数方案更准确。",
       "editorial": {
@@ -20692,7 +21036,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海底峡谷中潮汐驱动驻波的简化理论模型",
       "summaryZh": "研究将海底峡谷简化为狭长矩形箱体，分析正压潮如何激发驻立内开尔文波。理论与理想化数值模拟均表明，波幅受潮汐强度、共振条件和峡谷宽长比影响；能量主要在潮汐输入与向外辐射的内潮之间平衡，结论仍基于简化地形。",
       "editorial": {
@@ -20811,7 +21155,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "西南极半岛北端秋季浮游植物的铁与维生素B12吸收",
       "summaryZh": "研究主题是西南极半岛北端秋季浮游植物对铁和维生素B12的吸收特征。来源未提供摘要，具体方法与结果需查看原文，目前无法确定不同群落的吸收差异或限制因素。",
       "editorial": {
@@ -21100,7 +21444,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浮游生物营养质量如何影响海洋食物链长度",
       "summaryZh": "研究用稳定同位素、生物量和结构方程模型比较东印度洋不同营养梯度下的食物网。赤道贫营养区食物链较短，上升流和海山区较长；分析强调浮游生物碳氮比等营养质量指标与食物链长度的联系。",
       "editorial": {
@@ -21135,7 +21479,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ecb605b5ce0958fe4b516a72",
@@ -21224,7 +21568,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ebdbc054708b055bb9152eac",
@@ -21560,7 +21904,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e7bbc34c0df4dabfa4f49d9b",
@@ -21784,7 +22128,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "底栖群落代谢留下的化学影响如何改变珊瑚生理",
       "summaryZh": "在法属波利尼西亚开展的25天围隔实验中，研究者比较珊瑚、大型藻类和珊瑚藻群落形成的水化学环境。群落代谢改变了碳化学，较高pH通过共生藻等间接途径影响珊瑚代谢；实验期内，溶解有机碳对下游珊瑚未显示可检测影响。",
       "editorial": {
@@ -21822,7 +22166,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e112b0dd4d0c16e711c2d275",
@@ -21972,7 +22316,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "dd9531e0b823aa94c3e3d359",
@@ -22029,7 +22373,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "dce73cc54014cb80ad63a756",
@@ -22116,7 +22460,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "db182c2aa7a515c5d33a78fe",
@@ -22202,7 +22546,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "海带残体在近岸海域能保存多久：原位降解研究",
       "summaryZh": "研究在新西兰豪拉基湾六个浑浊度不同的站点追踪海带组织降解，发现残体平均约58天损失一半，保存不超过四个月。光照未显著影响组织存续时间，但降解伴随碳氮比和附生细菌变化，提示仅凭生物量损失难以评估其碳循环作用。",
       "editorial": {
@@ -22268,7 +22612,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d8c40093ed626549f52214d2",
@@ -22388,7 +22732,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "东海沿岸锋面如何影响秋季鱼类与无脊椎动物群落",
       "summaryZh": "题名以东海为案例，关注沿岸锋面区的秋季鱼类与无脊椎动物群落。来源未提供摘要，具体方法与结果需查看原文，目前不能判断群落变化方向、样本范围或锋面的具体作用机制。",
       "editorial": {
@@ -22695,7 +23039,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d348edaaeb205bee82651a37",
@@ -22754,7 +23098,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d294ad0d9034a17b2e27e832",
@@ -22806,7 +23150,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d227e9270722f7f984a84b32",
@@ -22918,7 +23262,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "深海鳐Bathyraja irrasa的活动模式研究",
       "summaryZh": "标题聚焦深海鳐Bathyraja irrasa的活动模式，并将其描述为移动缓慢、却很少完全静止。来源未提供摘要，具体方法与结果需查看原文，尚不能确认观测时长或行为机制。",
       "editorial": {
@@ -22953,7 +23297,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "巴芬湾与拉布拉多陆架季节性淡水积累的气候态",
       "summaryZh": "这条记录研究季节性淡水积累的气候态，并将其作为界定巴芬湾和拉布拉多陆架淡水收支的基础。来源未提供摘要，具体方法与结果需查看原文，淡水来源、通量和变化趋势尚不明确。",
       "editorial": {
@@ -23186,7 +23530,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cd11f6db24a8b50352917166",
@@ -23214,7 +23558,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "洛福滕涡旋中大西洋水的来源与输送路径",
       "summaryZh": "这篇研究依据2025年12月船舶观测和拉格朗日分析，考察洛福滕涡旋内大西洋水的来源与输送。来源未提供摘要，具体观测布设、路径识别方法及得到的输送结果需查看原文。",
       "editorial": {
@@ -23428,7 +23772,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "南乔治亚陆架内外大型浮游动物群落有何差异",
       "summaryZh": "研究分析南乔治亚海域连续十年的夏季网采资料，发现陆架外群落物种更丰富、组成更稳定，陆架内则波动较大且更常出现大量南极磷虾。群落组成差异总体不依赖磷虾是否出现，为理解该区食物网变化提供了观测依据。",
       "editorial": {
@@ -23616,7 +23960,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c82c1bd7c75d5160a3e81779",
@@ -23671,7 +24015,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c708df85e5aabd9d9728c29b",
@@ -23700,7 +24044,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c5ff1fa8a2890591a829ec36",
@@ -23729,7 +24073,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "从捕食者胃内容物重建东白令海磷虾变化",
       "summaryZh": "研究标题提出结合捕食者胃内容物与联合时空模型，推断东白令海磷虾丰度趋势及其气候响应。来源未提供摘要，具体捕食者、资料时段、模型设定和结果需查看原文。",
       "editorial": {
@@ -23792,7 +24136,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c4b557cd3fd663008fa4151a",
@@ -23847,7 +24191,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "长期低氧如何重塑海洋底栖无脊椎动物的脂质组成",
       "summaryZh": "研究沿天然低氧梯度分析海洋环节动物Neoleanira tetragona的1700余种脂质。低氧区域个体储能脂质增加、膜脂不饱和度降低，并出现潜在氧阈值信号。作者将这些变化解释为长期低氧下能量保存与细胞保护之间的生理权衡。",
       "editorial": {
@@ -23992,7 +24336,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "c07e10fcb4c793a5bb31d5db",
@@ -24018,7 +24362,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "bdc3cf7c5d54da9b99acda67",
@@ -24129,7 +24473,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "bb5158d3b1841e56a72bcfa9",
@@ -24208,7 +24552,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b86dcce3f42d4093162eeb93",
@@ -24340,7 +24684,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b611b5e647a3bc9741fefe03",
@@ -24423,7 +24767,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b52384f91a946bfabbe77d55",
@@ -24513,7 +24857,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b3785ee44aba79e8a2aa9255",
@@ -24571,7 +24915,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b2515a674027dcd18c2a55db",
@@ -24686,7 +25030,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "南海海洋热浪的垂向结构与初级生产力响应",
       "summaryZh": "研究利用物理—生物地球化学模型，将南海海洋热浪分为四类垂向结构，深层型约占一半。不同结构通过层化和营养输送产生不同生产力响应；过去二十年，四类事件均增强，相关生产力异常呈下降趋势，主要关联混合层层化加强与生产力降低。",
       "editorial": {
@@ -24721,7 +25065,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b16dd8b05c69cd7e23b1e4f1",
@@ -24898,7 +25242,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "澳大利亚生物区的海洋热浪与寒潮历史暴露",
       "summaryZh": "这条记录关注澳大利亚不同生物区过去遭遇海洋热浪和寒潮的情况及管理含义。来源未提供摘要，具体方法与结果需查看原文，不能据题名判断哪些区域风险最高或未来变化程度。",
       "editorial": {
@@ -25063,7 +25407,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "acee40fbd174a5af2b46b998",
@@ -25131,7 +25475,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "acd160ef66667f53deabf8f4",
@@ -25190,7 +25534,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "ab79e78d1f5e3116841312dd",
@@ -25280,7 +25624,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浒苔绿潮从持续漂移到衰退：可塑性与能量失衡",
       "summaryZh": "研究结合黄海约300公里梯度上的生理与转录组资料，发现浒苔漂移中期存在补偿性光保护，后期迹象则指向光合修复不足和能量代谢下降。结果有助于解释绿潮由维持转向衰退的过程，并提示升温、酸化等压力可能加剧后期损伤。",
       "editorial": {
@@ -25318,7 +25662,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a9c84fc1ff6fb6932d15babb",
@@ -25436,7 +25780,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a8b50ec2bef2d61846a5de22",
@@ -25582,7 +25926,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "观测重建资料揭示东格陵兰冬季混合层持续变浅",
       "summaryZh": "题名利用基于观测的重建资料，讨论东格陵兰附近冬季混合层深度持续变浅的现象。来源未提供摘要，具体方法与结果需查看原文，时间跨度、变浅幅度和驱动因素尚无法确认。",
       "editorial": {
@@ -25621,7 +25965,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a6bb4a304e89640cd7c17b46",
@@ -25850,7 +26194,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a1e49b144a682046b68c002b",
@@ -25905,7 +26249,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北太平洋海沟与岛弧脊如何塑造深海等足类分布",
       "summaryZh": "研究关注北太平洋超深海海沟和岛弧脊对深海等足类生物地理与多样性的影响。来源未提供摘要，具体方法与结果需查看原文，尚不能判断地形主要起隔离还是连接作用。",
       "editorial": {
@@ -25942,7 +26286,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a041628d34768e072eee7151",
@@ -25968,7 +26312,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9eed3143e06dfb5bd2f3e6d0",
@@ -26261,7 +26605,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "历史时间序列中的地中海次表层热层化与气候动力",
       "summaryZh": "研究围绕历史时间序列，讨论次表层热层化在地中海气候动力中的作用。来源未提供摘要，所用资料的时空范围、分析方法、变量关系及结论需查看原文，不能仅凭标题确定因果强度。",
       "editorial": {
@@ -26474,7 +26818,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "96d4a05d16a3ac189bfb54fb",
@@ -26544,7 +26888,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "964eb6826c408196f0f59869",
@@ -26772,7 +27116,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "末次冰消期以来西太平洋边缘海底水氧化还原演变",
       "summaryZh": "研究关注末次冰消期以来西太平洋边缘海底层海水氧化还原变化的空间差异。来源未提供摘要，具体方法与结果需查看原文，尚不能确认重建指标、区域对比结果或驱动因素。",
       "editorial": {
@@ -26809,7 +27153,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "次季节强迫如何调节温带陆架海叶绿素变化",
       "summaryZh": "题名指出次季节强迫对温带陆架海叶绿素变化及其年平均水平的作用。来源未提供摘要，具体方法与结果需查看原文，目前无法确认所研究海域、强迫类型或与季节过程的相对贡献。",
       "editorial": {
@@ -26848,7 +27192,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "918267fdd2ffa065f5023820",
@@ -26933,7 +27277,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "905cf2dd3b481d72d81a5529",
@@ -26959,7 +27303,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "CPIES观测下黑潮延伸体底部近惯性波能量过程",
       "summaryZh": "研究基于CPIES观测，考察黑潮延伸体海域底部近惯性波能量受到哪些过程控制。来源未提供摘要，具体观测位置、资料时段、能量收支分析与主导过程需查看原文。",
       "editorial": {
@@ -26997,7 +27341,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "东太平洋赤道中层海流为何整体向西流动",
       "summaryZh": "研究用理想化数值模拟分析赤道中层流、深层急流与季节内柳井波的联系。动量收支表明，柳井波对向西背景流的增强大于对向东背景流的影响，其作用在时间平均后未完全抵消，从而为向西的赤道中层流提供动量。",
       "editorial": {
@@ -27090,7 +27434,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "海冰边缘区波浪衰减估计为何会出现高频回落",
       "summaryZh": "研究分析斯瓦尔巴周边四组波浪浮标资料，发现海冰中的波浪衰减总体随频率增强，但高频段可能变平或回落。仪器噪声与局地风能输入均会干扰估计；控制噪声并扣除风输入后，回落信号明显减弱。",
       "editorial": {
@@ -27165,7 +27509,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "8ddfafd306b4f4b58a0c0a10",
@@ -27369,7 +27713,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "浮游生物大小与鱼类生活史性状的变化",
       "summaryZh": "题名比较浮游生物大小的直接作用与非生物环境因素对鱼类生活史性状变化的影响。来源未提供摘要，具体方法与结果需查看原文，尚不能判断比较所涵盖的鱼类、区域及证据强度。",
       "editorial": {
@@ -27460,7 +27804,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "89dc39f193790ab1d87dfe36",
@@ -27579,7 +27923,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "温度、营养状态与承载力对大西洋浮游生物大小谱的作用",
       "summaryZh": "文章关注温度、营养状态和承载力与大西洋浮游生态系统大小谱的关系。来源未提供摘要，具体方法与结果需查看原文，尚不能判断各因素作用方向、相对重要性或区域差异。",
       "editorial": {
@@ -27614,7 +27958,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "87721a84d70d24a0660ac4c6",
@@ -27729,7 +28073,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "南森海盆西部大西洋来源水温变化及其海冰表现",
       "summaryZh": "这条记录关注南森海盆西部大西洋来源海水的温度时空变化，以及海冰覆盖状态中的对应表现。来源未提供摘要，具体方法与结果需查看原文，目前不能推断水温趋势或海冰响应幅度。",
       "editorial": {
@@ -27805,7 +28149,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "83f8c9af5b90e5fa76f96984",
@@ -27833,7 +28177,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "834fad1ec8962468ec1d46fb",
@@ -27996,7 +28340,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "马里亚纳海沟从深海平原到超深渊的大型动物群落",
       "summaryZh": "题名研究马里亚纳海沟从深海平原至超深渊带的大型动物群落多样性及分布。来源未提供摘要，具体方法与结果需查看原文，采样深度、物种差异和环境解释尚不能据题名确定。",
       "editorial": {
@@ -28060,7 +28404,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "80aa6af4b422f5df994b8ad4",
@@ -28088,7 +28432,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "深海视频记录带来戈林奇海台鲨类新发现",
       "summaryZh": "该条目介绍在戈林奇海台开展深海视频观测获得的鲨类新记录。来源未提供摘要，具体记录到的种类、深度、观测装备、调查范围及记录意义需查看原文。",
       "editorial": {
@@ -28186,7 +28530,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7edd1a61e290babe6b454811",
@@ -28215,7 +28559,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "7ea58c63ec948207b589ebb3",
@@ -28427,7 +28771,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "77dd04c3abca245850472b8c",
@@ -28455,7 +28799,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "77b34dd1c205603b28daf25c",
@@ -28509,7 +28853,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "失落之城热液区多阶段岩石—熔体及流体相互作用中的元素迁移",
       "summaryZh": "研究主题是失落之城热液区多阶段岩石、熔体和流体相互作用中的元素迁移。来源未提供摘要，具体方法与结果需查看原文，尚不能概括具体元素变化、反应路径或作用强度。",
       "editorial": {
@@ -28658,7 +29002,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "用评估约束CMIP6模型的北极海洋热浪预估",
       "summaryZh": "题名关注利用模型评估信息约束CMIP6给出的北极海洋热浪预估。来源未提供摘要，具体方法与结果需查看原文，目前不能确定使用哪些评估指标、排放情景或预估变化幅度。",
       "editorial": {
@@ -28724,7 +29068,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "台风“摩羯”路径两侧浮游植物粒级为何不同",
       "summaryZh": "研究结合卫星资料与现场营养盐、叶绿素观测，分析2024年台风“摩羯”后南海西北部的生态差异。路径右侧降温更强，表层叶绿素及较大粒级贡献较高；左侧部分站点以小粒级为主，营养条件、锋面与平流均可能参与塑造这种分布。",
       "editorial": {
@@ -28788,7 +29132,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "72aa14c0c9f10aa2470af82b",
@@ -28874,7 +29218,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "70ca5f71a0208d99b0c846a0",
@@ -28900,7 +29244,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "705e55381c900a0b1f438bba",
@@ -28983,7 +29327,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "雅浦—马里亚纳交汇处下层绕极深层水的溢流与改造",
       "summaryZh": "文章研究雅浦—马里亚纳交汇处下层绕极深层水的溢流及水体改造过程。来源未提供摘要，具体方法与结果需查看原文，尚不能确认输运规模、混合特征或对周边水团的影响。",
       "editorial": {
@@ -29220,7 +29564,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "6735a84ea794acf9c814dfdd",
@@ -29248,7 +29592,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "大西洋中脊热液口荧光观测的概念验证",
       "summaryZh": "这条记录探讨大西洋中脊热液口的荧光现象及其用于生态评估的潜力。来源未提供摘要，具体方法与结果需查看原文，不能据题名认定荧光信号已能可靠评估某项生态指标。",
       "editorial": {
@@ -29315,7 +29659,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "65d3117ab8dc07a99f352c4d",
@@ -29345,7 +29689,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "东南大西洋鲸湾海岭冷水珊瑚的高分辨率分布建模",
       "summaryZh": "这篇研究对鲸湾海岭的Enallopsammia rostrata开展高分辨率物种分布建模，该物种被作为脆弱海洋生态系统的指示种。来源未提供摘要，模型资料、环境变量、验证方法及分布结果需查看原文。",
       "editorial": {
@@ -29569,7 +29913,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "62a19f4f16561c1199a4903c",
@@ -29599,7 +29943,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "用海表数据推断深层海洋统计特征的生成式AI框架",
       "summaryZh": "研究采用基于分数的扩散模型，在理想化双环流模拟中从海表观测重建深层流速与浮力场。模型能够恢复主要环流和涡旋统计结构并给出不确定性，但海表分辨率越低、推断深度越大，预测能力越弱；尚不能等同于真实海域的普遍验证。",
       "editorial": {
@@ -29663,7 +30007,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "将热输运纳入浊流分层平均框架：高屏峡谷应用",
       "summaryZh": "文章把热输运纳入浊流的分层平均分析框架，并以高屏峡谷开展现场尺度应用。来源未提供摘要，具体方法与结果需查看原文，尚不能判断其参数设置或对预测能力的影响。",
       "editorial": {
@@ -29791,7 +30135,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "僧帽水母从海面漂流到搁浅：湾流与风的作用",
       "summaryZh": "研究将iNaturalist观测与考虑生物特性的粒子追踪模型结合，分析西北大西洋僧帽水母的来源和搁浅。模型显示湾流能沿美国东海岸快速输运个体，季节性繁殖和向岸风共同塑造区域搁浅高峰，与观测分布相符。",
       "editorial": {
@@ -29828,7 +30172,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "5fa69c6095c11628ce419d6d",
@@ -29963,7 +30307,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "5d0bab65b5db944878355c45",
@@ -30186,7 +30530,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北极鱼类同位素资源利用与不同尺度的海气条件",
       "summaryZh": "该条目将北极鱼类同位素反映的资源利用，与跨空间尺度和海冰时期的模拟大气、海洋条件联系起来。来源未提供摘要，鱼种、同位素指标、时期划分、模型资料与关联结果需查看原文。",
       "editorial": {
@@ -30221,7 +30565,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "西南印度洋脊64°E热液活动的岩浆与构造控制",
       "summaryZh": "研究聚焦西南印度洋脊64°E轴向火山脊离散、多阶段热液活动的岩浆与构造控制。来源未提供摘要，具体方法与结果需查看原文，不能据此确定各活动阶段的年代与成因。",
       "editorial": {
@@ -30408,7 +30752,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "阿拉伯海东部微型浮游动物群落的年代际变化",
       "summaryZh": "研究主题为阿拉伯海东部微型浮游动物群落的年代际趋势及生态地理分布。来源未提供摘要，具体调查年代、群落组成、空间范围、环境变量及变化结果需查看原文。",
       "editorial": {
@@ -30659,7 +31003,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "4eeb0595f3ea70c17cb84d89",
@@ -30723,7 +31067,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "液相MRI示踪比较贻贝与化能共生深海贻贝的消化系统",
       "summaryZh": "题名用液相MRI示踪比较含化能共生细菌的Bathymodiolus双壳类与Mytilus贻贝的胃肠系统。来源未提供摘要，具体方法与结果需查看原文，不能推断两者功能差异或共生细菌的具体贡献。",
       "editorial": {
@@ -30828,7 +31172,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "温带河口B族维生素的时空变化与微型浮游群落",
       "summaryZh": "研究在美国Neuse河口同步测量多种B族维生素及微生物群落，发现河口内部可产生维生素，中段藻类生长区浓度较高，且数周内变化明显。部分维生素可解释浮游群落组成差异，提示其与河口微生物生态过程密切相关。",
       "editorial": {
@@ -30906,7 +31250,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "49ec4d3d31b9a8f1d96acb11",
@@ -31018,7 +31362,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "低纬度海域叶绿素的垂向分布、存量与季节变化",
       "summaryZh": "研究围绕低纬度海域叶绿素的分布，考察垂向结构、现存量及季节变化。来源未提供摘要，所指海域、资料类型、深度范围、季节划分及主要分布特征需查看原文。",
       "editorial": {
@@ -31057,7 +31401,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "潮间带盆地的无机碳收支：全年净汇与秋季间歇输出",
       "summaryZh": "研究结合离散采样和原位观测估算德国Spiekeroog背障壁盆地的溶解无机碳收支。2022年估计净吸收4.22±1.85 Gmol，秋季则可因再矿化、沉积物交换及风暴混合出现阶段性输出；地下水排放仍是收支评估中的重要空缺。",
       "editorial": {
@@ -31092,7 +31436,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "48e66374d00086498f290f09",
@@ -31175,7 +31519,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "47c9cbd1ff40546ec6d1d750",
@@ -31203,7 +31547,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "4797400c432b845d776c3a8b",
@@ -31259,7 +31603,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "46c0dc1f078dd45478547d80",
@@ -31327,7 +31671,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4413d8dfa58b4f4c87e3519c",
@@ -31395,7 +31739,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "大气沉降与海洋酸化对热带东印度洋挥发性卤代烃释放的影响",
       "summaryZh": "文章研究热带东印度洋挥发性卤代烃释放对大气沉降和海洋酸化的响应。来源未提供摘要，具体方法与结果需查看原文，不能据此判断不同化合物释放增加、减少或变化幅度。",
       "editorial": {
@@ -31459,7 +31803,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "40fabf3656af12b5cda655fa",
@@ -31524,7 +31868,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "40dea4a5ef0619659cf81534",
@@ -31781,7 +32125,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3d3ba7db47383f7d9b5a7cbf",
@@ -31843,7 +32187,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3c98f2c06cecc74049083546",
@@ -31934,7 +32278,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "新西兰海域皱鳃鲨：西南太平洋的分布热点",
       "summaryZh": "题名关注新西兰海域具有独特演化地位的皱鳃鲨，并将其描述为西南太平洋的一个热点。来源未提供摘要，具体方法与结果需查看原文，调查范围、丰度和热点判定依据尚不能确认。",
       "editorial": {
@@ -31995,7 +32339,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "“海马”冷泉沉积物含量梯度与甲烷水合物形成",
       "summaryZh": "研究主题为“海马”冷泉沉积物的含量梯度及其对甲烷水合物形成模式的调节，标题提及多机制分析。来源未提供摘要，具体梯度指何种成分、试验设置、作用机制与结果需查看原文。",
       "editorial": {
@@ -32082,7 +32426,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "直布罗陀海峡真实地形实验模型中的内水力与孤立波",
       "summaryZh": "研究利用直布罗陀海峡的现实地形实验模型，关注内水力过程与孤立波。来源未提供摘要，具体方法与结果需查看原文，尚不能确认实验条件、波形特征或与实际海峡的对应关系。",
       "editorial": {
@@ -32117,7 +32461,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "36d76d782f42b22503d0497c",
@@ -32459,7 +32803,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "31e04a77199bff163fab57f8",
@@ -32487,7 +32831,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3142893eb2eb266dd39a2414",
@@ -32516,7 +32860,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "3139443576384cc3f6d18a23",
@@ -32611,7 +32955,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "2fda038352b32b00f3f3adab",
@@ -32696,7 +33040,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北冰洋海洋环节动物的分布格局与环境驱动",
       "summaryZh": "研究围绕北冰洋海洋环节动物的分布格局，讨论与其相关的环境驱动因素。来源未提供摘要，调查区域、物种组成、环境变量、统计模型与具体关系需查看原文。",
       "editorial": {
@@ -32791,7 +33135,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "2cffbc7c1fb4c055e0623200",
@@ -33167,7 +33511,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "25ef5f53a4d7cb97488f411b",
@@ -33336,7 +33680,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1f84e291f53f9c9e6abe901a",
@@ -33477,7 +33821,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1d06d6f4e28e31e95fdd5069",
@@ -33602,7 +33946,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1addd28e08ae93681d4f2f2b",
@@ -33786,7 +34130,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "17bb8076e4eab2520004994b",
@@ -33854,7 +34198,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "159b4dbf09ba40538fba10f9",
@@ -34171,7 +34515,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0facfbfa8924686848d3077c",
@@ -34311,7 +34655,7 @@
           "name": "Journal of Physical Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0ccf3037b2298c52f55a1d43",
@@ -34368,7 +34712,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "日本与千岛—堪察加海沟中涟虫群落的深度差异",
       "summaryZh": "研究比较日本海沟与千岛—堪察加海沟深海至超深海涟虫类群物种组成的深度相关模式。来源未提供摘要，具体方法与结果需查看原文，不能据此推断物种更替幅度或具体驱动因素。",
       "editorial": {
@@ -34474,7 +34818,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "北大西洋冷水珊瑚海域的浮力效应与内波动力",
       "summaryZh": "研究主题为北大西洋冷水珊瑚分布海域中的浮力效应和内波动力过程。来源未提供摘要，具体海区、观测或模拟方法、珊瑚栖息环境及动力学研究结果需查看原文。",
       "editorial": {
@@ -34599,7 +34943,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": false,
+      "stale": true,
       "titleZh": "耳石如何记录玉筋鱼的连通性与移动",
       "summaryZh": "题名探讨利用Ammodytes marinus玉筋鱼的耳石了解群体连通性与移动。来源未提供摘要，具体方法与结果需查看原文，目前不能确定分析采用的耳石指标、研究海域或识别出的迁移路径。",
       "editorial": {
@@ -34704,7 +35048,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "06af2330d7a41af2bcbfdaa9",
@@ -34855,7 +35199,7 @@
           "name": "Limnology and Oceanography (Crossref)"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "036308631595fb4790a4dce5",
