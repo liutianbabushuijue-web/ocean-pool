@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-24T06:28:21Z",
-    "lastAttemptAt": "2026-12-24T06:28:07Z",
-    "lastSuccessAt": "2026-12-24T06:28:16Z",
+    "generatedAt": "2026-12-24T19:00:34Z",
+    "lastAttemptAt": "2026-12-24T19:00:19Z",
+    "lastSuccessAt": "2026-12-24T19:00:28Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
-    "totalItems": 1228,
+    "totalItems": 1234,
     "successfulSources": 16,
     "automaticSources": 26,
     "sourceStatus": [
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4394, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:20Z",
         "itemCount": 25,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:20Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,8 +64,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:20Z",
         "itemCount": 10,
         "error": null
       },
@@ -77,11 +77,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-24T06:28:07Z",
         "itemCount": 5,
-        "error": null
+        "error": "OSError: HTTP 503"
       },
       {
         "id": "rss-nature-geoscience",
@@ -92,8 +92,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:20Z",
         "itemCount": 10,
         "error": null
       },
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:20Z",
         "itemCount": 9,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:20Z",
         "itemCount": 21,
         "error": null
       },
@@ -134,10 +134,10 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-23T23:18:57Z",
         "itemCount": 52,
-        "error": "TimeoutError: The read operation timed out"
+        "error": "OSError: HTTP 429"
       },
       {
         "id": "json-crossref-deep-sea-research",
@@ -147,11 +147,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-23T23:18:57Z",
-        "itemCount": 35,
-        "error": "TimeoutError: The read operation timed out"
+        "status": "ok",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:26Z",
+        "itemCount": 36,
+        "error": null
       },
       {
         "id": "json-crossref-jpo",
@@ -162,7 +162,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-23T06:19:16Z",
         "itemCount": 32,
         "error": "TimeoutError: The read operation timed out"
@@ -176,7 +176,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-21T15:52:42Z",
         "itemCount": 46,
         "error": "OSError: HTTP 429"
@@ -189,11 +189,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-23T23:18:54Z",
+        "status": "ok",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:28Z",
         "itemCount": 60,
-        "error": "OSError: HTTP 429"
+        "error": null
       },
       {
         "id": "json-crossref-marine-policy",
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-20T05:23:59Z",
         "itemCount": 66,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-22T23:23:24Z",
         "itemCount": 225,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-22T00:52:10Z",
         "itemCount": 44,
         "error": "OSError: HTTP 429"
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-19T21:31:03Z",
         "itemCount": 26,
         "error": "OSError: HTTP 429"
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:10Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:23Z",
         "itemCount": 43,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:12Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:24Z",
         "itemCount": 17,
         "error": null
       },
@@ -288,9 +288,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:12Z",
-        "itemCount": 311,
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:24Z",
+        "itemCount": 315,
         "error": null
       },
       {
@@ -302,9 +302,9 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:13Z",
-        "itemCount": 44,
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:25Z",
+        "itemCount": 45,
         "error": null
       },
       {
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:13Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:25Z",
         "itemCount": 98,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:13Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:25Z",
         "itemCount": 6,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:14Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:27Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
-        "lastSuccessAt": "2026-12-24T06:28:16Z",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
+        "lastSuccessAt": "2026-12-24T19:00:27Z",
         "itemCount": 17,
         "error": null
       },
@@ -371,11 +371,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": true,
-        "status": "ok",
-        "lastAttemptAt": "2026-12-24T06:28:07Z",
+        "status": "stale",
+        "lastAttemptAt": "2026-12-24T19:00:19Z",
         "lastSuccessAt": "2026-12-24T06:28:16Z",
         "itemCount": 15,
-        "error": null
+        "error": "OSError: HTTP 503"
       },
       {
         "id": "ext-cn-mnr",
@@ -454,12 +454,86 @@
       "promptVersion": "chinese-reader-v1",
       "generatedAt": "2026-10-24T15:35:07Z",
       "localizedCount": 206,
-      "pendingCount": 1022,
+      "pendingCount": 1028,
       "invalidEntries": 0,
       "notice": "Chinese translation and summary; not selection scoring or fact verification."
     }
   },
   "items": [
+    {
+      "id": "ce4ff9d46e9766a7cd5ade57",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "sourceId": "rss-sciencedaily-ocean",
+      "sourceName": "ScienceDaily Oceanography",
+      "publishedAt": "2026-12-24T17:40:53Z",
+      "publishedDate": "2026-12-24",
+      "publishedDatePrecision": "second",
+      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in le",
+      "topics": [],
+      "collectedAt": "2026-12-24T19:00:25Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-sciencedaily-ocean",
+          "name": "ScienceDaily Oceanography"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c5de2e58d7d803e0f477a14b",
+      "title": "Exploring overlooked foraminiferal diversity on the Romanian Black Sea shelf through sedimentary eDNA and insights from integrative taxonomy",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2023543",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "publishedDate": "2026-12-24",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionSoft-walled monothalamous foraminifera are insufficiently documented by conventional sediment surveys, and environmental barcodes often lack reliable taxonomic assignments.MethodsWe examined sedimentary environmental DNA (eDNA)",
+      "topics": [],
+      "collectedAt": "2026-12-24T19:00:24Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "sea"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "c50022e8a66d28347a22ae18",
+      "title": "The export share of new industrial product sales and high-quality marine development in China’s coastal provinces: an exploratory panel study",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2040072",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "publishedDate": "2026-12-24",
+      "publishedDatePrecision": "second",
+      "summary": "IntroductionWe examine whether the export share of new industrial product sales is associated with high-quality marine development within China's coastal provinces.MethodsOur panel covers 11 provincial-level regions from 2014 to 2024 (121 p",
+      "topics": [],
+      "collectedAt": "2026-12-24T19:00:24Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "coastal",
+        "marine"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
     {
       "id": "419fda77018a5fc28da5da43",
       "title": "Hydrogen-spillover-mediated electrochemical reductive extraction of uranium from seawater at low voltage",
@@ -482,6 +556,56 @@
         {
           "id": "rss-nature-comms",
           "name": "Nature Communications"
+        }
+      ],
+      "stale": true
+    },
+    {
+      "id": "361e9a45778f2fd4daa7869e",
+      "title": "Extreme spatial clustering of foragers despite apparently similar feeding habitat in hyper-localized grazing green turtles (Chelonia mydas)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1980749",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "publishedDate": "2026-12-24",
+      "publishedDatePrecision": "second",
+      "summary": "Green turtles (Chelonia mydas) commonly aggregate at productive foraging grounds but are generally regarded as individual rather than cohesive group foragers. At the Al Dimaniyat Islands Nature Reserve, Oman, we documented over nearly 240 s",
+      "topics": [],
+      "collectedAt": "2026-12-24T19:00:24Z",
+      "ruleMatched": false,
+      "ruleHits": [],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
+        }
+      ],
+      "stale": false
+    },
+    {
+      "id": "17fc7e02b3bd553d12d0e219",
+      "title": "Percent cover and module layout of artificial reef units shape short-term aggregation in two temperate reef fishes",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1992155",
+      "sourceId": "rss-frontiers-marine",
+      "sourceName": "Frontiers in Marine Science",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "publishedDate": "2026-12-24",
+      "publishedDatePrecision": "second",
+      "summary": "Reef units assembled from identical modules can offer very different habitat, yet the effects of module cover and arrangement within a fixed unit footprint are rarely isolated. In a static-water laboratory assay, we quantified short-term re",
+      "topics": [
+        "biology"
+      ],
+      "collectedAt": "2026-12-24T19:00:24Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "reef"
+      ],
+      "filterMode": "configured-marine-source",
+      "sources": [
+        {
+          "id": "rss-frontiers-marine",
+          "name": "Frontiers in Marine Science"
         }
       ],
       "stale": false
@@ -782,7 +906,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "f74697abe9adc1e60f401da9",
@@ -1879,7 +2003,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "80eab490b5858f9d4ff78147",
@@ -2584,7 +2708,7 @@
           "name": "Nature Climate Change"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "24ee8ba73544cb263bd4abd6",
@@ -4308,7 +4432,7 @@
           "name": "Nature Climate Change"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "0fca891c40a381ede8ac24a7",
@@ -5231,7 +5355,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "d3ca8840aeae01a09066fa84",
@@ -5463,7 +5587,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "a64bc26e45dd23b67cc74306",
@@ -5703,7 +5827,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "74032c629b4252432a4e4157",
@@ -6351,7 +6475,7 @@
           "name": "Nature Climate Change"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "75a9f65294cca18ed48f6ed6",
@@ -6915,7 +7039,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "38a74799c57e616e612c80a6",
@@ -7128,7 +7252,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1b31d0ed46d74df90bca1857",
@@ -7270,7 +7394,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2442c0fd8dca41de0b3c5b0c",
@@ -7297,7 +7421,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ed06aae6b3f9132ed395c139",
@@ -7441,7 +7565,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e4104832ddef68fcde5f5cdc",
@@ -7473,7 +7597,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "db8553a66534f6a6d2a8ba79",
@@ -7504,7 +7628,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d6273b4a337b196d01c0c946",
@@ -7536,7 +7660,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c91c302ba7acdd45b4a06ec7",
@@ -7566,7 +7690,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c1397ca76723e1f69137ad10",
@@ -7595,7 +7719,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b2d9b9b6c833adb6fb683079",
@@ -7625,7 +7749,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b1d3f692e4d5f2b9fa979b61",
@@ -7683,7 +7807,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a0bddb6864d4452421a760d5",
@@ -7713,7 +7837,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a085cbfa77262d2298defbdc",
@@ -7742,7 +7866,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9eb80683784a6e7de91e90ee",
@@ -7771,7 +7895,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9e91b923b0ed6cb5c18c4b7c",
@@ -7802,7 +7926,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9c34266da3e380b62046315d",
@@ -7939,7 +8063,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7c669efa59fcf3060e4c834d",
@@ -7994,7 +8118,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6980f64d629c5e2d5eab2396",
@@ -8080,7 +8204,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "46019ec35131982d6279eba2",
@@ -8164,7 +8288,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "23692ade1685e46cdd167499",
@@ -8193,7 +8317,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "22748665430b2836e759e538",
@@ -8220,7 +8344,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2cd925c3266d842af26a3076",
@@ -9872,7 +9996,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "2135eae27bdcd0c2b92c541b",
@@ -9902,7 +10026,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "989762a65f4773622c404f6c",
@@ -10094,7 +10218,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "88f435b723e1ab45046d1583",
@@ -13019,7 +13143,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "e9e207a1b4c38199f6ab7307",
@@ -14539,7 +14663,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "f6864da4d7268cf54601b5f2",
@@ -14569,7 +14693,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd6848454662765e584d672b",
@@ -14599,7 +14723,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d4e8bf7289cad762bc01e819",
@@ -14628,7 +14752,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d457bf0b64e7e5d9b8e0d664",
@@ -14657,7 +14781,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "aab22fd8d0b403f98cfb23e4",
@@ -14686,7 +14810,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a20b9d191822d5817d233a43",
@@ -14715,7 +14839,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6df99a03e034052ac5d25412",
@@ -14744,7 +14868,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "60778ff7525e98f5ed2840b3",
@@ -14771,7 +14895,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "548cc75504901e3e1a1a0368",
@@ -14802,7 +14926,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "50ffd16ae31d6c28ada70089",
@@ -14831,7 +14955,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3e2b7122360eb256252cbfe6",
@@ -14860,7 +14984,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "331f3af746c7592296bda741",
@@ -14889,7 +15013,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0af9d3fd8b8df90c08596b1e",
@@ -14918,7 +15042,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0a341bc0cf1ae5925e5341ea",
@@ -14947,7 +15071,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "08b81f6e1c84d07f9a4c61b6",
@@ -14977,7 +15101,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "788a4a472b1f0b5151c096cb",
@@ -15138,7 +15262,7 @@
           "name": "Nature Climate Change"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "26cc10149a5cc77cfa7748ac",
@@ -15562,7 +15686,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "07bde23b95b5c49ab39fb471",
@@ -15835,7 +15959,7 @@
           "name": "Nature Climate Change"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "60142a18216de022da7a22e2",
@@ -15940,7 +16064,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "b883184bd6af08cd0840b308",
@@ -16728,7 +16852,7 @@
           "name": "Nature Communications"
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "1bc299e92a9bf8c8647e481e",
@@ -19151,7 +19275,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e7302fb3d4648111c5928dc9",
@@ -19181,7 +19305,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d0534202459675b69f7cbe39",
@@ -19216,7 +19340,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cee6324ab81ab99780969d68",
@@ -19246,7 +19370,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "cdf67a45e5430a440797a73d",
@@ -19275,7 +19399,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b27e4ae21cb9045e8a31c467",
@@ -19303,7 +19427,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a215c06385e5bf729279a7a8",
@@ -19332,7 +19456,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a20a86656030c1deae06e160",
@@ -19359,7 +19483,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9eba5fb51805da2e686af560",
@@ -19390,7 +19514,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9ac0a4de047bdeb616e43e23",
@@ -19417,7 +19541,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "85173dff7ffa94aeb32ba686",
@@ -19444,7 +19568,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "81c9c34a27c254318e7f208d",
@@ -19473,7 +19597,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7aa820e01793b15bd72d1567",
@@ -19502,7 +19626,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7003fc8cc90fc940c64f3469",
@@ -19532,7 +19656,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5b263774ed8c015911d9b257",
@@ -19563,7 +19687,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "52550c6e1f69b41aa960ecdd",
@@ -19592,7 +19716,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "464a5d3e25332733a2b8cefd",
@@ -19621,7 +19745,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "44825471bb104103778a4511",
@@ -19650,7 +19774,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4141f5cc27101ed9405513f3",
@@ -19677,7 +19801,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3c6e8ce436dd19f1e98a126e",
@@ -19707,7 +19831,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "31b2edcb9ee4cec7d20dedf6",
@@ -19736,7 +19860,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1876ad692e0928d4462a8e16",
@@ -19765,7 +19889,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "107e599d68bb0a8bbffce764",
@@ -19794,7 +19918,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "38010cf5ac521a3610564a86",
@@ -20858,7 +20982,7 @@
           "name": "ICES Journal of Marine Science (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ff200ce251e7cacdc7f2e9d9",
@@ -21645,7 +21769,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "西南极半岛北端秋季浮游植物的铁与维生素B12吸收",
       "summaryZh": "研究主题是西南极半岛北端秋季浮游植物对铁和维生素B12的吸收特征。来源未提供摘要，具体方法与结果需查看原文，目前无法确定不同群落的吸收差异或限制因素。",
       "editorial": {
@@ -22656,7 +22780,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "e112b0dd4d0c16e711c2d275",
@@ -23588,7 +23712,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d294ad0d9034a17b2e27e832",
@@ -23752,7 +23876,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海鳐Bathyraja irrasa的活动模式研究",
       "summaryZh": "标题聚焦深海鳐Bathyraja irrasa的活动模式，并将其描述为移动缓慢、却很少完全静止。来源未提供摘要，具体方法与结果需查看原文，尚不能确认观测时长或行为机制。",
       "editorial": {
@@ -25666,7 +25790,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b16dd8b05c69cd7e23b1e4f1",
@@ -26263,7 +26387,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a9c84fc1ff6fb6932d15babb",
@@ -26381,7 +26505,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a8b50ec2bef2d61846a5de22",
@@ -26566,7 +26690,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a6bb4a304e89640cd7c17b46",
@@ -27419,7 +27543,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "96d4a05d16a3ac189bfb54fb",
@@ -27489,7 +27613,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "9650ed071343b1c86df59db0",
@@ -27744,7 +27868,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "末次冰消期以来西太平洋边缘海底水氧化还原演变",
       "summaryZh": "研究关注末次冰消期以来西太平洋边缘海底层海水氧化还原变化的空间差异。来源未提供摘要，具体方法与结果需查看原文，尚不能确认重建指标、区域对比结果或驱动因素。",
       "editorial": {
@@ -27931,7 +28055,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "CPIES观测下黑潮延伸体底部近惯性波能量过程",
       "summaryZh": "研究基于CPIES观测，考察黑潮延伸体海域底部近惯性波能量受到哪些过程控制。来源未提供摘要，具体观测位置、资料时段、能量收支分析与主导过程需查看原文。",
       "editorial": {
@@ -28612,7 +28736,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87721a84d70d24a0660ac4c6",
@@ -28727,7 +28851,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "南森海盆西部大西洋来源水温变化及其海冰表现",
       "summaryZh": "这条记录关注南森海盆西部大西洋来源海水的温度时空变化，以及海冰覆盖状态中的对应表现。来源未提供摘要，具体方法与结果需查看原文，目前不能推断水温趋势或海冰响应幅度。",
       "editorial": {
@@ -28889,6 +29013,34 @@
       "stale": true
     },
     {
+      "id": "82f41f9a8b492066fef3e8fd",
+      "title": "In-situ sleeper shark observations expand the geographical range of Somniosus in the Pacific, Indian, and Southern oceans",
+      "url": "https://doi.org/10.1016/j.dsr.2026.104797",
+      "sourceId": "json-crossref-deep-sea-research",
+      "sourceName": "Deep-Sea Research Part I (Crossref)",
+      "publishedAt": null,
+      "publishedDate": "2026-12",
+      "publishedDatePrecision": "month",
+      "summary": "",
+      "topics": [
+        "deepsea"
+      ],
+      "collectedAt": "2026-12-24T19:00:26Z",
+      "ruleMatched": true,
+      "ruleHits": [
+        "oceans"
+      ],
+      "filterMode": "configured-marine-source",
+      "doi": "10.1016/j.dsr.2026.104797",
+      "sources": [
+        {
+          "id": "json-crossref-deep-sea-research",
+          "name": "Deep-Sea Research Part I (Crossref)"
+        }
+      ],
+      "stale": false
+    },
+    {
       "id": "82b67d4f7582a5f344a8198d",
       "title": "Biochar facilitates the recovery of seagrass meadows under antibiotic stress by alleviating microbial community disruption",
       "url": "https://doi.org/10.1016/j.marpolbul.2026.120558",
@@ -28994,7 +29146,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "马里亚纳海沟从深海平原到超深渊的大型动物群落",
       "summaryZh": "题名研究马里亚纳海沟从深海平原至超深渊带的大型动物群落多样性及分布。来源未提供摘要，具体方法与结果需查看原文，采样深度、物种差异和环境解释尚不能据题名确定。",
       "editorial": {
@@ -29086,7 +29238,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "深海视频记录带来戈林奇海台鲨类新发现",
       "summaryZh": "该条目介绍在戈林奇海台开展深海视频观测获得的鲨类新记录。来源未提供摘要，具体记录到的种类、深度、观测装备、调查范围及记录意义需查看原文。",
       "editorial": {
@@ -29507,7 +29659,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "失落之城热液区多阶段岩石—熔体及流体相互作用中的元素迁移",
       "summaryZh": "研究主题是失落之城热液区多阶段岩石、熔体和流体相互作用中的元素迁移。来源未提供摘要，具体方法与结果需查看原文，尚不能概括具体元素变化、反应路径或作用强度。",
       "editorial": {
@@ -29656,7 +29808,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "用评估约束CMIP6模型的北极海洋热浪预估",
       "summaryZh": "题名关注利用模型评估信息约束CMIP6给出的北极海洋热浪预估。来源未提供摘要，具体方法与结果需查看原文，目前不能确定使用哪些评估指标、排放情景或预估变化幅度。",
       "editorial": {
@@ -29981,7 +30133,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "雅浦—马里亚纳交汇处下层绕极深层水的溢流与改造",
       "summaryZh": "文章研究雅浦—马里亚纳交汇处下层绕极深层水的溢流及水体改造过程。来源未提供摘要，具体方法与结果需查看原文，尚不能确认输运规模、混合特征或对周边水团的影响。",
       "editorial": {
@@ -30246,7 +30398,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "大西洋中脊热液口荧光观测的概念验证",
       "summaryZh": "这条记录探讨大西洋中脊热液口的荧光现象及其用于生态评估的潜力。来源未提供摘要，具体方法与结果需查看原文，不能据题名认定荧光信号已能可靠评估某项生态指标。",
       "editorial": {
@@ -30343,7 +30495,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "东南大西洋鲸湾海岭冷水珊瑚的高分辨率分布建模",
       "summaryZh": "这篇研究对鲸湾海岭的Enallopsammia rostrata开展高分辨率物种分布建模，该物种被作为脆弱海洋生态系统的指示种。来源未提供摘要，模型资料、环境变量、验证方法及分布结果需查看原文。",
       "editorial": {
@@ -30661,7 +30813,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "将热输运纳入浊流分层平均框架：高屏峡谷应用",
       "summaryZh": "文章把热输运纳入浊流的分层平均分析框架，并以高屏峡谷开展现场尺度应用。来源未提供摘要，具体方法与结果需查看原文，尚不能判断其参数设置或对预测能力的影响。",
       "editorial": {
@@ -30826,7 +30978,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5fa69c6095c11628ce419d6d",
@@ -31248,7 +31400,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "西南印度洋脊64°E热液活动的岩浆与构造控制",
       "summaryZh": "研究聚焦西南印度洋脊64°E轴向火山脊离散、多阶段热液活动的岩浆与构造控制。来源未提供摘要，具体方法与结果需查看原文，不能据此确定各活动阶段的年代与成因。",
       "editorial": {
@@ -31803,7 +31955,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "液相MRI示踪比较贻贝与化能共生深海贻贝的消化系统",
       "summaryZh": "题名用液相MRI示踪比较含化能共生细菌的Bathymodiolus双壳类与Mytilus贻贝的胃肠系统。来源未提供摘要，具体方法与结果需查看原文，不能推断两者功能差异或共生细菌的具体贡献。",
       "editorial": {
@@ -31986,7 +32138,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "49ec4d3d31b9a8f1d96acb11",
@@ -32283,7 +32435,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4797400c432b845d776c3a8b",
@@ -33042,7 +33194,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "新西兰海域皱鳃鲨：西南太平洋的分布热点",
       "summaryZh": "题名关注新西兰海域具有独特演化地位的皱鳃鲨，并将其描述为西南太平洋的一个热点。来源未提供摘要，具体方法与结果需查看原文，调查范围、丰度和热点判定依据尚不能确认。",
       "editorial": {
@@ -33103,7 +33255,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "“海马”冷泉沉积物含量梯度与甲烷水合物形成",
       "summaryZh": "研究主题为“海马”冷泉沉积物的含量梯度及其对甲烷水合物形成模式的调节，标题提及多机制分析。来源未提供摘要，具体梯度指何种成分、试验设置、作用机制与结果需查看原文。",
       "editorial": {
@@ -33190,7 +33342,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "直布罗陀海峡真实地形实验模型中的内水力与孤立波",
       "summaryZh": "研究利用直布罗陀海峡的现实地形实验模型，关注内水力过程与孤立波。来源未提供摘要，具体方法与结果需查看原文，尚不能确认实验条件、波形特征或与实际海峡的对应关系。",
       "editorial": {
@@ -33225,7 +33377,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "36d76d782f42b22503d0497c",
@@ -34301,7 +34453,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "25ef5f53a4d7cb97488f411b",
@@ -35014,7 +35166,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "159b4dbf09ba40538fba10f9",
@@ -35331,7 +35483,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "0facfbfa8924686848d3077c",
@@ -35528,7 +35680,7 @@
           "name": "Deep-Sea Research Part I (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "日本与千岛—堪察加海沟中涟虫群落的深度差异",
       "summaryZh": "研究比较日本海沟与千岛—堪察加海沟深海至超深海涟虫类群物种组成的深度相关模式。来源未提供摘要，具体方法与结果需查看原文，不能据此推断物种更替幅度或具体驱动因素。",
       "editorial": {
