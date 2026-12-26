@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "metadata": {
-    "generatedAt": "2026-12-26T06:20:18Z",
-    "lastAttemptAt": "2026-12-26T06:20:03Z",
-    "lastSuccessAt": "2026-12-26T06:20:09Z",
+    "generatedAt": "2026-12-26T13:30:22Z",
+    "lastAttemptAt": "2026-12-26T13:30:08Z",
+    "lastSuccessAt": "2026-12-26T13:30:15Z",
     "ruleVersion": "ocean-keywords-v2",
     "siteUrl": null,
     "projectUrl": "https://github.com/liutianbabushuijue-web/ocean-pool",
     "publicFeedUrl": "https://raw.githubusercontent.com/liutianbabushuijue-web/ocean-pool/main/site/feed.xml",
     "feedUrlConfigured": true,
     "totalItems": 1239,
-    "successfulSources": 12,
+    "successfulSources": 13,
     "automaticSources": 26,
     "sourceStatus": [
       {
@@ -22,7 +22,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "error",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": null,
         "itemCount": 0,
         "error": "ParseError: mismatched tag: line 4394, column 6"
@@ -36,8 +36,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:08Z",
         "itemCount": 25,
         "error": null
       },
@@ -50,8 +50,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:04Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:09Z",
         "itemCount": 10,
         "error": null
       },
@@ -64,7 +64,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-25T06:35:37Z",
         "itemCount": 10,
         "error": "OSError: HTTP 503"
@@ -78,7 +78,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-24T06:28:07Z",
         "itemCount": 5,
         "error": "OSError: HTTP 503"
@@ -92,7 +92,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-25T06:35:37Z",
         "itemCount": 10,
         "error": "OSError: HTTP 503"
@@ -106,8 +106,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:04Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:08Z",
         "itemCount": 9,
         "error": null
       },
@@ -120,8 +120,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:04Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:08Z",
         "itemCount": 21,
         "error": null
       },
@@ -133,11 +133,11 @@
         "mode": "auto",
         "enabled": true,
         "requiresMarineKeyword": false,
-        "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-25T18:52:56Z",
+        "status": "ok",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:11Z",
         "itemCount": 52,
-        "error": "OSError: HTTP 429"
+        "error": null
       },
       {
         "id": "json-crossref-deep-sea-research",
@@ -148,7 +148,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-24T19:00:26Z",
         "itemCount": 36,
         "error": "TimeoutError: The read operation timed out"
@@ -162,7 +162,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-23T06:19:16Z",
         "itemCount": 32,
         "error": "TimeoutError: The read operation timed out"
@@ -176,7 +176,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-25T18:52:50Z",
         "itemCount": 46,
         "error": "OSError: HTTP 429"
@@ -190,7 +190,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-24T19:00:28Z",
         "itemCount": 60,
         "error": "OSError: HTTP 429"
@@ -204,7 +204,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-20T05:23:59Z",
         "itemCount": 66,
         "error": "OSError: HTTP 429"
@@ -218,7 +218,7 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-25T06:35:44Z",
         "itemCount": 229,
         "error": "OSError: HTTP 429"
@@ -232,7 +232,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-22T00:52:10Z",
         "itemCount": 44,
         "error": "OSError: HTTP 429"
@@ -246,7 +246,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-19T21:31:03Z",
         "itemCount": 26,
         "error": "OSError: HTTP 429"
@@ -260,8 +260,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:06Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:12Z",
         "itemCount": 43,
         "error": null
       },
@@ -274,8 +274,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:06Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:12Z",
         "itemCount": 17,
         "error": null
       },
@@ -288,8 +288,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:07Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:13Z",
         "itemCount": 315,
         "error": null
       },
@@ -302,8 +302,8 @@
         "enabled": true,
         "requiresMarineKeyword": false,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:06Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:13Z",
         "itemCount": 46,
         "error": null
       },
@@ -316,8 +316,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:07Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:13Z",
         "itemCount": 98,
         "error": null
       },
@@ -330,8 +330,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:07Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:13Z",
         "itemCount": 6,
         "error": null
       },
@@ -344,8 +344,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:09Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:15Z",
         "itemCount": 1,
         "error": null
       },
@@ -358,8 +358,8 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "ok",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
-        "lastSuccessAt": "2026-12-26T06:20:09Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
+        "lastSuccessAt": "2026-12-26T13:30:14Z",
         "itemCount": 17,
         "error": null
       },
@@ -372,7 +372,7 @@
         "enabled": true,
         "requiresMarineKeyword": true,
         "status": "stale",
-        "lastAttemptAt": "2026-12-26T06:20:03Z",
+        "lastAttemptAt": "2026-12-26T13:30:08Z",
         "lastSuccessAt": "2026-12-24T06:28:16Z",
         "itemCount": 15,
         "error": "OSError: HTTP 503"
@@ -21647,7 +21647,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "地中海鳀鱼与沙丁鱼幼体输运模型的生物参数校准",
       "summaryZh": "题名讨论地中海鳀鱼、沙丁鱼幼体输运模型中，特定或通用生物参数化方案对校准的影响。来源未提供摘要，具体方法与结果需查看原文，不能据此认定某种参数方案更准确。",
       "editorial": {
@@ -22125,7 +22125,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ecb605b5ce0958fe4b516a72",
@@ -22214,7 +22214,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "ebdbc054708b055bb9152eac",
@@ -22994,7 +22994,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "dd9531e0b823aa94c3e3d359",
@@ -23138,7 +23138,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "db182c2aa7a515c5d33a78fe",
@@ -23290,7 +23290,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d8c40093ed626549f52214d2",
@@ -23410,7 +23410,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "东海沿岸锋面如何影响秋季鱼类与无脊椎动物群落",
       "summaryZh": "题名以东海为案例，关注沿岸锋面区的秋季鱼类与无脊椎动物群落。来源未提供摘要，具体方法与结果需查看原文，目前不能判断群落变化方向、样本范围或锋面的具体作用机制。",
       "editorial": {
@@ -23717,7 +23717,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d348edaaeb205bee82651a37",
@@ -23828,7 +23828,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "d227e9270722f7f984a84b32",
@@ -23975,7 +23975,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "巴芬湾与拉布拉多陆架季节性淡水积累的气候态",
       "summaryZh": "这条记录研究季节性淡水积累的气候态，并将其作为界定巴芬湾和拉布拉多陆架淡水收支的基础。来源未提供摘要，具体方法与结果需查看原文，淡水来源、通量和变化趋势尚不明确。",
       "editorial": {
@@ -24264,7 +24264,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "洛福滕涡旋中大西洋水的来源与输送路径",
       "summaryZh": "这篇研究依据2025年12月船舶观测和拉格朗日分析，考察洛福滕涡旋内大西洋水的来源与输送。来源未提供摘要，具体观测布设、路径识别方法及得到的输送结果需查看原文。",
       "editorial": {
@@ -24807,7 +24807,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "从捕食者胃内容物重建东白令海磷虾变化",
       "summaryZh": "研究标题提出结合捕食者胃内容物与联合时空模型，推断东白令海磷虾丰度趋势及其气候响应。来源未提供摘要，具体捕食者、资料时段、模型设定和结果需查看原文。",
       "editorial": {
@@ -24870,7 +24870,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c4b557cd3fd663008fa4151a",
@@ -25070,7 +25070,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "c07e10fcb4c793a5bb31d5db",
@@ -25096,7 +25096,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bf6249285b1d5f7c483a8c8c",
@@ -25178,7 +25178,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bc4d5e8b96b0f327be8d39f6",
@@ -25262,7 +25262,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "bb5158d3b1841e56a72bcfa9",
@@ -25556,7 +25556,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b52384f91a946bfabbe77d55",
@@ -25646,7 +25646,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b3785ee44aba79e8a2aa9255",
@@ -25704,7 +25704,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "b2515a674027dcd18c2a55db",
@@ -26031,7 +26031,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "澳大利亚生物区的海洋热浪与寒潮历史暴露",
       "summaryZh": "这条记录关注澳大利亚不同生物区过去遭遇海洋热浪和寒潮的情况及管理含义。来源未提供摘要，具体方法与结果需查看原文，不能据题名判断哪些区域风险最高或未来变化程度。",
       "editorial": {
@@ -26715,7 +26715,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "观测重建资料揭示东格陵兰冬季混合层持续变浅",
       "summaryZh": "题名利用基于观测的重建资料，讨论东格陵兰附近冬季混合层深度持续变浅的现象。来源未提供摘要，具体方法与结果需查看原文，时间跨度、变浅幅度和驱动因素尚无法确认。",
       "editorial": {
@@ -27038,7 +27038,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北太平洋海沟与岛弧脊如何塑造深海等足类分布",
       "summaryZh": "研究关注北太平洋超深海海沟和岛弧脊对深海等足类生物地理与多样性的影响。来源未提供摘要，具体方法与结果需查看原文，尚不能判断地形主要起隔离还是连接作用。",
       "editorial": {
@@ -27075,7 +27075,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "a041628d34768e072eee7151",
@@ -27394,7 +27394,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "历史时间序列中的地中海次表层热层化与气候动力",
       "summaryZh": "研究围绕历史时间序列，讨论次表层热层化在地中海气候动力中的作用。来源未提供摘要，所用资料的时空范围、分析方法、变量关系及结论需查看原文，不能仅凭标题确定因果强度。",
       "editorial": {
@@ -27969,7 +27969,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "次季节强迫如何调节温带陆架海叶绿素变化",
       "summaryZh": "题名指出次季节强迫对温带陆架海叶绿素变化及其年平均水平的作用。来源未提供摘要，具体方法与结果需查看原文，目前无法确认所研究海域、强迫类型或与季节过程的相对贡献。",
       "editorial": {
@@ -28529,7 +28529,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "浮游生物大小与鱼类生活史性状的变化",
       "summaryZh": "题名比较浮游生物大小的直接作用与非生物环境因素对鱼类生活史性状变化的影响。来源未提供摘要，具体方法与结果需查看原文，尚不能判断比较所涵盖的鱼类、区域及证据强度。",
       "editorial": {
@@ -28620,7 +28620,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "89dc39f193790ab1d87dfe36",
@@ -28672,7 +28672,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "87f878baa2d6faa5ed06c0b7",
@@ -28765,7 +28765,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "温度、营养状态与承载力对大西洋浮游生物大小谱的作用",
       "summaryZh": "文章关注温度、营养状态和承载力与大西洋浮游生态系统大小谱的关系。来源未提供摘要，具体方法与结果需查看原文，尚不能判断各因素作用方向、相对重要性或区域差异。",
       "editorial": {
@@ -29019,7 +29019,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "834fad1ec8962468ec1d46fb",
@@ -29429,7 +29429,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "7ea58c63ec948207b589ebb3",
@@ -30434,7 +30434,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "6735a84ea794acf9c814dfdd",
@@ -30529,7 +30529,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "65d3117ab8dc07a99f352c4d",
@@ -31177,7 +31177,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "5d0bab65b5db944878355c45",
@@ -31483,7 +31483,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北极鱼类同位素资源利用与不同尺度的海气条件",
       "summaryZh": "该条目将北极鱼类同位素反映的资源利用，与跨空间尺度和海冰时期的模拟大气、海洋条件联系起来。来源未提供摘要，鱼种、同位素指标、时期划分、模型资料与关联结果需查看原文。",
       "editorial": {
@@ -31732,7 +31732,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "阿拉伯海东部微型浮游动物群落的年代际变化",
       "summaryZh": "研究主题为阿拉伯海东部微型浮游动物群落的年代际趋势及生态地理分布。来源未提供摘要，具体调查年代、群落组成、空间范围、环境变量及变化结果需查看原文。",
       "editorial": {
@@ -31983,7 +31983,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "4eeb0595f3ea70c17cb84d89",
@@ -32368,7 +32368,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "低纬度海域叶绿素的垂向分布、存量与季节变化",
       "summaryZh": "研究围绕低纬度海域叶绿素的分布，考察垂向结构、现存量及季节变化。来源未提供摘要，所指海域、资料类型、深度范围、季节划分及主要分布特征需查看原文。",
       "editorial": {
@@ -32442,7 +32442,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "48e66374d00086498f290f09",
@@ -32525,7 +32525,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "47c9cbd1ff40546ec6d1d750",
@@ -32745,7 +32745,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "大气沉降与海洋酸化对热带东印度洋挥发性卤代烃释放的影响",
       "summaryZh": "文章研究热带东印度洋挥发性卤代烃释放对大气沉降和海洋酸化的响应。来源未提供摘要，具体方法与结果需查看原文，不能据此判断不同化合物释放增加、减少或变化幅度。",
       "editorial": {
@@ -32809,7 +32809,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "40fabf3656af12b5cda655fa",
@@ -33131,7 +33131,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3d3ba7db47383f7d9b5a7cbf",
@@ -33865,7 +33865,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3142893eb2eb266dd39a2414",
@@ -33894,7 +33894,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "3139443576384cc3f6d18a23",
@@ -34015,7 +34015,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "2fda038352b32b00f3f3adab",
@@ -34100,7 +34100,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北冰洋海洋环节动物的分布格局与环境驱动",
       "summaryZh": "研究围绕北冰洋海洋环节动物的分布格局，讨论与其相关的环境驱动因素。来源未提供摘要，调查区域、物种组成、环境变量、统计模型与具体关系需查看原文。",
       "editorial": {
@@ -34766,7 +34766,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1f84e291f53f9c9e6abe901a",
@@ -34907,7 +34907,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "1d06d6f4e28e31e95fdd5069",
@@ -35930,7 +35930,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "北大西洋冷水珊瑚海域的浮力效应与内波动力",
       "summaryZh": "研究主题为北大西洋冷水珊瑚分布海域中的浮力效应和内波动力过程。来源未提供摘要，具体海区、观测或模拟方法、珊瑚栖息环境及动力学研究结果需查看原文。",
       "editorial": {
@@ -36055,7 +36055,7 @@
           "name": "Progress in Oceanography (Crossref)"
         }
       ],
-      "stale": true,
+      "stale": false,
       "titleZh": "耳石如何记录玉筋鱼的连通性与移动",
       "summaryZh": "题名探讨利用Ammodytes marinus玉筋鱼的耳石了解群体连通性与移动。来源未提供摘要，具体方法与结果需查看原文，目前不能确定分析采用的耳石指标、研究海域或识别出的迁移路径。",
       "editorial": {
