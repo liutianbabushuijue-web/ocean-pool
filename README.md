@@ -1,4 +1,19 @@
-# 海洋知识星球 · Ocean Knowledge Hub
+# Ocean Knowledge Hub · 海洋知识星球
+
+<p>
+  <img src="https://img.shields.io/badge/PIPELINE-AUTOMATED_INGEST-0E7490?style=flat-square&labelColor=0B1324" alt="Automated Ingest" />
+  <img src="https://img.shields.io/badge/CURATION-DUAL_STAGE_AI-0369A1?style=flat-square&labelColor=0B1324" alt="Dual-Stage AI" />
+  <img src="https://img.shields.io/badge/STACK-PYTHON_3.11_%2B_NODE_24_%2B_PG17-047857?style=flat-square&labelColor=0B1324" alt="Stack" />
+  <a href="https://pelagos-ocean-atlas.pages.dev"><img src="https://img.shields.io/badge/POWERS-PELAGOS_3D_ATLAS-4338CA?style=flat-square&labelColor=0B1324" alt="PELAGOS" /></a>
+</p>
+
+> **English Executive Overview** — An automated open-source marine research intelligence hub indexing **222+ curated institutional, journal, and expedition records** via scheduled GitHub Actions (every 6 hours). Ships two decoupled tiers:
+> 1. **Zero-API Reading Hub (`site/`)**: Python 3.11+ crawler & local reader with rule-based taxonomy, full-text search, RSS/OPML export, and explicit source-sufficiency provenance labels (zero hallucinated extrapolation).
+> 2. **Full Dual-Stage AI Hotspot Engine (`engine/`)**: Customized Node 24 + PostgreSQL 17 scoring, event clustering, and editorial synthesis engine tailored across 6 interdisciplinary ocean domains, directly feeding the [PELAGOS 3D Ocean Atlas](https://pelagos-ocean-atlas.pages.dev).
+
+---
+
+## 中文完整说明
 
 把海洋机构、期刊与科研团队的公开更新，收进一个能自己保存、能继续改造的海洋阅读站。本版使用你提供的独立公开仓库 [ocean-pool](https://github.com/liutianbabushuijue-web/ocean-pool)：GitHub 保存代码和公开来源资料，本机浏览器负责阅读，不依赖 stepx。
 
